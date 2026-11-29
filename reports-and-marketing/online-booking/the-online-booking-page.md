@@ -11,7 +11,9 @@ This page walks through what your clients see when they book on your online book
 
 ## The header
 
-Your business name, address and today's opening hours sit in a compact header at the top, with **call** and **directions** buttons. The **info** button opens your full hours, map and any extra information you've added.
+Your business name, address and today's opening hours sit in a compact header at the top, with **call** and **directions** buttons. The **info** button opens your full hours, map and any extra information you've added. Clients can switch the page language with the language picker in the top-right corner.
+
+![The info panel with contact buttons, map and business hours](../../.gitbook/assets/ob6-info-panel.webp)
 
 ## The steps
 
@@ -22,13 +24,17 @@ A step bar shows where the client is:
 3. **Your info**
 4. **Confirm**
 
-Clients can tap an earlier step to go back and change their services or time.
+Clients can tap an earlier step to go back and change their services or time. Once a service is selected, a **Restart** button next to the step bar clears the booking and starts again.
 
 ## Choosing services
 
+![The Services step: search, staff row, category buttons and the Selected services panel](../../.gitbook/assets/ob6-services.webp)
+
+* **Search** at the top finds services and categories by name.
 * **Categories** appear as buttons above the services. They follow the category order you've set; categories with the same order are listed by how often they were booked in the last 90 days. Long lists show two rows with a **+ more** button.
 * **Specials** get their own category at the top when any service has a special price. See [Managing Services](../../daily-operations/services/managing-services.md).
 * Clients can add **several services** to one booking. They are booked one after the other unless parallel booking is on. See [Multiple Bookings](multiple-bookings.md).
+* The **Selected services** panel lists each service with its time and price, plus the total time and estimated total (the total shows only if you show prices online). Added services show **Added** in the list.
 
 ## Choosing staff
 
@@ -42,6 +48,9 @@ Only staff with the service's category assigned appear. See [Assigning Specialti
 
 ## Picking a time
 
+![The Date & time step showing open times for each day of the week](../../.gitbook/assets/ob6-date-time.webp)
+
+* Open times are listed day by day for the week. Use the arrows or **This week** to move between weeks, or the calendar button to jump to a date. Tap **+ more** under a day to see all of its times.
 * Only times where every service fits, with the staff chosen for it (or a qualified staff member for **Any staff**), are shown.
 * Days you're closed are greyed out. Days beyond your [booking window](limiting-how-far-ahead-clients-can-book.md) can't be picked.
 * If a day has no availability, the client is moved to the next available day, or sees a **Next available** button.
@@ -49,10 +58,12 @@ Only staff with the service's category assigned appear. See [Assigning Specialti
 
 ## Your info
 
-Clients enter their name, mobile phone and email. They can also:
+![The Your info step with contact fields, notes and Remember my details](../../.gitbook/assets/ob6-your-info.webp)
 
-* Add optional details (date of birth, address) and **notes for the business**.
-* Add a **gift certificate** number or **discount code**. These are added to the booking notes for your team to apply at checkout.
+Clients enter their name, mobile phone and email. The chosen date and time sit at the top of the **Selected services** panel, with a **Change** link to pick another time. They can also:
+
+* Tap **Add details** for optional details (date of birth, address), and add **notes for the business**.
+* Tap **Add gift certificate** or **Add discount code**. These are added to the booking notes for your team to apply at checkout.
 * Accept your **booking terms**, if you've set them.
 
 ### Remember my details
@@ -73,7 +84,9 @@ After booking, the client sees a confirmation with **Add to Google Calendar** an
 
 ## On phones
 
-On phones and small screens, buttons are larger, long service descriptions are shortened with a **More** link, and a compact bar at the bottom shows the selected services and total.
+On phones and small screens, buttons are larger, long service descriptions are shortened with a **More** link, and a compact bar at the bottom shows the selected services with a **Continue** button. Tap **Selected services** in the bar to see the list and total.
+
+<figure><img src="../../.gitbook/assets/ob6-mobile.webp" alt="The booking page on a phone after adding a service" width="300"><figcaption><p>The Services step on a phone, with the bottom bar</p></figcaption></figure>
 
 ## Related
 
