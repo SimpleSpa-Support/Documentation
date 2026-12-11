@@ -1,12 +1,12 @@
 ---
 description: >-
-  Take card payments in the SimpleSpa POS with an integrated terminal or with
-  Stripe.
+  Take card payments in the SimpleSpa POS with an integrated terminal, or
+  without the card present with Stripe, Dejavoo Online or CardPointe.
 ---
 
 # Processing Credit Cards
 
-This page explains the two ways to take credit card payments in SimpleSpa: an integrated POS terminal or Stripe.
+This page explains the ways to take credit card payments in SimpleSpa: an integrated POS terminal, and card-not-present payments with Stripe, Dejavoo Online or CardPointe.
 
 ## Integrated POS terminal
 
@@ -26,6 +26,24 @@ When you press the ![](https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x
 **Clover:** On the Clover Terminal, Mini and Flex devices, you can run a manual transaction with the **Sale** app.
 
 \* If you have connected your SimpleSpa account with Stripe, you can process credit card payments quickly and easily directly in SimpleSpa.
+
+## Card-not-present payments
+
+When the client isn't at the counter, for example for a phone booking, a no-show fee or a balance, you can take the payment without a terminal.
+
+| Service            | How it works                                                                                                                                                                        |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Stripe**         | Type the card in SimpleSpa's Stripe window, or charge a card on file. See [Stripe](processing-credit-cards.md#stripe) below.                                                        |
+| **Dejavoo Online** | Press **Dejavoo Online** in the POS. Dejavoo's secure payment page opens and the card is typed there, never in SimpleSpa. When the client pays, the sale is recorded automatically. |
+| **CardPointe**     | Type the card in the CardPointe card window, or charge a card on file. Tick the box to save the card for the client.                                                                |
+
+* **Refunds.** Void or refund these payments from the receipt like any card payment. Before the batch settles the payment is voided; after it settles, it's refunded.
+* **Cards on file.** Dejavoo Online and CardPointe can save a client's card so you can charge it later with one tap. See [Cards on File](cards-on-file.md).
+* **Online booking and your online store** can take payments with the same services. See [Accepting Deposits for Bookings](../../reports-and-marketing/online-booking/accepting-deposits-for-bookings.md).
+
+{% hint style="info" %}
+SimpleSpa is certified with Dejavoo, CardPointe, Stripe and PayPal. Our team sets each integration up with you. To get started, email [support@simplespa.com](mailto:support@simplespa.com).
+{% endhint %}
 
 ## Stripe
 
@@ -47,5 +65,6 @@ To use Stripe directly with SimpleSpa, we charge a transaction fee of 0.10USD or
 ## Related
 
 * [Cards on File](cards-on-file.md)
+* [Accepting Deposits for Bookings](../../reports-and-marketing/online-booking/accepting-deposits-for-bookings.md)
 * [PCI Compliance](pci-compliance.md)
 * [POS Terminal](../hardware/pos-terminal.md)

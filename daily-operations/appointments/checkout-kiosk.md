@@ -1,164 +1,170 @@
 ---
 description: >-
-  Use a counter iPad as a client-facing screen that shows the cart, collects
-  tips and accepts QR code payments.
+  Put an iPad on the counter so clients see their cart, add a tip or donation,
+  pay by QR code and see their loyalty points.
 ---
 
 # Checkout Kiosk
 
-The Client Checkout Kiosk turns a counter iPad into a client-facing checkout companion. When a sale is started on the POS, the kiosk automatically displays the client's cart, lets them add a tip, and can accept payment by QR code — without staff ever handing over their device.
+Kiosk checkout turns a counter iPad into a client-facing screen. When you start a sale in the POS, the kiosk shows the client's cart. They can add a tip or a donation, pay with their phone by scanning a QR code, and see the loyalty points they earned. Staff never need to hand over their own device.
+
+![The four kiosk screens: waiting, cart with tip and donation, scan to pay, and thank you with points](../../.gitbook/assets/kiosk-screens-light.webp)
+
+{% hint style="info" %}
+Kiosk checkout is included in the **Pro** and **Enterprise** plans. Open it from the tablet icon at the top of the dashboard.
+{% endhint %}
 
 ***
 
 ## Overview
 
-| Feature             | Details                                                                |
-| ------------------- | ---------------------------------------------------------------------- |
-| **Device**          | Any iPad or tablet running Safari or Chrome                            |
-| **Connection**      | Same network as the POS (LAN or Wi-Fi)                                 |
-| **Payment methods** | Stripe QR code (card, Afterpay, Klarna, Affirm), terminal, cash, check |
-| **Tip collection**  | 15%, 20%, 25%, custom amount, or no tip                                |
-| **Requires**        | Stripe payments enabled for the location                               |
+| Feature            | Details                                                                                                                   |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------- |
+| **Device**         | Any iPad or tablet running Safari or Chrome                                                                               |
+| **Connection**     | An internet connection (Wi-Fi is fine)                                                                                    |
+| **Design**         | Light or dark, chosen when you set up the kiosk                                                                           |
+| **Tips**           | 15%, 20%, 25%, a custom amount, or no tip                                                                                 |
+| **Donations**      | Round up, $1, $5, $10 or another amount, when donations are turned on                                                     |
+| **Payment**        | QR code with Stripe (card, Apple Pay, Google Pay and more), or your card terminal, cash or another payment taken by staff |
+| **Loyalty points** | Points earned on the sale and the new balance, on the thank-you screen                                                    |
 
 ***
 
 ## How it works
 
-The kiosk and the POS stay in sync through a lightweight server relay (`kiosk_sync`). The POS writes cart state to the server every time the cart changes; the kiosk reads it every 1.5 seconds and updates its display automatically.
+{% stepper %}
+{% step %}
+### Staff build the sale
 
-```
-POS staff adds items → kiosk shows cart
-Client selects tip   → POS updates in real time
-Staff initiates payment → kiosk shows QR or "Ready to pay" screen
-Payment confirmed    → kiosk shows Thank You, resets to idle
-```
+Add the client and their services or products in the POS. The kiosk changes from the waiting screen to the cart within a second or two.
+{% endstep %}
 
-No pairing, Bluetooth or app install is required on the client's side.
+{% step %}
+### The client adds a tip or donation
+
+The client chooses a tip, and a donation if you collect them. Their choice appears in the POS straight away.
+{% endstep %}
+
+{% step %}
+### Staff take the payment
+
+Start the payment in the POS. For a QR payment, the kiosk shows a code the client scans with their phone. For a terminal, cash or other payment, the kiosk asks the client to finish at the desk.
+{% endstep %}
+
+{% step %}
+### Thank you
+
+When the payment is complete, the kiosk thanks the client by name, shows any donation and the loyalty points they earned, then returns to the waiting screen.
+{% endstep %}
+{% endstepper %}
 
 ***
 
-## Setup
+## Set up the kiosk
 
-### 1. Enable the kiosk for your location
+### 1. Open the kiosk setup window
 
-The kiosk is enabled per location by your SimpleSpa account manager. Once enabled, a **Kiosk** icon (tablet icon) appears in the top navigation bar of the Dashboard.
+Click the **tablet icon** at the top of the dashboard. The setup window shows:
 
-### 2. Open the Kiosk Admin panel
+* the **kiosk link** for your counter iPad, and a **QR code** you can scan with the iPad's camera,
+* the **Light** or **Dark** design choice,
+* which device the kiosk is locked to, with buttons to reset the lock or make a new link.
 
-Click the **Kiosk** icon in the top navigation bar to open the Kiosk Admin panel.
+### 2. Choose light or dark
 
-The panel shows:
+Pick the design that suits your space. The link and QR code update to match. You can change it later and open the new link on the iPad.
 
-* The **Kiosk URL** — the unique link for your counter iPad
-* A **QR code** you can scan directly with the iPad camera
-* The **IP lock status** — which device is currently locked to this URL
-* Admin controls for resetting or regenerating the URL
+![The dark kiosk design: cart with tip and donation](../../.gitbook/assets/kiosk-cart-dark.webp)
 
-### 3. Open the URL on your counter iPad
+### 3. Open the link on the iPad
 
-On your counter iPad, open Safari and navigate to the Kiosk URL shown in the admin panel, or scan the QR code displayed there.
+On the counter iPad, scan the QR code with the camera or open the kiosk link in Safari.
 
 {% hint style="success" %}
-**Tip:** Add the kiosk to the iPad home screen for a fullscreen, app-like experience. In Safari, tap **Share → Add to Home Screen**.
+**Tip:** Add the kiosk to the iPad's home screen for a full-screen, app-like experience. In Safari, tap **Share › Add to Home Screen**.
 {% endhint %}
 
-On first load, the kiosk locks itself to the iPad's IP address. After that, visits from any other device on a different IP are silently blocked. This prevents clients from accidentally accessing the kiosk URL from their own phones.
+The first device that opens the link is locked to it, so clients can't open the kiosk from their own phones.
 
-### 4. Run a test transaction
+{% hint style="info" %}
+If your iPad uses a kiosk link from before December 2026, open the link from the setup window again to get the new light or dark design.
+{% endhint %}
 
-1. Open the POS on the staff device and add a client and service to the cart.
-2. The kiosk should automatically transition from the idle screen to the cart screen, showing the client's name and items.
-3. The client can select a tip on the kiosk. The tip amount syncs to the POS in real time.
-4. Process payment as normal from the POS.
+### 4. Run a test sale
+
+1. In the POS, add a client and a service.
+2. The kiosk shows the cart with the client's name and items.
+3. Choose a tip on the kiosk and check that it appears in the POS.
+4. Take the payment as usual.
 
 ***
 
 ## Kiosk screens
 
-### Idle
+### Waiting
 
-Displays your business name and logo. Shows when no sale is in progress. The kiosk resets to this screen automatically after each completed checkout.
+Shows your logo and business name while no sale is in progress. The kiosk returns here after every checkout.
 
-### Cart
+### Cart, tip and donation
 
-Shows the client's items, subtotal, tax, and total. If the cart contains tippable services, a tip panel appears with three preset percentages (15%, 20%, 25%), a "No tip" option, and an "Other amount" field for a custom tip.
+Shows the client's items and the total. When the sale includes services that can be tipped, the client can choose 15%, 20%, 25%, **No tip** or **Other tip amount**.
 
-### Processing
+When donations are turned on for your location, the client can also add a donation: **Round up** (when the total has cents), $1, $5, $10 or another amount. Tapping a donation again removes it.
 
-Shown when a terminal or cash payment is initiated by staff. Displays a context-appropriate message:
+### Scan to pay
 
-* **Terminal:** "Ready to pay — tap, insert or swipe your card on the reader"
-* **Cash/other:** "Your payment is being processed by staff"
+Shown when staff start a QR payment. The client scans the code with their phone camera and pays there. The screen shows the amount, a countdown and a **Cancel** button.
 
-### QR payment
+### Finish at the desk
 
-Shown when staff start a Stripe QR payment. Displays a QR code that the client scans with their phone camera to pay. Includes a countdown timer and a **Cancel** button.
+Shown when staff take payment on a card terminal, in cash or another way.
 
-### Thank you
+### Thank you and points
 
-Shown for 5 seconds after payment is confirmed. Displays the total charged, then resets to idle automatically.
+Thanks the client by name and shows the amount paid and any donation. When the client earns loyalty points on the sale, the screen shows the points earned and their new balance. It returns to the waiting screen after a few seconds.
 
 ***
 
-## Tip sync
+## Tips and donations stay in sync
 
-The kiosk tip panel pushes the client's selection back to the POS in real time. Staff can see the tip amount update in the POS tip field as the client makes their choice.
-
-**Rules:**
-
-* If a staff member has manually typed a tip in the POS, the kiosk cannot overwrite it.
-* If the tip was set by the kiosk, the client can change their selection freely and the POS will update each time.
-* The tip is reset to zero if the client cancels a QR payment, so they can choose again on the next attempt.
+* The client's tip appears in the POS tip field as they choose it.
+* If a staff member types a tip in the POS, the kiosk can't overwrite it.
+* If the client cancels a QR payment, the tip is reset so they can choose again.
+* A donation added on the kiosk appears as a **Donation** line in the POS. Donations are never taxed, discounted or tipped.
 
 {% hint style="info" %}
-**Important:** The tip is included in the total amount the POS passes to Stripe. The kiosk does not add the tip a second time — it displays the tip for the client's reference only.
+Donations are turned on by our team. Email [support@simplespa.com](mailto:support@simplespa.com) to collect donations for a charity or foundation.
 {% endhint %}
 
 ***
 
-## Canceling a payment
+## Lock and link controls
 
-The client can tap **Cancel** on both the QR screen and the Processing screen. Canceling:
+| Control        | When to use it                                                                               |
+| -------------- | -------------------------------------------------------------------------------------------- |
+| **Reset lock** | You replaced the iPad, or it moved to another network and the kiosk is now blocked           |
+| **New link**   | The kiosk link was shared by mistake, or you want the old link to stop working straight away |
 
-1. Notifies the server immediately to reset the checkout state.
-2. Returns the kiosk to the cart screen, showing the client's items.
-3. Resets the tip selection to zero.
-4. Lets staff retry with a different payment method.
-
-***
-
-## Admin controls
-
-These controls are in the Kiosk Admin panel (tap the Kiosk icon in the top navigation bar). They are intended for owners only.
-
-| Control           | When to use                                                                                                                  |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| **Reset IP Lock** | The iPad was replaced, moved to a different network, or the IP changed and the kiosk is now blocked                          |
-| **New URL**       | The kiosk URL was accidentally shared or you want to invalidate the old link immediately — the old URL stops working at once |
-
-After you generate a **New URL**, open the new URL again on the counter iPad.
+After you make a new link, open it again on the counter iPad.
 
 ***
 
 ## Frequently asked questions
 
-**Can the client pay directly from the kiosk without staff involvement?**\
-Not currently. Payment is always initiated from the POS by staff. The kiosk handles tip selection and displays the payment screen, but the charge is triggered from the staff device.
+**Can the client pay without staff?**\
+Not yet. Staff always start the payment in the POS. The kiosk handles the tip, the donation and the QR payment screen.
 
 **Does the kiosk work offline?**\
-No. The kiosk requires a live connection to the SimpleSpa server to poll for cart updates. It will show the idle screen if the connection is lost.
+No. The kiosk needs an internet connection. It shows the waiting screen if the connection drops.
 
-**Can I use the kiosk on an Android tablet or a desktop browser?**\
-Yes. The kiosk URL works in any modern browser. The fullscreen prompt uses the standard browser fullscreen API, which is supported on Android Chrome and desktop browsers. Safari on iPad supports "Add to Home Screen" for the best fullscreen experience.
+**Can I use an Android tablet or a computer?**\
+Yes. The kiosk link works in any modern browser. On an iPad, **Add to Home Screen** gives the best full-screen experience.
 
-**Can two locations share one kiosk iPad?**\
-No. Each kiosk URL is tied to a single location ID and is IP-locked to the first device that opens it. Each location needs its own iPad and its own URL.
+**Can two locations share one iPad?**\
+No. Each kiosk link belongs to one location and is locked to the first device that opens it.
 
-**What happens if staff close the POS mid-sale?**\
-When the POS modal is closed without completing a payment, the server is notified and the kiosk returns to the idle screen automatically.
-
-**The kiosk is stuck on a payment screen after a canceled sale. What do I do?**\
-This should resolve automatically within 2 seconds as the kiosk polls for updated state. If it persists, tap **Cancel** on the kiosk screen. If the Cancel button is not visible, refreshing the kiosk page in Safari will reset it to idle.
+**The kiosk is stuck on a payment screen after a cancelled sale.**\
+It usually clears within a couple of seconds. If not, tap **Cancel** on the kiosk, or reload the page.
 
 ## Related
 

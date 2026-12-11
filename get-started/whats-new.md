@@ -14,6 +14,154 @@ Some of the newest screens (the new dashboard, calendar look, booking wizard and
 {% endhint %}
 
 {% updates format="full" %}
+{% update date="2026-12-11" %}
+## Dejavoo Online and CardPointe for payments without the card present
+
+* **More certified payment integrations.** SimpleSpa now works with Dejavoo, CardPointe, Stripe and PayPal for card terminals, card-not-present payments, online booking and your online store. Our team sets each integration up with you: email [support@simplespa.com](mailto:support@simplespa.com).
+* **Dejavoo Online pay link.** Take a card payment when the client isn't at the counter. The card is typed on Dejavoo's secure page, never in SimpleSpa. Void or refund it from the receipt like any card payment.
+* **Cards on file with Dejavoo and CardPointe.** Save a client's card and charge it later from the POS with one tap. The card details stay with the processor.
+* **CardPointe refunds.** Refund a card-not-present CardPointe payment from the receipt. Before the batch settles it's voided; after, it's refunded.
+* **Online booking and the online store.** Deposits, "card required to book", and product, gift certificate and package purchases now work with Dejavoo Online or CardPointe when Stripe isn't connected. If Stripe is connected, Stripe is used.
+* **Simpler Terminals window.** Adding a terminal or payment link in **Settings › Terminals** asks what you're connecting and only shows the fields that integration needs.
+* **Faster appointments.** Opening an appointment and the **New** booking window are quicker, and walk-in sales reuse the same walk-in client on each tab and location.
+
+[Processing Credit Cards](../daily-operations/pos/processing-credit-cards.md) · [Cards on File](../daily-operations/pos/cards-on-file.md) · [Accepting Deposits for Bookings](../reports-and-marketing/online-booking/accepting-deposits-for-bookings.md)
+{% endupdate %}
+
+{% update date="2026-12-10" %}
+## Classes, class packs and kiosk checkout for Pro plans
+
+* **Classes on the calendar.** Classes show as cards with how many spots are booked. Tap one to see who's coming, add a client or check people in. Use **Everything / Appointments / Classes** to choose what the calendar shows.
+* **Today view** with a one-tap **Check in everyone**, quicker class setup, and no double-booking: times a teacher is teaching are no longer offered for appointments.
+* **Class emails.** Clients get a confirmation when you add them to a class and a reminder 24 hours before.
+* **Class packs.** Packages can include classes. A credit is used automatically when a client with a pack books, and returned if they cancel 12 or more hours before.
+* **Classes and packages online.** Choose which classes clients can book online. Your booking page has **Classes** and **Packages** in its top menu, and signed-in clients can book with a credit. Clients can see and cancel their classes in their account.
+* **Kiosk checkout** is now included in the Pro and Enterprise plans, with a light or dark design, donations and loyalty points on the thank-you screen.
+* **New form builder.** Edit questions right in the form with a live preview. **Duplicate** makes a full copy.
+* **Purchase orders.** Create an order for a vendor, receive it in full or in part, and add a reason when you adjust stock.
+* **Offline schedule.** If the internet goes down, SimpleSpa shows today's and tomorrow's schedule for your location instead of an error.
+* **Also:** 20-minute time slots, a clear signed-out screen, and names with curly apostrophes such as O'Brien are accepted.
+
+[Classes](../daily-operations/appointments/classes.md) · [Packages](../daily-operations/packages/) · [Checkout Kiosk](../daily-operations/appointments/checkout-kiosk.md) · [Forms](../daily-operations/forms/) · [Products](../daily-operations/products/)
+{% endupdate %}
+
+{% update date="2026-12-09" %}
+## Booking wizard: several services, same-time bookings and tip rules
+
+* **Add another service at any step** of the booking wizard, change the order with the ↑ arrow, or tick **Booking several services** so picking a service doesn't jump ahead.
+* **Same time, different staff.** Book a manicure and pedicure together: tap **Same time** on the second service and choose another staff member.
+* **Choose which services can be tipped.** Untick **Clients can tip on this service** for services like sauna sessions. Tips at checkout and on card terminals only count tippable services.
+* **New card capture page.** **Capture Card** emails clients a phone-friendly page where they can add a card with Apple Pay, Google Pay or any card, in their language. Nothing is charged.
+
+[New Appointment Wizard](../daily-operations/appointments/new-appointment-wizard.md) · [Services](../daily-operations/services/) · [Cards on File](../daily-operations/pos/cards-on-file.md)
+{% endupdate %}
+
+{% update date="2026-12-08" %}
+## Clearer booking confirmation, staff pages and a new setup wizard
+
+* **A clearer Confirm step** in the booking wizard, with the weekday next to the date and the day, time and price on the **Book appointment** button. Suggested extras appear as **Often booked with**.
+* **Suggest next appointment** shows whether the time is free with the client's usual staff member, or the nearest free times.
+* **Staff pages:** Clock In/Out with missed clock-out fixes and overnight shifts, a cleaner Commissions tab with per-category rates, and **What does this person do?** for choosing the services each person can be booked for.
+* **New businesses** get a simpler setup wizard with an **It's just me** option and a **Get set up** checklist.
+
+[New Appointment Wizard](../daily-operations/appointments/new-appointment-wizard.md) · [Staff](../daily-operations/staff/)
+{% endupdate %}
+
+{% update date="2026-12-07" %}
+## New-look POS and one switch for the new look
+
+* **One switch** turns the new look on or off for the dashboard, Appointments, the booking wizard and the POS.
+* **A cleaner POS** with service and product tiles, a client card with their credit or balance, compact Gift Card, Tip, Deposit and Discount buttons, and a friendlier tip screen for clients.
+* **Upsell ideas and client history** in the POS, with a short reason and a ready-to-say line for each suggestion.
+* **Camera barcode scanning** in the POS and when adding products.
+* **Stripe card readers.** Add a Stripe Reader S700 or S710, BBPOS WisePOS E or Verifone reader under **Settings › Locations**.
+* **Clock In/Out** shows who's working now, not in yet or finished today.
+
+[Switching to the New UI](new-ui.md) · [Recording a Sale](../daily-operations/pos/recording-a-sale.md) · [POS Terminal](../daily-operations/hardware/pos-terminal.md)
+{% endupdate %}
+
+{% update date="2026-12-06" %}
+## Park and Waitlist on the Appointments page
+
+* **Park** and **Waitlist** buttons are now on the Appointments page as well as the dashboard, with a count of who is waiting.
+* Paid online bookings that were interrupted are picked up within a few minutes.
+
+[Park Appointment](../daily-operations/appointments/park-appointment.md) · [Waitlist](../reports-and-marketing/online-booking/waitlist.md)
+{% endupdate %}
+
+{% update date="2026-12-05" %}
+## Cleaner online booking page and a new booking website
+
+* **One tidy services list** with prices and **Add** buttons lined up, and categories as tabs in a single scrolling row.
+* **Simpler header** with today's opening hours as a badge, and each service in the cart as its own card.
+* **Better on phones** and more of the page translated in every supported language.
+* **New booking website** (your /site page) with a welcome section, your most-booked services and your team as photo cards with **Book with** buttons.
+
+[The Online Booking Page](../reports-and-marketing/online-booking/the-online-booking-page.md) · [Your Website](../reports-and-marketing/website.md)
+{% endupdate %}
+
+{% update date="2026-12-04" %}
+## Family booking and a view-only staff role
+
+* **Book for the whole family.** Each service in the online cart has **Add another person**, so a parent can book for themselves and their children together. Each person gets their own client record.
+* **Staff (view only) role.** Therapists can see their schedule, client details and forms, while booking, editing and checkout stay with reception and managers.
+* **Resource warnings** in the New Appointment form when a room or piece of equipment is already in use.
+* The online "too many bookings" limit now only counts appointments made online.
+
+[Multiple Bookings](../reports-and-marketing/online-booking/multiple-bookings.md) · [Users](../daily-operations/users/)
+{% endupdate %}
+
+{% update date="2026-12-03" %}
+## Donations at checkout
+
+* For businesses that collect for a charity or foundation: a **Donation** option next to Tip, with any amount or **Round up**, $1, $5 or $10. Donations are never taxed, discounted, tipped or commissioned.
+* Donations are tracked separately in the Revenue, Staff Sales and Transactions reports and on the Daily Report.
+* Turned on by our team: email [support@simplespa.com](mailto:support@simplespa.com).
+
+[Reports](../reports-and-marketing/reports/)
+{% endupdate %}
+
+{% update date="2026-11-28" %}
+## Paid online bookings are always completed
+
+* If a client's page is interrupted after paying, for example while approving in their banking app, SimpleSpa creates the full booking within a few minutes, including multi-service bookings.
+* Clients who come back within 24 hours see their booking completed, or can finish the same payment without paying twice.
+* Bookings that can't be placed automatically appear under **Online deposits without an appointment** on the Appointments page, ready to book in one click.
+
+[Accepting Deposits for Bookings](../reports-and-marketing/online-booking/accepting-deposits-for-bookings.md)
+{% endupdate %}
+
+{% update date="2026-11-26" %}
+## New gift certificate designs and Apple Wallet
+
+* **Five designs with a live preview**, including a 58 mm receipt layout, in your color and with your logo. The printout, PDF and email match the preview.
+* **Occasion themes** such as Birthday, Mother's Day and Holidays, suggested automatically before each holiday.
+* **Apple Wallet.** Recipients can add a gift certificate to Apple Wallet from the email or the share link.
+* Clearer **Print**, **Email** and **Share** buttons on the receipt.
+
+[Gift Cards](../daily-operations/gift-cards/) · [Apple Wallet](../daily-operations/gift-cards/apple-wallet.md)
+{% endupdate %}
+
+{% update date="2026-11-25" %}
+## See more days at once when booking online
+
+* The date and time step lists the next days one under another with their open times, so clients scroll instead of pressing next day.
+* A cleaner week picker that fits on one row on phones, with a dot on days that have open times.
+
+[The Online Booking Page](../reports-and-marketing/online-booking/the-online-booking-page.md)
+{% endupdate %}
+
+{% update date="2026-11-23" %}
+## One-tap Apple Pay and Google Pay, and a clearer payment step
+
+* **Apple Pay, Google Pay and Link** appear as one-tap buttons at the top of the payment window for online booking and the online store.
+* **What's paid today** and what's due at the appointment show right above the button, which names the amount, for example **Pay $8.00 deposit**.
+* **Payment cancelled** offers **Try again** without losing the client's details.
+* **Better from Instagram and Facebook.** Clients can continue their booking after the app reloads the page, and these bookings are recorded with Instagram or Facebook as their source.
+
+[Accepting Deposits for Bookings](../reports-and-marketing/online-booking/accepting-deposits-for-bookings.md)
+{% endupdate %}
+
 {% update date="2026-11-23" %}
 ## Add-ons that take no time
 

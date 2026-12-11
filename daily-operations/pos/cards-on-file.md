@@ -1,7 +1,7 @@
 ---
 description: >-
-  View, charge and remove a client's saved cards, and understand the safety
-  check before charging a card.
+  View, charge and remove a client's saved cards, including cards saved with
+  Dejavoo Online or CardPointe, and the safety check before charging a card.
 icon: credit-card
 ---
 
@@ -31,7 +31,24 @@ Before charging a saved card, SimpleSpa compares the client's email and phone wi
 If you see the warning, check you have the right client before continuing. It usually means the card was saved to a different client with a similar name.
 {% endhint %}
 
+## Cards saved with Dejavoo Online or CardPointe
+
+If your location takes card-not-present payments with Dejavoo Online or CardPointe, cards are saved with that service, and the card details never reach SimpleSpa.
+
+* **Dejavoo Online.** The client's card is saved on Dejavoo's secure page with a $0 card check, so nothing is charged. In the client's profile it shows as **Saved with Dejavoo Online**. In the POS, a **Card on file** button with the card brand and last four digits appears next to the Dejavoo Online button. If a charge is declined, you can send a pay link for another card instead.
+* **CardPointe.** Tick the box to save the card in the CardPointe card window. The card is saved for the client and appears as a card on file button you can charge with one tap.
+* **Online booking.** When a deposit or card is required to book online, the client's card is saved automatically.
+
+{% hint style="warning" %}
+Only charge a saved card for amounts the client has agreed to, such as a balance, a no-show fee or a membership.
+{% endhint %}
+
+{% hint style="info" %}
+Our team sets up Dejavoo Online and CardPointe with you. Email [support@simplespa.com](mailto:support@simplespa.com) to get started.
+{% endhint %}
+
 ## Related
 
 * [Processing Credit Cards](processing-credit-cards.md)
+* [Accepting Deposits for Bookings](../../reports-and-marketing/online-booking/accepting-deposits-for-bookings.md)
 * [Memberships](../packages/memberships.md)
