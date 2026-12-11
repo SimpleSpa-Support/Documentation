@@ -1,25 +1,55 @@
 ---
 description: >-
-  What the Dashboard shows for a selected day, including online, expected,
-  unconfirmed, and canceled appointments.
+  What the Dashboard shows for a day: appointment totals, online bookings to
+  confirm, classes, the day's appointments and the Daily Report.
 ---
 
 # Overview
 
-The Dashboard shows your appointments, transactions, and receipts for a selected day.
+The Dashboard is your day at a glance: who's coming, what still needs confirming, and how the day's sales are going.
 
-## What you'll see
+<figure><img src="https://my.simplespa.com/img/docs/dashboard-new-look.webp" alt="The SimpleSpa Dashboard in the new look"><figcaption><p>The Dashboard with two online bookings to confirm, a class and the Daily Report</p></figcaption></figure>
 
-* **Online appointments (top):** If your business accepts online bookings, they appear at the top, marked as **online**. You should confirm them.
-* **Expected Appointment Arrivals (left):** The appointments expected for the day.
-* **Unconfirmed and Canceled appointments (right):** A quick view of appointments that still need confirmation or were canceled.
+## The top bar
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FuQZPIXQavZRp0aQ8kTbl%2FScreenshot%202024-07-03%20at%201.47.30%E2%80%AFPM.png?alt=media&#x26;token=37e271d5-634f-4517-9265-1c1ea3a55f5e" alt=""><figcaption><p>The SimpleSpa Dashboard</p></figcaption></figure>
+* **Date:** use the arrows to move a day, or the calendar button to pick a date.
+* **Add Appointment** opens the booking wizard. See [Creating an Appointment](../appointments/creating-an-appointment.md).
+* **Park** keeps a client on hold for later, and **Make a Sale** opens the POS.
+* The **⋮** menu has the **New look** switch, **Upcoming Birthdays** and **What's new**.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FdAmPte88DIT2wiyOntw3%2FScreenshot%202024-07-04%20at%202.06.20%E2%80%AFPM.png?alt=media&#x26;token=fd1eeea4-352b-4bb9-b06d-1abd61a3058d" alt=""><figcaption><p>The SimpleSpa Dashboard with Appointments</p></figcaption></figure>
+## Totals
+
+Three tiles count the day's appointments: **Total**, **Unconfirmed** and **Paid / Completed**.
+
+## Online Appointments
+
+New online bookings appear in an orange bar at the top. Click it to see each booking's date, client, service and staff. Confirm them so the client knows they're booked. See [Appointment Status](../appointments/appointment-status.md).
+
+## Classes
+
+The day's classes, with the time, instructor, how many places are taken and the price.
+
+## Daily Appointments & Overview
+
+The day's appointments, with filters at the top:
+
+* **All**
+* **Needs attention:** new, online and other appointments that aren't confirmed yet.
+* **Confirmed & done:** confirmed, arrived, paid and completed.
+* **Canceled / No-show**
+
+Click an appointment to open it. See [Viewing Appointments](viewing-appointments.md).
+
+## Daily Report
+
+The day's revenue against what's expected from the day's appointments, the number of receipts and the average ticket, plus appointments still to come, booked online, canceled or no-show, and walk-ins. A breakdown by payment type appears once sales are recorded.
+
+* **View Receipts** lists the day's receipts and **Balances** shows clients' open balances. See [Viewing Transactions](viewing-transactions.md).
+* **Open receipts** warns you about receipts that haven't been closed.
+* Use the print button to print the report.
 
 {% hint style="info" %}
-A new Dashboard and calendar look is available. To try it, open the Dashboard **⋮** menu and select **New UI**. The classic look is still available. See [New UI](../../get-started/new-ui.md).
+Prefer the classic look? Open the **⋮** menu and turn off **New look**. You can switch back at any time. See [Switching to the New UI](../../get-started/new-ui.md).
 {% endhint %}
 
 ## Related

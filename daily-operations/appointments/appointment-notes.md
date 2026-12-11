@@ -6,28 +6,27 @@ description: >-
 
 # Appointment Notes
 
-This page explains how to add notes to an appointment and how those notes carry over to future appointments.
+This page explains how to add notes to an appointment and how they carry over to the client's future appointments.
 
-## Adding or editing notes
+## Adding notes
 
-1. Click an appointment on the appointments page.
-2. Press **Edit** to add or edit notes for that appointment.
+* **When you book:** the **Client** step of the booking wizard has an **Appointment notes** box. These notes are internal; the client doesn't see them.
+* **On an existing appointment:** click the appointment, open the **Notes** tab, write your note and click **Save**.
 
-Notes are rich text. To format a note with bullets or bold, use the buttons in the editor.
+Notes are rich text: use the toolbar for bold, lists, colors and tables. **NOTE & SOAP Templates** inserts one of your note templates.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2F6XwiShWhuQI2eyDndLNt%2FScreenshot%202024-07-04%20at%209.46.03%E2%80%AFPM.png?alt=media&#x26;token=ef2ec5db-b286-46b0-a9d3-89201c39d75b" alt=""><figcaption><p>The appointment Edit tab, where you can change the appointment details and add rich-text notes</p></figcaption></figure>
-
-{% hint style="info" %}
-If you use the [Appointment Editor](appointment-editor.md), notes have their own **Notes** tab.
-{% endhint %}
+<figure><img src="https://my.simplespa.com/img/docs/appt-notes.webp" alt="The Notes tab of an appointment"><figcaption><p>The Notes tab, with NOTE &#x26; SOAP Templates</p></figcaption></figure>
 
 ## How notes carry over
 
-Notes saved in an appointment carry over to future appointments. They show up in the appointment popup window when the client books the same service again.
+Notes saved on an appointment show up again the next time the client books the same service, together with earlier notes for that service. This is useful for anything you need to remember from visit to visit, such as a color formula.
 
-This is useful when you need to keep notes on a recurring service for the same client. For example, save a hair coloring "formula" on the first appointment, and it appears on future appointments.
+The **Summary** tab also shows the client's own notes from their profile, so you see both at a glance.
+
+<figure><img src="https://my.simplespa.com/img/docs/appt-summary.webp" alt="An appointment&#x27;s Summary tab with Client notes"><figcaption><p>Client notes on the Summary tab</p></figcaption></figure>
 
 ## Related
 
+* [Appointment Editor](appointment-editor.md)
 * [Appointment Photos and Markup](appointment-photos-and-markup.md)
 * [Client Notes](../clients/notes.md)

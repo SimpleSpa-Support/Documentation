@@ -1,50 +1,60 @@
 ---
 description: >-
-  What each appointment status means, which statuses are set automatically, and
-  how to change a status.
+  What each appointment status means, which ones are set automatically, and how
+  to change a status.
 ---
 
 # Appointment Status
 
-Every appointment has a status. This page explains which statuses SimpleSpa sets automatically and how to change a status yourself.
+Every appointment has a status. It shows on the calendar as the appointment's color, and on the Dashboard it decides which filter the appointment appears under.
 
 ## Changing a status
 
-To change an appointment's status, click the appointment and then use the blue dropdown in the upper right of the popup.
+Open the appointment and click the status pill at the top of the window. All the statuses appear as chips: click one to change it straight away.
 
-## Statuses set automatically
+<figure><img src="https://my.simplespa.com/img/docs/appt-status-chips.webp" alt="The status chips at the top of an appointment"><figcaption><p>Click the status pill (here, Online) to show every status</p></figcaption></figure>
 
-| Status        | When it is set                                                                                                                             |
-| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| **New**       | When an appointment is created in SimpleSpa.                                                                                               |
-| **Online**    | When a client books the appointment online.                                                                                                |
-| **Paid**      | When the appointment is completed directly with the **Pay Now** button.                                                                    |
-| **Confirmed** | When the client confirms the appointment from their notification (if the \[CONFIRM] tag is used in the email or SMS appointment reminder). |
-| **Cancelled** | When the client cancels from their reminder link (if the \[CONFIRM] tag is used).                                                          |
+You can also change it on the **Edit** tab, in the **Status** field, then click **Save**.
 
-## New appointments
+## What each status means
 
-When you create an appointment in SimpleSpa, its status is set to **New**. At the end of the booking wizard, you can choose to mark the appointment as confirmed.
+| Status                 | Meaning                                                        | Set automatically                                                                |
+| ---------------------- | -------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| **New**                | Booked by your team, not confirmed yet.                        | When you create an appointment.                                                  |
+| **Request**            | The client has asked for this time and it isn't confirmed yet. |                                                                                  |
+| **Online**             | Booked by the client online, not confirmed yet.                | When a client books online.                                                      |
+| **Confirmed**          | The client knows about the appointment.                        | When the client confirms from their reminder, or you tick **Mark as confirmed**. |
+| **Confirmed (No SMS)** | Confirmed, without sending the client a confirmation text.     |                                                                                  |
+| **Arrived**            | The client is here.                                            |                                                                                  |
+| **Payment Due**        | The service is done but the client still owes payment.         |                                                                                  |
+| **Rebooked**           | The appointment was booked again from an earlier one.          |                                                                                  |
+| **Canceled**           | The appointment won't happen.                                  | When the client cancels from their reminder link.                                |
+| **NO-SHOW**            | The client didn't come.                                        |                                                                                  |
+| **Paid**               | Paid at checkout.                                              | When you complete the sale with **Pay Now**.                                     |
+| **Completed**          | Finished, with nothing left to do.                             |                                                                                  |
 
-If Text/SMS is enabled for your business, a confirmation text with the booking information goes to the client's number within 5-10 minutes of the booking being completed.
+The client can confirm or cancel from a reminder only when your email or SMS reminder includes the `[CONFIRM]` link. See [SMS Replies & Confirmations](../../reports-and-marketing/notifications/sms-replies-and-confirmations.md).
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FUkfdiWBczunnzA8r1iOI%2FScreenshot%202024-07-04%20at%202.13.08%E2%80%AFPM.png?alt=media&#x26;token=c4717be0-4025-44ae-abad-28e8ae7111bf" alt=""><figcaption><p>At the end of the booking wizard, checking this option marks the appointment as confirmed</p></figcaption></figure>
+## Confirming when you book
 
-## Online appointments
+On the last step of the booking wizard, tick **Mark as confirmed** to save the booking as confirmed. If text messages are turned on for your business, the client gets a confirmation text with the booking details within a few minutes.
 
-When a client books online, the appointment status is set to **Online**. To change it, click the appointment and change the status in the upper right of the appointment popup.
+<figure><img src="https://my.simplespa.com/img/docs/new-appt-5-confirm.webp" alt="Mark as confirmed on the Confirm step"><figcaption><p>Mark as confirmed, on the last step of the booking wizard</p></figcaption></figure>
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FUuxPupjpgIY8nsGPRnb0%2FScreenshot%202024-07-04%20at%202.11.02%E2%80%AFPM.png?alt=media&#x26;token=d6debdfe-8372-41f7-af5f-891ca8e00091" alt=""><figcaption><p>The status selection dropdown from an appointment</p></figcaption></figure>
+## Online bookings
+
+Online bookings arrive as **Online** and show in the orange **Online Appointments** bar on the Dashboard until you confirm them. See [Dashboard Overview](../dashboard/overview.md).
 
 ## No-shows and cancellations
 
-If a client does not show up for their appointment, select the **NO-SHOW** status.
-
 {% hint style="info" %}
-The **NO-SHOW** and **CANCELLED** statuses open up that time slot on your calendar for potential online bookings.
+**NO-SHOW** and **Canceled** free up that time on your calendar, so it can be booked again online.
 {% endhint %}
+
+Every status change is recorded with who made it and when, on the appointment's **Audit** tab. See [Appointment Editor](appointment-editor.md).
 
 ## Related
 
-* [SMS Replies and Confirmations](../../reports-and-marketing/notifications/sms-replies-and-confirmations.md)
+* [Appointment Editor](appointment-editor.md)
+* [SMS Replies & Confirmations](../../reports-and-marketing/notifications/sms-replies-and-confirmations.md)
 * [Appointment Checkout](appointment-checkout.md)
