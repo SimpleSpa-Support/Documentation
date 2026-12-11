@@ -6,6 +6,7 @@
 
 * [What's New](get-started/whats-new.md)
 * [Switching to the New UI](get-started/new-ui.md)
+* [AI in SimpleSpa](get-started/ai-in-simplespa.md)
 * [General](get-started/general.md)
 * [Adding your first Service/Staff](get-started/adding-your-first-service-staff.md)
 * [Creating your first Appointment](get-started/creating-your-first-appointment.md)

@@ -76,13 +76,13 @@ https://yourname.simplespa.com/?svc=123&staff=45&date=2026-12-05&time=14:30
 * If the time has been taken, the client sees a short message and picks another time.
 * The client can still change anything before confirming.
 
-Use these links anywhere you promote a single service: your Instagram bio, your Google Business Profile, a newsletter or a button on your website. Contact support if you need the ID of a service or staff member.
+Use these links anywhere you promote a single service: your Instagram stories and direct messages, your Google Business Profile, a newsletter or a button on your website. See [Sharing your booking link online](linking-and-embedding-online-booking.md#sharing-your-booking-link-online). Contact support if you need the ID of a service or staff member.
 
 ## Where bookings come from
 
 Links from AI assistants and from SimpleSpa emails carry a source tag, such as `utm_source=chatgpt.com` or `utm_source=email`. For bookings made on the new online booking page, SimpleSpa records where each booking came from, for example ChatGPT, Claude, an email link, Google, social media or a direct visit.
 
-You can tag links you share yourself in the same way, for example `?utm_source=instagram`.
+You can tag links you share yourself in the same way, for example `?utm_source=instagram`. Bookings made inside the Instagram or Facebook app are recorded as coming from Instagram or Facebook even when the link has no tag.
 
 ## Helping assistants recommend you
 
@@ -93,6 +93,7 @@ You can tag links you share yourself in the same way, for example `?utm_source=i
 
 ## Related
 
+* [AI in SimpleSpa](../../get-started/ai-in-simplespa.md)
 * [Rebooking Links in Emails](../notifications/rebooking-links-in-emails.md)
 * [Your Custom Booking URL](your-custom-booking-url.md)
 * [Linking & Embedding Online Booking](linking-and-embedding-online-booking.md)

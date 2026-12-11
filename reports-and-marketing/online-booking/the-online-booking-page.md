@@ -1,7 +1,8 @@
 ---
 description: >-
   What your clients see when they book online: steps, categories, choosing staff
-  for each service, saved details and the confirmation screen.
+  for each service, saved details, payment, booking from Instagram and the
+  confirmation screen.
 icon: calendar-check
 ---
 
@@ -70,7 +71,7 @@ Clients enter their name, mobile phone and email. The chosen date and time sit a
 
 * Tap **Add details** for optional details (date of birth, address), and add **notes for the business**.
 * Tap **Add gift certificate** or **Add discount code**. These are added to the booking notes for your team to apply at checkout.
-* Accept your **booking terms**, if you've set them.
+* Accept your **booking terms**, if you've set them. The terms stay closed until the client taps **view**.
 
 ### Remember my details
 
@@ -82,7 +83,20 @@ Details are saved only in that device's browser, and only after a booking is com
 
 ## Payment
 
-If your location requires payment, the client pays a deposit or saves a card before the booking is confirmed. See [Accepting Deposits for Bookings](accepting-deposits-for-bookings.md).
+If your location requires payment, the bottom of the **Your info** step shows what is **due today** and what is due **at your appointment**, and the button names the amount, for example **Pay $8.00 deposit**. The client then pays in a secure payment window, with one-tap Apple Pay, Google Pay or Link where available.
+
+If the client closes the payment window, they can tap **Try again** without re-entering anything. See [Accepting Deposits for Bookings](accepting-deposits-for-bookings.md).
+
+## Booking from Instagram and Facebook
+
+When a client taps your booking link inside the Instagram or Facebook app, the page opens in that app's own browser. The booking page adapts to it:
+
+* **Continue your booking.** These apps often reload the page when a client switches to another app. The services, date, time and contact details the client already chose are kept on their phone for 30 minutes, and a **Continue your booking** card takes them straight back to where they were.
+* **Faster payment on Android.** When a deposit or card is required, an **Open in Chrome** button opens the same booking (services, date and time) in Chrome, where Google Pay and saved cards are available. The client can also **Continue here**.
+* **Apple Pay on iPhone.** Instagram and Facebook don't allow Apple Pay or opening Safari directly, so a short line under the button shows how to open the page in Safari, with a **Copy link** button. Clients can always pay by card or Link without leaving the app.
+* **Booking source.** These bookings are recorded as coming from Instagram or Facebook, even when the app hides where the visit came from.
+
+Nothing changes for clients who book in Safari, Chrome or another browser. See [Sharing your booking link online](linking-and-embedding-online-booking.md#sharing-your-booking-link-online).
 
 ## Confirmation
 
@@ -98,4 +112,5 @@ On phones and small screens, buttons are larger, long service descriptions are s
 
 * [Your Custom Booking URL](your-custom-booking-url.md)
 * [Linking & Embedding Online Booking](linking-and-embedding-online-booking.md)
+* [Accepting Deposits for Bookings](accepting-deposits-for-bookings.md)
 * [Custom Theme & Fonts](custom-theme-and-fonts.md)
