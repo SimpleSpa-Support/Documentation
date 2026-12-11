@@ -1,16 +1,27 @@
 ---
 description: >-
-  Require a resource such as a room, machine or piece of equipment for a service
-  to avoid double bookings.
+  Set up resources such as rooms, machines or equipment, and require them for a
+  service to avoid double bookings.
 ---
 
 # Assigning Resources to a Service
 
-This page explains how you require resources for a service so that finite equipment, machines and rooms are not double booked.
+This page explains how you set up resources and require them for a service so that finite equipment, machines and rooms are not double booked.
+
+## Setting up resources
+
+Resources are managed on the [Staff](https://my.simplespa.com/staff.php) page, in the **Resources** tab.
+
+1. Open the **Resources** tab and click **+ Resource**.
+2. Enter the **Name**, and optionally a **Description** (what it is, where it is).
+3. Set the **Capacity**: how many appointments can use the resource at the same time. For example, a room with two treatment beds has a capacity of 2.
+4. Save.
+
+Each resource in the list shows its capacity and which services use it, or **Not used by any service**. Click a resource's row to edit it. To delete a resource, click **Delete**, then confirm in the list, or click **Keep** to cancel.
 
 ## Adding resources to a service
 
-If you have resources set up, you can add them to a service:
+Once you have resources set up, you can add them to a service:
 
 1. In the **Edit Service** prompt, check the **Requires Resource** checkbox.
 2. In the new area that appears, add the available resources to the service.
@@ -34,3 +45,4 @@ When resources are available, you can switch to a resource calendar view from th
 
 * [Fields and Service Settings](fields-and-service-settings.md)
 * [Calendar](../appointments/calendar.md)
+* [Managing Staff](../staff/managing-staff.md)

@@ -26,6 +26,12 @@ A step bar shows where the client is:
 
 Clients can tap an earlier step to go back and change their services or time. Once a service is selected, a **Restart** button next to the step bar clears the booking and starts again.
 
+## Welcome message
+
+You can show a short message to clients at the top of the booking page, under the step title, for example parking instructions or what to bring to a first visit.
+
+Set it in **Settings → Locations → (your location) → Website Tools → Welcome Message**. Simple formatting is kept; anything unsafe, such as scripts, is removed. Leave the field empty to show no message.
+
 ## Choosing services
 
 ![The Services step: search, staff row, category buttons and the Selected services panel](../../.gitbook/assets/ob6-services.webp)
@@ -44,7 +50,7 @@ When staff selection is enabled for your location:
 * Each selected service has its own **With** picker, so a client can book a manicure with one technician and brow lamination with another in the same booking.
 * Changing the staff member at the top doesn't clear services already in the cart. The new choice applies to services added next.
 
-Only staff with the service's category assigned appear. See [Assigning Specialties](../../daily-operations/staff/assigning-specialties.md).
+Only staff with the service's category assigned appear. See [Assigning Specialties](../../daily-operations/staff/assigning-specialties.md). To send clients straight to one staff member, share that person's [direct booking link](../../daily-operations/staff/fields-and-settings.md).
 
 ## Picking a time
 

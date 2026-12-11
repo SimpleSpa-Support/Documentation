@@ -10,7 +10,7 @@ icon: calendar-plus
 The new wizard walks you through a booking in five steps: **Service → Staff → Date & Time → Client → Confirm**. Steps you've already answered are skipped automatically.
 
 {% hint style="info" %}
-The wizard is part of the New UI. Turn it on with the wizard toggle in the calendar toolbar. See [Switching to the New UI](../../get-started/new-ui.md).
+The wizard is part of the new look. Turn it on with the **New look** switch. See [Switching to the New UI](../../get-started/new-ui.md).
 {% endhint %}
 
 ## Book an appointment
@@ -53,21 +53,33 @@ Search by name or mobile number, choose **Walk-in**, or create a new client with
 {% step %}
 ### Confirm
 
-Review the booking and save. See the options on the Confirm step below.
+Check the **Booking** card, then click **Book appointment**. See the Confirm step below.
 {% endstep %}
 {% endstepper %}
 
-## Options on the Confirm step
+## The Confirm step
+
+The Confirm step shows everything on one screen, from top to bottom:
+
+| Part                        | What it shows or does                                                                                                                                                                                        |
+| --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Booking**                 | One card with the service, staff, client, date and price. The date starts with the weekday (for example **Mon, Dec 21, 2026**), so a wrong day is easy to spot.                                              |
+| **Price and length checks** | Shown under the Booking card when this staff member has their own price for the service, or when the client's last visit for it had a different price or length. Tap the button to use that price or length. |
+| **Options**                 | **Mark as confirmed**, **Staff Requested** and **Email booking details**, together in one card. See below.                                                                                                   |
+| **Often booked with**       | Services that are often booked with the one you chose. The top three are shown first, with **Show more** for the rest. Tap a suggestion to add it.                                                           |
+| **Client history**          | Past visits and the last appointment notes.                                                                                                                                                                  |
+| **Book appointment**        | The button shows the day, time and price it will book, for example **Book appointment · Mon, Dec 21 · 10:00am · $75.00**.                                                                                    |
+
+### Options
 
 | Option                      | What it does                                                                                                                                                             |
 | --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Client history**          | Shows past visits and the last appointment notes.                                                                                                                        |
-| **Warnings**                | Flags an outstanding balance, a price or duration that differs from the client's last visit, or a phone number shared with a client of a different name.                 |
-| **Match last visit**        | Applies the client's previous duration, previous price, or both, in one tap.                                                                                             |
-| **Frequently added**        | Suggests services that are often booked with this one. Tap a suggestion to add it.                                                                                       |
-| **Mark as confirmed**       | Saves the booking as already confirmed.                                                                                                                                  |
+| **Mark as confirmed**       | Saves the booking as already confirmed. It only appears when the location has SMS credits.                                                                               |
 | **Staff Requested**         | Records that the client asked for this staff member. It applies to every service in the booking. It's hidden for walk-ins and when no specific staff member is assigned. |
+| **Email booking details**   | Emails the client their booking confirmation when you finish booking.                                                                                                    |
 | **Block this time instead** | Turns the slot into a blocked time without starting over.                                                                                                                |
+
+The wizard also warns you about an outstanding balance, and about a phone number shared with a client of a different name.
 
 {% hint style="success" %}
 Staff Requested bookings show a pink heart badge in the [Appointment Editor](appointment-editor.md), so the whole team can see the client asked for that person.

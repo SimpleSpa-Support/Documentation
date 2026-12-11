@@ -1,55 +1,43 @@
 ---
 description: >-
-  Turn on the new dashboard, calendar, booking wizard and appointment editor, or
-  switch back to the classic screens.
+  Turn on the new look for the dashboard, calendar, booking wizard, appointment
+  editor and POS with one switch, or switch back to the classic screens.
 icon: wand-magic-sparkles
 ---
 
 # Switching to the New UI
 
-SimpleSpa has a refreshed set of screens that you can turn on when you're ready. The classic screens stay available, and you can switch back at any time.
+SimpleSpa has a refreshed set of screens, called the **New look**. One switch turns it on or off everywhere, and you can switch back to the classic screens at any time.
 
-## What the New UI includes
+## What the new look includes
 
-| Area         | What changes                                                                                                                  |
-| ------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Dashboard    | A cleaner dashboard layout.                                                                                                   |
-| Calendar     | A lighter calendar with clearer staff column headers, gridlines and a **Today** button.                                       |
-| Booking      | The [New Appointment Wizard](../daily-operations/appointments/new-appointment-wizard.md) replaces the classic booking window. |
-| Appointments | Clicking an appointment opens the [Appointment Editor](../daily-operations/appointments/appointment-editor.md).               |
+| Area         | What changes                                                                                                                                                                     |
+| ------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Dashboard    | A cleaner dashboard layout.                                                                                                                                                      |
+| Calendar     | A lighter calendar with clearer staff column headers, gridlines and a **Today** button.                                                                                          |
+| Booking      | The [New Appointment Wizard](../daily-operations/appointments/new-appointment-wizard.md) replaces the classic booking window.                                                    |
+| Appointments | Clicking an appointment opens the [Appointment Editor](../daily-operations/appointments/appointment-editor.md).                                                                  |
+| POS          | A checkout that fits any screen, with service and product tiles, a client card and a friendlier tip screen. See [Recording a Sale](../daily-operations/pos/recording-a-sale.md). |
 
-## Turn on the new dashboard and calendar look
+## Turn the new look on or off
 
-{% stepper %}
-{% step %}
-### Open the menu
+The **New look** switch is in three places. Use whichever is closest:
 
-On the dashboard, click the **⋮** menu at the top right.
-{% endstep %}
+* On the **Appointments** toolbar.
+* In the dashboard menu (the **⋮** at the top right).
+* At the end of the POS cart.
 
-{% step %}
-### Choose New UI
-
-Select **New UI**. The dashboard and calendar reload with the new look.
-{% endstep %}
-{% endstepper %}
-
-## Turn on the new booking wizard and appointment editor
-
-{% stepper %}
-{% step %}
-### Go to the calendar
-
-Open **Appointments**.
-{% endstep %}
-
-{% step %}
-### Use the wizard toggle
-
-Click the wizard toggle button in the calendar toolbar to switch between the new wizard and the classic booking flow.
-{% endstep %}
-{% endstepper %}
+The same choice applies to the dashboard, Appointments, the booking wizard and the POS.
 
 {% hint style="info" %}
-These choices are saved on each computer or tablet. If your front desk uses several devices, switch each one.
+The choice is saved on each computer or tablet. If your front desk uses several devices, switch each one.
 {% endhint %}
+
+## New businesses
+
+Businesses created on or after 1 December 2026 start with the new look already on. They can switch to the classic screens with the same **New look** switch.
+
+## Related
+
+* [What's New](whats-new.md)
+* [New Appointment Wizard](../daily-operations/appointments/new-appointment-wizard.md)

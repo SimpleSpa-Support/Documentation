@@ -6,7 +6,7 @@ description: Override a staff member's regular schedule for a specific week.
 
 This page shows you how to set a custom schedule for a staff member for a specific week.
 
-1. Select the week.
+1. Choose the week. Use **‹** and **›** to move one week back or forward, **This week** to return to the current week, or the blue date button to jump to any week.
 2. Set the days and time availability for that week.
 3. Click **Save**. The custom schedule overrides the general calendar for that week.
 

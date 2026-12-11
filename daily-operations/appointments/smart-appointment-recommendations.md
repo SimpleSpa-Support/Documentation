@@ -1,7 +1,7 @@
 ---
 description: >-
   Let SimpleSpa suggest a client's next appointment based on their past booking
-  history.
+  history, and pick a time that is actually free.
 ---
 
 # Smart Appointment Recommendations
@@ -18,7 +18,7 @@ When you open an existing appointment on your calendar, SimpleSpa reviews the cl
 * Detect their typical booking cadence (for example, every 2 weeks or every month).
 * Recognize their preferred time of day and staff member.
 
-It then recommends the next best appointment to keep the client on their usual schedule.
+It then recommends the next best appointment to keep the client on their usual schedule, and checks whether that time is free.
 
 ## Using Smart Appointment Recommendations
 
@@ -36,20 +36,25 @@ Look for the lightning icon in the appointment dialog toolbar. This is the **Sma
 {% endstep %}
 
 {% step %}
-### View the suggested booking
+### View the suggested next visit
 
-After a quick analysis, a pop-up shows the recommended:
+After a quick analysis, a **Next visit** card shows the recommended:
 
 * **Service** (for example, “Awesome Cut”)
-* **Date** (for example, “2025-09-12”)
-* **Time** (for example, “14:00”)
+* **Date and time**
 * **Staff** (if a clear preference is found)
+
+Under it, SimpleSpa shows whether that time is free with that staff member:
+
+* **Available**: the suggested time is free.
+* **Nearest free time**: the suggested time is taken, so the closest free time is shown instead.
+* **No free time found**: the staff member has no free time in the next 2 weeks. Choose another time when booking.
 {% endstep %}
 
 {% step %}
-### Apply the recommendation
+### Pick a time and book
 
-Use the suggested details to quickly create a new booking for the client.
+Under **Pick a time**, choose one of 2–3 free times. The selected time is highlighted. Then use the suggestion to create the booking. With the new look on, **Book with wizard** opens the [New Appointment Wizard](new-appointment-wizard.md) with the service, staff, date and time already filled in.
 {% endstep %}
 {% endstepper %}
 
