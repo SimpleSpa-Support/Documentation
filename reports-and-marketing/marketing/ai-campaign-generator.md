@@ -58,13 +58,9 @@ Here are some pre-written ideas you can use:
 * **Be specific:** mention the service, timing or reason for your promotion.
 * **Edit before submitting:** AI-generated content is editable, so make it personal.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2Fl9RXMI3Loi8R1LG8LXzv%2FScreenshot%202025-05-10%20at%207.59.24%E2%80%AFPM.png?alt=media&#x26;token=014aea92-ce46-4af8-8c6c-e5273c9da9ff" alt=""><figcaption><p>The Generate with AI button in the SimpleSpa Marketing Tools</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/marketing-new-campaign.webp" alt="Generate with AI is at the top right of New campaign"><figcaption><p>Generate with AI is at the top right of New campaign</p></figcaption></figure>
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2Fahys4Umz1M2thcnT6YVa%2FScreenshot%202025-05-10%20at%207.59.11%E2%80%AFPM.png?alt=media&#x26;token=f9dd56f7-0ccd-4e6a-b379-40acb52cae33" alt=""><figcaption><p>The AI prompt screen. Select one of the sample campaigns or enter your own description.</p></figcaption></figure>
-
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FlRsCSomYGBYZCAF4cKsU%2FScreenshot%202025-05-10%20at%207.59.35%E2%80%AFPM.png?alt=media&#x26;token=7e8899d8-9c11-416b-bdfa-4b0d2e4ea757" alt=""><figcaption><p>AI-generated Subject and SMS/Text fields</p></figcaption></figure>
-
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FROrJGFRVX41EvQcwIEws%2FScreenshot%202025-05-10%20at%208.00.01%E2%80%AFPM.png?alt=media&#x26;token=e7d49ffe-9f06-4748-a741-6390be1bc696" alt=""><figcaption><p>AI-generated email campaign</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/marketing-ai-prompt.webp" alt="Pick a sample campaign or describe your idea, then press Generate"><figcaption><p>Pick a sample campaign or describe your idea, then press Generate</p></figcaption></figure>
 
 ***
 

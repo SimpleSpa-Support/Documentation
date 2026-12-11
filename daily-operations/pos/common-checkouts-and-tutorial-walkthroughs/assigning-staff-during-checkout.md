@@ -16,15 +16,15 @@ The assigned staff member receives a commission if they have commissions enabled
 
 ## Changing the assigned staff
 
-1. Click the area that shows either **NO STAFF ASSIGNED** or the staff member's name.
+1. Click **NO STAFF ASSIGNED**, or the staff member's name, under the service in the cart.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FBMuhRyQRrAA0KlqK1syE%2Fimage.jpeg?alt=media&#x26;token=2adc3365-c8d4-4650-a132-37fffa8e8798" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/pos-cart.webp" alt="Lines without a staff member show NO STAFF ASSIGNED"><figcaption><p>Lines without a staff member show NO STAFF ASSIGNED</p></figcaption></figure>
 
-2. In the prompt that appears, select the staff member for that service.
+2. Choose the staff member in the **Staff** list and click **UPDATE**.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2Fg0qq3QSdWlVMVjQUUOmc%2Fimage.png?alt=media&#x26;token=bbbb7aed-cee9-4d48-880d-d8a9a5761739" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/pos-staff-picker.webp" alt="Choosing the staff member for a service"><figcaption><p>Choosing the staff member for a service</p></figcaption></figure>
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FmmATXYwfBOI9Gcw1Dhgd%2Fimage.png?alt=media&#x26;token=feb681c9-106f-47f4-813e-a00ce4fe73e9" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/pos-tip-section.webp" alt="Both services now assigned to Brenda Nailer"><figcaption><p>Both services now assigned to Brenda Nailer</p></figcaption></figure>
 
 ## Related
 

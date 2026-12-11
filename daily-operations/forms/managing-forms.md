@@ -16,43 +16,47 @@ SimpleSpa has integrated forms, so you can quickly add your own custom intake fo
 {% step %}
 ### Open the Add Form prompt
 
-Press the **Add Form** button.
+Press the **+ Form** button at the top right of the **Forms** page.
 {% endstep %}
 
 {% step %}
 ### Enter a name and description
 
-Enter the **Name** of the form and a description. Make sure the description clearly tells your client what the form is about.
+Enter the **Name** of the form. Click **More options** to add a description and turn on **Private** or **Prompt once**. Make sure the description clearly tells your client what the form is about.
 {% endstep %}
 
 {% step %}
 ### Save
 
-Press **Save** to go to the Form Editor, where you add your questions.
+Press **Create & add questions** to go to the form editor, where you add your questions.
 {% endstep %}
 {% endstepper %}
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FLdGg7JXEmkGsAfECz7HY%2FScreenshot%202024-07-13%20at%206.06.06%E2%80%AFPM.png?alt=media&#x26;token=d4ebf857-60ea-447b-80b9-5f43ead1aa48" alt=""><figcaption><p>The Add Form button in the SimpleSpa Forms page</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/forms-list.webp" alt="The Forms page; + Form is at the top right"><figcaption><p>The Forms page; + Form is at the top right</p></figcaption></figure>
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FarHClUBND0fSTvnlDW3d%2FScreenshot%202024-07-13%20at%206.06.21%E2%80%AFPM.png?alt=media&#x26;token=1d995896-199f-4a64-9373-96d983c044a6" alt=""><figcaption><p>Add Form prompt in SimpleSpa</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/form-add.webp" alt="The Add Form window"><figcaption><p>The Add Form window</p></figcaption></figure>
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FJlyAAfD06lRaoXqEvhN6%2FScreenshot%202024-07-13%20at%206.06.55%E2%80%AFPM.png?alt=media&#x26;token=912cf3c2-1899-409f-a751-8c52da6dc371" alt=""><figcaption><p>Form Data Entry - the next step after completing the Add Form prompt</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/form-editor.webp" alt="The form editor, with your questions on the left and a live preview on the right"><figcaption><p>The form editor, with your questions on the left and a live preview on the right</p></figcaption></figure>
 
 ## Editing a Form
 
-At any time, press the pencil button next to a form. A window opens where you can:
+At any time, press the pencil button next to a form. The editor opens with your questions on the left and a **Live preview** of what clients see on the right. You can:
 
-* Edit the **Name** and **Description**
-* Change the order of your questions
-* Remove questions you have added
+* Add new questions at the bottom
+* Copy a question with the copy button on its right
+* Add questions from **A template** or from **Pasted text (Word, PDF)** with **Add from**
+* Start a new version of the form with **Duplicate**
+* Open a full **Preview**
 
-Click **Edit** at the top of the popup to expand the editor and change the name, description and form settings.
+Click **Form settings** at the top to change the name, description, **Private Form** and **Prompt Once**, then press **Save**.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FdmrCqnJUNws4wVhDiNhM%2FScreenshot%202024-07-13%20at%206.08.09%E2%80%AFPM.png?alt=media&#x26;token=cd0c0742-3a63-4818-a23b-65282cfaacd2" alt=""><figcaption><p>Editing the main form settings</p></figcaption></figure>
+{% hint style="info" %}
+Once clients have filled in a form, the questions they answered are locked so their answers stay accurate. You can still add new questions at the end. To reword a locked question, use **Duplicate** to start a new version of the form.
+{% endhint %}
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FXYQo1t8vfFgdidUyl2Mg%2FScreenshot%202024-07-13%20at%206.08.38%E2%80%AFPM.png?alt=media&#x26;token=310b96bf-841a-4d7b-bbbc-94e4b64f304e" alt=""><figcaption><p>The Edit Form prompt showing the form field entries</p></figcaption></figure>
+The **Responses** tab lists the responses clients have submitted for this form.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FXuUBZ7aKGNAmGkWlpzYk%2FScreenshot%202024-07-13%20at%206.09.10%E2%80%AFPM.png?alt=media&#x26;token=13378eda-8850-41d8-b581-c5e7fb8d65a0" alt=""><figcaption><p>Form field editing in SimpleSpa</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/form-settings.webp" alt="Form settings opened at the top of the editor"><figcaption><p>Form settings opened at the top of the editor</p></figcaption></figure>
 
 ## Related
 

@@ -10,47 +10,51 @@ This page shows you how to add and edit clients, save a credit card on file, and
 
 ## Adding Clients
 
-To add a client, click the **+Client** button on the **Clients** page. This opens the **Add Client** prompt.
+To add a client, click **+ Client** at the top right of the **Clients** page. This opens the **Add Client** window.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FwfiWHulaT1pkkI4a6Ryr%2FScreenshot%202024-07-10%20at%2011.53.38%E2%80%AFPM.png?alt=media&#x26;token=b21a3e98-10c9-4ab5-af4c-3321e17d0fbc" alt=""><figcaption><p>The Add Client button on the Clients page</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/clients-list.webp" alt="The Clients page. The + Client button is at the top right."><figcaption><p>The Clients page. The + Client button is at the top right.</p></figcaption></figure>
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2Ft6zpChfQcPBWwL7bmKx3%2FScreenshot%202024-07-10%20at%2011.54.34%E2%80%AFPM.png?alt=media&#x26;token=de2f7c80-948e-4f8b-93e5-1f559d4c6af2" alt=""><figcaption><p>The Add Client prompt</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/client-add.webp" alt="The Add Client window"><figcaption><p>The Add Client window</p></figcaption></figure>
 
-The **Add Client** prompt has many input fields. Use the **Check Duplicate** button to quickly check whether a client with the information you entered already exists.
+The **Add Client** window has fields for contact details, address, birthday, notes and notification preferences. Use the **Check Duplicate** button to quickly check whether a client with the information you entered already exists.
 
 ## Editing Clients
 
-To edit a client, click the pencil button on the right side of that client's row in the client table.
+To edit a client, click the pencil button on the right of that client's row. The client window opens on the **Edit** tab. The other tabs show the client's profile summary, files, images, notes, appointments, classes, transactions, packages and forms.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FjuZV54nxgWLzS5aSypGn%2FScreenshot%202024-07-10%20at%2011.57.18%E2%80%AFPM.png?alt=media&#x26;token=3c726755-47e8-45ff-9d21-11a262e831ef" alt=""><figcaption><p>The Edit Client button</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/client-edit.webp" alt="The client window, Edit tab"><figcaption><p>The client window, Edit tab</p></figcaption></figure>
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FqKkNhZ7pOksmsUm7oMhS%2FScreenshot%202024-07-11%20at%2012.03.20%E2%80%AFAM.png?alt=media&#x26;token=0d1baa8d-1244-49b4-bf4a-38dd40cc3170" alt=""><figcaption><p>The Edit Client prompt and the available fields</p></figcaption></figure>
+## The client profile
+
+The **Profile** tab shows a summary of the client: contact details, total sales, appointments, reliability (no-shows and cancellations), balance and loyalty points.
+
+<figure><img src="https://my.simplespa.com/img/docs/client-profile.webp" alt="The client Profile tab"><figcaption><p>The client Profile tab</p></figcaption></figure>
 
 ## Adding a Credit Card
 
-To save a credit card on file, your account must first be connected to Stripe.
+To save a credit card on file, your location must be connected to Stripe or CardPointe.
 
 {% stepper %}
 {% step %}
 ### Open your payment settings
 
-Go to **Settings → Locations → (your location) → Payments & Tax Rates**.
+Go to **Settings → Locations → (your location) → Payments**.
 {% endstep %}
 
 {% step %}
 ### Connect with Stripe
 
-Scroll to the bottom of the tab and connect with Stripe. Once connected, you can capture credit cards in SimpleSpa using your Stripe account.
+Connect Stripe, or contact us to set up CardPointe. Once connected, you can save cards in SimpleSpa.
 {% endstep %}
 
 {% step %}
 ### Add the card from the client
 
-Edit the client and add the card in the **Add Credit Card** prompt.
+Edit the client. In the **Credit Card** box, choose **Stripe** or **CardPointe**, then click **+ Credit Card** (Stripe) or **Enter Manually** (CardPointe) and type the card.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FXsw9EjaRAL0Vn35i5T87%2FScreenshot%202024-07-11%20at%2012.16.21%E2%80%AFAM.png?alt=media&#x26;token=4c3d4b69-8334-40af-9cc9-ac6fa9484049" alt=""><figcaption><p>The Add Credit Card prompt in Edit Client</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/client-add-card.webp" alt="Adding a card with CardPointe"><figcaption><p>Adding a card with CardPointe</p></figcaption></figure>
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FUpGt8yIlv8TqORYE42r5%2FScreenshot%202024-07-11%20at%2012.16.34%E2%80%AFAM.png?alt=media&#x26;token=9ca2d962-4837-401d-b206-f2167b5a2094" alt=""><figcaption><p>A captured card and the available options in the Edit Client tab</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/client-card-box.webp" alt="The Credit Card box in the Edit tab. Choose Stripe or CardPointe above it."><figcaption><p>The Credit Card box in the Edit tab. Choose Stripe or CardPointe above it.</p></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
@@ -68,9 +72,9 @@ Go to the **Clients** page.
 {% step %}
 ### Click Merge
 
-In the list controls, click the **Merge** button.
+Click the **Merge** button (the arrows icon) in the buttons above the list.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2Foiw1PboqEowWBZQnjFhz%2FScreenshot%202024-07-10%20at%203.21.23%E2%80%AFPM.png?alt=media&#x26;token=0c92912e-e5b3-446f-aef3-1174607cd863" alt=""><figcaption><p>The Merge button on the Clients page</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/clients-toolbar.webp" alt="The list buttons: export, print and Merge"><figcaption><p>The list buttons: export, print and Merge</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -78,7 +82,7 @@ In the list controls, click the **Merge** button.
 
 Follow the instructions that appear so the client profiles merge successfully.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FtqdEu6VtIDBg1TNw9ufU%2FScreenshot%202024-07-10%20at%203.21.45%E2%80%AFPM.png?alt=media&#x26;token=47f4b23a-a790-4b78-8581-01c85006e142" alt=""><figcaption><p>The Merge prompt with instructions on how to merge</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/client-merge.webp" alt="The Merge window"><figcaption><p>The Merge window</p></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 

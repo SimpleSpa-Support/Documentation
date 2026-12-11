@@ -8,53 +8,80 @@ description: >-
 
 The SimpleSpa Calendar shows your entire business schedule, with all your appointments and all your staff, in a single window.
 
-* **Colors:** An appointment's color changes with its status. For example, a completed appointment appears green, unless you change the color in your settings.
+* **Colors:** An appointment's color changes with its status. For example, a paid appointment appears green, unless you change the colors in your location settings.
 * **White slots** are free slots that you can book.
 * **Grey slots** are non-working hours. Breaks appear in a lighter shade of the non-working color.
 * **Drag and drop:** Drag an appointment to a different time slot, or to a different staff member's column to reassign it.
-* **Click** any appointment to open it.
+* **Click** any appointment to open it, or click an empty slot to book it.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FPP6uVui3zhDBIsCJsWlJ%2FScreenshot%202024-07-04%20at%202.09.34%E2%80%AFPM.png?alt=media&#x26;token=a255ebde-e8d2-43b8-98bb-109348e3dbca" alt=""><figcaption><p>The SimpleSpa Appointments page</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/calendar-page.webp" alt="The Appointments page in the new look"><figcaption><p>The Appointments page</p></figcaption></figure>
 
-{% hint style="info" %}
-A cleaner calendar look is available with the New UI. See [Switching to the New UI](../../get-started/new-ui.md).
-{% endhint %}
+## The toolbar
+
+<figure><img src="https://my.simplespa.com/img/docs/calendar-toolbar.webp" alt="The Appointments page toolbar"><figcaption><p>The toolbar at the top of the Appointments page</p></figcaption></figure>
+
+From left to right:
+
+* **New** opens the booking wizard. See [Creating an Appointment](creating-an-appointment.md).
+* **New look** switches between the new and the classic look. See [Switching to the New UI](../../get-started/new-ui.md).
+* **Search** finds appointments by client name or phone number.
+* **Park** keeps a client's request on the waitlist. See [Park Appointment](park-appointment.md).
+* **Everything**, **Appointments** and **Classes** choose what the calendar shows.
+* **Print** prints the day's schedule.
+* The **view** button (here, **Agenda**) changes the calendar view.
+* The **filter** button shows a single staff member.
 
 ## Changing dates
 
-Use the date selection and navigation buttons in the top right of the Appointments page navigation to change dates.
-
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2Fu1CyvlcXfjJg7Zzz6JRg%2FScreenshot%202024-07-14%20at%208.24.09%E2%80%AFPM.png?alt=media&#x26;token=6f9172a7-b440-4c30-9fbc-22610d2282a8" alt=""><figcaption><p>The Appointments page date navigation</p></figcaption></figure>
+Use the arrows on the right of the toolbar to move a day (or a week or month, depending on the view). Click the date to pick another one, or use the calendar button next to it.
 
 ## Appointment views
 
-To change the view, click its button in the top menu. The default is the **Agenda** view, which most businesses prefer.
+Click the view button in the toolbar and choose a view. The default is the **Agenda** view, which most businesses prefer. Tick **Hide Cancelled** at the top of the menu to hide canceled appointments.
 
-### Basic
-
-![](https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FOCUmIP9ET33hf8jSWls2%2FScreenshot%202024-07-14%20at%208.11.34%E2%80%AFPM.png?alt=media\&token=6fc3d1f8-a8a7-443f-bcbb-02b6a857dac7)
+<figure><img src="https://my.simplespa.com/img/docs/calendar-view-menu.webp" alt="The calendar view menu"><figcaption><p>The view menu</p></figcaption></figure>
 
 ### Agenda
 
-![](https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FxLJTDiEXGZd3TD4Fo4O2%2FScreenshot%202024-07-14%20at%208.11.55%E2%80%AFPM.png?alt=media\&token=1d7bf38b-8c39-44f8-9013-bd0ed08d2a26)
+One column per staff member, with a row for every time slot. The Appointments page picture at the top of this page shows the Agenda view.
+
+### Basic
+
+One column per staff member, listing the day's appointments in order without the time grid.
+
+<figure><img src="https://my.simplespa.com/img/docs/calendar-view-basic.webp" alt="The Basic view"><figcaption><p>The Basic view</p></figcaption></figure>
 
 ### Timeline
 
-![](https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FJLoJJEl4uJMm3x8DNphd%2FScreenshot%202024-07-14%20at%208.12.17%E2%80%AFPM.png?alt=media\&token=37c37f07-ad32-4016-b069-309a622e7a99)
+One row per staff member, with time running from left to right.
+
+<figure><img src="https://my.simplespa.com/img/docs/calendar-view-timeline.webp" alt="The Timeline view"><figcaption><p>The Timeline view</p></figcaption></figure>
+
+### 7 Day Ahead
+
+The next seven days, starting from the selected date.
+
+<figure><img src="https://my.simplespa.com/img/docs/calendar-view-7day.webp" alt="The 7 Day Ahead view"><figcaption><p>The 7 Day Ahead view</p></figcaption></figure>
 
 ### Weekly
 
-![](https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FD1OIvnX5tpbMAuVTTx55%2FScreenshot%202024-07-14%20at%208.12.32%E2%80%AFPM.png?alt=media\&token=6425d323-93d3-4eef-8005-683498efd632)
+The calendar week, Sunday to Saturday.
+
+<figure><img src="https://my.simplespa.com/img/docs/calendar-view-weekly.webp" alt="The Weekly view"><figcaption><p>The Weekly view</p></figcaption></figure>
 
 ### Monthly
 
-![](https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FmdSeVwIpPIFdsCraBVmj%2FScreenshot%202024-07-14%20at%208.13.10%E2%80%AFPM.png?alt=media\&token=9279fef2-be29-447e-b985-b32620c74e2c)
+<figure><img src="https://my.simplespa.com/img/docs/calendar-view-monthly.webp" alt="The Monthly view"><figcaption><p>The Monthly view</p></figcaption></figure>
 
 ### Resource
 
-The Resource view shows all allocated resources, if you have resources set up in the system.
+The Resource view shows one column per resource, such as a room or machine, if you have resources set up. See [Assigning Resources to a Service](../services/assigning-resources-to-a-service.md).
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FyYzFcnAKwSK94sIdDX65%2FScreenshot%202024-07-14%20at%208.08.51%E2%80%AFPM.png?alt=media&#x26;token=1361dac8-b916-435b-a699-681a227f2e7f" alt=""><figcaption><p>The Appointment View selection menu</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/calendar-view-resource.webp" alt="The Resource view"><figcaption><p>The Resource view</p></figcaption></figure>
+
+### Classes
+
+The Classes view shows your scheduled classes.
 
 ## Moving an Appointment When a Resource Is Busy
 
@@ -71,23 +98,19 @@ When someone books or changes an appointment on another computer or tablet, your
 
 ## Printing the schedule
 
-Press the **Print** button in the Appointments page navigation to quickly print a simple daily appointment view.
-
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FALljw8DOO7ZQwdbi25ae%2FScreenshot%202024-07-14%20at%208.14.52%E2%80%AFPM.png?alt=media&#x26;token=5575fa5d-6c81-4d07-a58f-93f25de54051" alt=""><figcaption><p>The Print button on the SimpleSpa Appointments page</p></figcaption></figure>
-
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FNdfGYSAWib5Elh9SUtgl%2FScreenshot%202024-07-14%20at%208.15.25%E2%80%AFPM.png?alt=media&#x26;token=254dfe77-1b20-4ecb-ad20-3ba1a1953dc5" alt=""><figcaption><p>The printer prompt after pressing the Print button</p></figcaption></figure>
+Click the **Print** button in the toolbar to print a simple view of the day's appointments. Your browser's print window opens, where you choose the printer.
 
 ## Filtering the calendar by staff
 
-To show a single staff member on the calendar, use the filter button in the Appointments page navigation and select the staff member from the dropdown.
+To show a single staff member, click the filter button in the toolbar and choose the staff member. Choose **Show all** to see everyone again.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2Fr1u9iATwUWyD2E80immA%2FScreenshot%202024-07-14%20at%208.17.36%E2%80%AFPM.png?alt=media&#x26;token=38f6a452-ff12-4eaa-b199-4fbba31648aa" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/calendar-staff-filter.webp" alt="The staff filter"><figcaption><p>The staff filter</p></figcaption></figure>
 
 ## Search appointments
 
-Press the search icon in the Appointments page navigation to search by client name, service or phone number. See [Searching Appointments](searching-appointments.md).
+Click the search button in the toolbar. A search panel opens on the right: type a client's name or phone number and click **Search**. Choose **Upcoming**, **Past** or **All** to narrow the results, and click a result to open the appointment. See [Searching Appointments](searching-appointments.md).
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FAS7u2qVA919LHVWzLurj%2FScreenshot%202024-07-14%20at%208.21.03%E2%80%AFPM.png?alt=media&#x26;token=99916d57-51bb-46d5-b50b-cf2ad85bf1bc" alt=""><figcaption><p>The appointment search area on the Appointments page</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/calendar-search.webp" alt="The appointment search panel"><figcaption><p>Searching for a client</p></figcaption></figure>
 
 ## Related
 

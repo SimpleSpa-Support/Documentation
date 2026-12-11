@@ -8,7 +8,7 @@ description: >-
 
 This page shows you how to add an external calendar to SimpleSpa.
 
-Click the ![](https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2F8XIs74dChXfA5JP71xet%2FCalendar%20Button.webp?alt=media\&token=e31b625a-3d89-4e08-ba77-6083379f2515) button and add the URL of your public calendar link. Appointments from the third-party provider show up as blocks in SimpleSpa.
+Edit the staff member, click **+ Calendar** in the Calendar box, and add the URL of your public calendar link. Appointments from the third-party provider show up as blocks in SimpleSpa.
 
 ## Google Calendar
 
@@ -36,7 +36,7 @@ Go to **Secret address in iCal format** and use the copy button to copy the addr
 
 Paste the address in the URL section in SimpleSpa, and label the calendar with a memorable name.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FI45L1TYxmEcWxrKxCZM8%2FScreenshot%202024-07-04%20at%2011.32.35%E2%80%AFPM.png?alt=media&#x26;token=bb2afe73-f5bd-48d6-bc33-eee28ff8f17d" alt=""><figcaption><p>This is where you paste the iCal link above, in the URL section. Label the calendar with a memorable name.</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/staff-calendar-add.webp" alt="Paste the iCal address and give the calendar a name"><figcaption><p>Paste the iCal address and give the calendar a name</p></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 

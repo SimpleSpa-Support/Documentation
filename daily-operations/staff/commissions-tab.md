@@ -15,7 +15,7 @@ Commissions are usually set once for all services and products in the main **Edi
 When you change commission values, the change applies to future sales, not to transactions that are already completed.
 {% endhint %}
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FNzrdLYTQM5p193ct0o68%2FScreenshot%202024-07-04%20at%2011.35.11%E2%80%AFPM.png?alt=media&#x26;token=eedb8967-df25-4920-ac1f-ab43dee21328" alt=""><figcaption><p>You can set the universal commission rate in the main Edit Staff prompt</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/staff-commissions-tab.webp" alt="The Commission tab"><figcaption><p>The Commission tab</p></figcaption></figure>
 
 ## Setting a commission per category
 

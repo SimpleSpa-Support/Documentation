@@ -10,7 +10,7 @@ This page explains the ways to add and collect tips in the SimpleSpa POS.
 
 ## Tip menu
 
-Press the **+Tip** button in the POS to open the tip section. It includes:
+Press **+ Tip** in the POS to open the tip section. It includes:
 
 * **Tip percentages:** Select the percentage of tip to apply.
 * **Tip adjust (half-moon button):** Below the percentages. See [Tip adjust](prompting-and-collecting-tips.md#tip-adjust).
@@ -19,15 +19,13 @@ Press the **+Tip** button in the POS to open the tip section. It includes:
 
 Tips are calculated and assigned per tippable item (services). You can also set any tip amount manually by entering it directly in the tip input area.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FYZIRnu5ValL4hFrfkPOj%2Fimage.png?alt=media&#x26;token=8fa1c0d4-92db-469f-8868-9bfd77134056" alt=""><figcaption></figcaption></figure>
-
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2F5Dk7QGIk5Y5xlxxybhup%2Fimage.png?alt=media&#x26;token=e53ba5ef-62f2-42c5-a9a5-5ee4524e7354" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/pos-tip-section.webp" alt="The tip section: percentages, tip adjust (half-moon), your terminal and the tip prompt (window)"><figcaption><p>The tip section: percentages, tip adjust (half-moon), your terminal and the tip prompt (window)</p></figcaption></figure>
 
 ## Tip prompt
 
 The POS can show an on-screen tip prompt with the cart total and the items being sold, plus large buttons for choosing the tip to apply. To open this prompt, press the window button in the tip section.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FtobfzGTKvqnFdoQGhjgQ%2Fimage.png?alt=media&#x26;token=c98e0ca0-31dc-4062-a284-8ea6e31194f3" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/pos-tip-prompt.webp" alt="The tip prompt the client sees"><figcaption><p>The tip prompt the client sees</p></figcaption></figure>
 
 ## Tip adjust
 
@@ -39,7 +37,7 @@ If you need to collect a tip for a staff member/provider without selling a servi
 
 In the example below, a tip adjust item has been added to the cart and the tip amount is set to 25.00.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FsMd3VYEHuy86nRFgy0bY%2Fimage.png?alt=media&#x26;token=83eb5cf0-420c-4de1-8517-03676ab0bddf" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/pos-tip-adjust.webp" alt="A Tip Adjust line in the cart"><figcaption><p>A Tip Adjust line in the cart</p></figcaption></figure>
 
 ## Related
 

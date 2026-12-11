@@ -122,7 +122,7 @@
 * [Staff](daily-operations/staff/README.md)
   * [Managing Staff](daily-operations/staff/managing-staff.md)
   * [Fields and Settings](daily-operations/staff/fields-and-settings.md)
-  * [External Calendar Sync](daily-operations/staff/calendar.md)
+  * [Calendar](daily-operations/staff/calendar.md)
   * [Commissions Tab](daily-operations/staff/commissions-tab.md)
   * [Weekly Schedule Tab](daily-operations/staff/weekly-schedule-tab.md)
   * [Block Hours on Calendar](daily-operations/staff/block-hours-on-calendar.md)

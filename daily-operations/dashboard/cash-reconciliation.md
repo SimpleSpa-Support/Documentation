@@ -85,11 +85,9 @@ This controls whether the **Close Drawer** tab is enabled.
 
 ## Accessing the Reconciliation Modal
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FT08pPFmKSBjYo0kJfGOW%2FScreenshot%202025-06-04%20at%204.42.53%E2%80%AFPM.png?alt=media&#x26;token=d83dd6fc-a31f-43be-9011-6990097d9a2d" alt=""><figcaption><p>Open the reconciliation modal by clicking the cash drawer icon in the Daily Report on the Dashboard</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/daily-report-reconcile.webp" alt="Open reconciliation with the cash drawer button in the Daily Report on the Dashboard"><figcaption><p>Open reconciliation with the cash drawer button in the Daily Report on the Dashboard</p></figcaption></figure>
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FOf5vT5R4hBh0gnrO4ka1%2FScreenshot%202025-06-04%20at%204.44.03%E2%80%AFPM.png?alt=media&#x26;token=cc244d70-eb07-4ecc-b499-4625e6bcf673" alt=""><figcaption><p>From the prompt you can open or close the register with the opening and closing amounts, along with any notes</p></figcaption></figure>
-
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FYJcnr1rw0kcFZVHaPvh0%2FScreenshot%202025-06-04%20at%204.44.08%E2%80%AFPM.png?alt=media&#x26;token=a31c57be-7ea9-41fa-afc5-ece67867438a" alt=""><figcaption><p>Each entry is listed above. If the business has any cash revenue, it appears at the bottom with the total closing amount and the difference.</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/cash-reconcile.webp" alt="Open or close the register with the opening or closing amount and any notes"><figcaption><p>Open or close the register with the opening or closing amount and any notes</p></figcaption></figure>
 
 ## Related
 

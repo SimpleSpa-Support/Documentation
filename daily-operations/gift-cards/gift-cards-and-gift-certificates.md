@@ -16,13 +16,13 @@ To create a gift card, go to the [Gift Certificates/Cards](https://my.simplespa.
 We recommend creating one gift certificate to use as a template (with the same cost and value). Use this template when a client wants to buy a gift certificate for a custom amount. Create separate, unique gift certificates for any promotions.
 {% endhint %}
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2Fin1bvUxPNBoi28fxr9Ku%2FScreenshot%202024-07-13%20at%205.45.44%E2%80%AFPM.png?alt=media&#x26;token=df187e39-e313-442a-ab0d-e25f28e0665e" alt=""><figcaption><p>The Gift Certificates page in SimpleSpa</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/gc-list.webp" alt="The Gift Certificates page in SimpleSpa"><figcaption><p>The Gift Certificates page in SimpleSpa</p></figcaption></figure>
 
 ## Creating a Gift Certificate
 
-To create a gift certificate, go to the **Gift Certificates** page and press the **+Gift Certificate** button.
+To create a gift certificate, go to the **Gift Certificates** page and press the **+ Gift Certificate** button at the top right.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2Ft11FZXMCaetWewpAvwN5%2FScreenshot%202024-07-13%20at%205.47.48%E2%80%AFPM.png?alt=media&#x26;token=ab3bc8a9-0663-413d-815d-e741dfbfa7c5" alt=""><figcaption><p>The Add Gift Certificate button in the SimpleSpa Gift Certificates page</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/gc-topbuttons.webp" alt="The search and + Gift Certificate buttons at the top right of the Gift Certificates page"><figcaption><p>The search and + Gift Certificate buttons at the top right of the Gift Certificates page</p></figcaption></figure>
 
 Before you can sell a gift certificate in the SimpleSpa POS, you must create it on the **Gift Certificates** page and fill in the fields below.
 
@@ -46,15 +46,29 @@ How long the gift certificate stays valid, counted from the time of sale.
 
 Display this gift certificate online (if Stripe is connected and your booking link is set).
 
-### Can Customize
+### Allow client to enter a custom amount (online)
 
-Allow your clients to change the value of the gift certificate when buying online.
+Allow your clients to choose their own amount when buying this gift certificate online. On an existing gift certificate this option is called **Can Customize**.
 
 ### Image
 
-To add an image, click the tag icon and select an image from your device. The image appears on the online page that shows your available gift certificates. **Show Online** must be turned on for the gift certificate to appear online.
+To add an image, click **Upload Image** and select an image from your device. The recommended size is 900 × 506 px (16:9 landscape). The image appears on the online page that shows your available gift certificates. **Show Online** must be turned on for the gift certificate to appear online.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2F3SM8OFyljwB5aGYytXDJ%2FScreenshot%202025-12-24%20at%204.38.57%E2%80%AFPM.png?alt=media&#x26;token=5a8073bc-1c95-4d34-a7a5-7ffcce009fdc" alt=""><figcaption><p>The Add Gift Certificate prompt in SimpleSpa</p></figcaption></figure>
+{% hint style="info" %}
+A gift certificate here is a **template only**. A unique redeemable code is generated each time it is sold.
+{% endhint %}
+
+<figure><img src="https://my.simplespa.com/img/docs/gc-add.webp" alt="The Add Gift Certificate window"><figcaption><p>The Add Gift Certificate window</p></figcaption></figure>
+
+## Editing a Gift Certificate
+
+Click any gift certificate in the list to open **Gift Certificate Info**. On the **Edit** tab you can change the image, name, cost, value, expiry and online options, then press **Save**. You can also press **Delete** to remove the template.
+
+The **Online store link** section gives you a direct link to this gift certificate on your online store. Use **Copy** to copy the link, or **Button** to get the code for a button you can place on your own website.
+
+<figure><img src="https://my.simplespa.com/img/docs/gc-template.webp" alt="The Gift Certificate Info window with the Edit tab and the online store link"><figcaption><p>The Gift Certificate Info window with the Edit tab and the online store link</p></figcaption></figure>
+
+The **Gift Certificates Sold** tab lists every certificate sold from this template, with its code, initial value and current balance. See [Viewing Gift Card/Certificate Balance](viewing-gift-card-certificate-balance.md).
 
 ## Related
 

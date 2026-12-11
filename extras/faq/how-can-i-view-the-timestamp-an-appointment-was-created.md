@@ -1,29 +1,29 @@
 ---
 description: >-
-  Hover over the info icon in the Appointment prompt to see when an appointment
-  or block was created.
+  See when an appointment or block was created in the appointment or block
+  window.
 ---
 
 # How can I view the timestamp an appointment was created?
 
-You can see when an appointment was created by hovering over the info icon in the Appointment prompt.
+You can see when an appointment or block was created right in its window.
 
 ## View an appointment's creation time
 
 1. Go to the **Dashboard** or **Appointments** page.
 2. Select the appointment.
-3. Hover over the info icon in the Appointment prompt to display the creation timestamp.
+3. On the **Summary** tab, the creation date and time appear under the client's name and contact details.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FGdMjyUYDnb2PSVGkSdz1%2FScreenshot%202024-07-14%20at%208.00.52%E2%80%AFPM.png?alt=media&#x26;token=cfd08f2a-df6d-480b-affc-b43140faba80" alt=""><figcaption><p>The appointment creation timestamp</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/appt-created.webp" alt="The creation time under the client details in the appointment window"><figcaption><p>The creation time under the client details in the appointment window</p></figcaption></figure>
 
 ## Blocks
 
-Blocks also include a timestamp that logs when they were created in the system.
+Blocks also include a timestamp that logs when they were created in the system. Open the block and look below the **Copy block** and **Copy to all staff** buttons.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FFFeb3ZiwjqpiRjPaaD5I%2FScreenshot%202024-07-14%20at%208.02.05%E2%80%AFPM.png?alt=media&#x26;token=02327023-f5c4-4b4b-b57c-39679932e1db" alt=""><figcaption><p>The block's creation timestamp</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/block-created.webp" alt="The creation time at the bottom of a block"><figcaption><p>The creation time at the bottom of a block</p></figcaption></figure>
 
 {% hint style="info" %}
-These steps describe the classic appointment screen. If you have switched to the new Appointment Editor, see [Appointment Editor](../../daily-operations/appointments/appointment-editor.md), which includes an **Audit** tab.
+The appointment window also has an **Audit** tab with the full history of changes. See [Appointment Editor](../../daily-operations/appointments/appointment-editor.md).
 {% endhint %}
 
 ## Related

@@ -16,7 +16,7 @@ Setting a break removes the staff member's online availability during that time.
 
 You can also handle breaks on the appointments page by creating a block.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FbUApEvEM8CAIVRIo3moN%2FScreenshot%202024-07-04%20at%2011.43.52%E2%80%AFPM.png?alt=media&#x26;token=8867e3da-0f80-4196-9a18-20bb7faf7ee1" alt=""><figcaption><p>The Breaks tab in the Edit Staff prompt</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/staff-breaks.webp" alt="The Breaks tab"><figcaption><p>The Breaks tab</p></figcaption></figure>
 
 ## Related
 

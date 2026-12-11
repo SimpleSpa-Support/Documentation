@@ -10,21 +10,21 @@ Online booking is available to subscribed accounts. You can use it as a link, em
 
 ## Link
 
-You'll find the link to your online booking page in **Settings → Locations → (your location) → Website Tools**.
+You'll find the link to your online booking page in **Settings → Locations → (your location) → Website Tools**. Press **View** to open it, or **Share / QR** to copy the link or download a QR code.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FcqMD53yHQBPjENuE15ug%2FScreenshot%202024-10-25%20at%209.37.03%E2%80%AFAM.png?alt=media&#x26;token=bcdc4073-64ea-4bb1-997b-6c977f2adb48" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/website-tools-link.webp" alt="Your booking link in Website Tools, with View and Share / QR"><figcaption><p>Your booking link in Website Tools, with View and Share / QR</p></figcaption></figure>
 
 ## Button Code
 
-SimpleSpa provides easy-to-use button code that you add directly to your website HTML to link to your online booking. You can customize the button to match your styling by editing the CSS in the HTML code.
+SimpleSpa provides easy-to-use button code that you add directly to your website HTML to link to your online booking. Under **Online Booking Button**, press **Copy code** and paste it into your website. You can customize the button to match your styling by editing the CSS in the code.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FInZTdC9szmb3n2dQgxum%2FScreenshot%202024-10-25%20at%209.37.47%E2%80%AFAM.png?alt=media&#x26;token=7091d897-fe29-4985-8a51-e7d01b51b21e" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/website-tools-button.webp" alt="The Online Booking Button preview and code"><figcaption><p>The Online Booking Button preview and code</p></figcaption></figure>
 
 ## Embedding / iFrame Booking
 
-You can embed the booking experience directly in a dedicated page on your website with a single line of code. The page where you add the embed code shows only the booking process to your visitors.
+You can embed the booking experience directly in a dedicated page on your website with a single line of code. Under **Embed on your website**, press **Copy code** and paste it into your page. The page where you add the embed code shows only the booking process to your visitors.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2Fa1DVmAcpuuUWTpYTxDiV%2FScreenshot%202024-10-25%20at%209.39.11%E2%80%AFAM.png?alt=media&#x26;token=d862b9c9-f1ea-49a4-85c6-a05f1ac652bc" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/website-tools-embed.webp" alt="The embed code for your website"><figcaption><p>The embed code for your website</p></figcaption></figure>
 
 {% hint style="info" %}
 For ads and social media, link to your booking page directly rather than to a page where it's embedded. Clients get the full page, and booking sources and conversion tracking are more reliable. See [Conversion Tracking](conversion-tracking.md).

@@ -12,12 +12,13 @@ You can also quickly customize your email and text/SMS notifications with any wo
 
 ## Update your logo
 
-1. Go to the **Settings** page.
-2. Update the logo.
+1. Go to **Settings → Business Profile**.
+2. Under **Business Logo**, click the logo area and choose your image. The recommended size is 1024 × 256 px.
+3. Press **Save Logo**.
 
 If you have a multi-location business on an Enterprise plan, you can set a custom logo for each location: switch to that location, then update the logo.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FSZqoPyJktQ8PUqjXzajp%2FScreenshot%202024-07-15%20at%202.11.47%E2%80%AFPM.png?alt=media&#x26;token=9041d618-46c4-48ec-a5e0-38d5e3000a85" alt=""><figcaption><p>The Logo selection in the Settings page</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/settings-logo.webp" alt="The Business Logo section in Settings"><figcaption><p>The Business Logo section in Settings</p></figcaption></figure>
 
 ## Related
 

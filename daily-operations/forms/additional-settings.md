@@ -6,9 +6,9 @@ description: >-
 
 # Additional Settings
 
-This page describes the optional settings you can use with your forms.
+This page describes the optional settings you can use with your forms. Open a form and click **Form settings** at the top of the editor to find them.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FG5II5emWjduGmMPSUsw5%2FScreenshot%202024-07-13%20at%206.10.08%E2%80%AFPM.png?alt=media&#x26;token=eefa4651-7f9a-4aef-8036-f30d9088b55a" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/form-settings.webp" alt="Private Form and Prompt Once in Form settings"><figcaption><p>Private Form and Prompt Once in Form settings</p></figcaption></figure>
 
 ## Private Form
 
@@ -20,9 +20,7 @@ Turn this on to show the form only if the client has never completed it.
 
 ## Cloning/Copying a Form
 
-To create a form with a similar format, use the **Copy** button while editing a form. This creates a copy of the form with the same fields, so you can edit the new form without building it from scratch.
-
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FoySvdK6SUtgbKERspkXK%2FScreenshot%202024-07-13%20at%206.10.35%E2%80%AFPM.png?alt=media&#x26;token=38c66978-4c23-4876-95ea-880627edecaf" alt=""><figcaption></figcaption></figure>
+To create a form with a similar format, press **Duplicate** in the form editor, or the copy button next to the form on the **Forms** page. This creates a copy of the form with the same questions, so you can edit the new form without building it from scratch.
 
 ## Related
 

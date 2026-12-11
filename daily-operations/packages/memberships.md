@@ -21,14 +21,15 @@ Memberships are available if your account is connected with Stripe. Once your ac
 
 Assign the packages to credit. Packages are credited each time a payment on this membership succeeds. You can also add a discount, which applies universally based on the discount profile you choose. Discount profiles are created on the **Discounts** page.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FtdkdthSPhi010KImIamK%2FScreenshot%202024-07-15%20at%202.27.10%E2%80%AFPM.png?alt=media&#x26;token=faf2c7a4-a558-4c2c-89ee-6bbeeef25e36" alt=""><figcaption><p>The Add Membership prompt after pressing the +Membership button</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/membership-add.webp" alt="The Add Membership window after pressing + Membership"><figcaption><p>The Add Membership window after pressing + Membership</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Create the payment profile
 
-Select the membership again (press the ![](https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FsVkYSv2n1ZIDDJCx5qWv%2FPencil%20Button%2002.webp?alt=media\&token=0519b972-51ea-4143-ab13-899b82280f8f) button to edit the package), then select the **Payment Profile** tab. Set:
+Click the membership in the list, then select the **Payment Profile** tab. It lists the existing profiles with their price, interval and plan. Press **+ Payment Profile** and set:
 
+* **Method**: the processor that charges the membership (for example, Stripe).
 * **Price**: the amount charged each billing period (frequency × interval).
 * **Frequency**: how many intervals pass between charges.
 * **Interval**: the unit for recurring charges. You can choose Daily, Weekly, Monthly or Yearly.
@@ -43,13 +44,17 @@ Examples:
 - Clients subscribed to a payment profile/membership must still be cancelled, even if the profile has been deleted.
 {% endhint %}
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FJ8nR3mhnKJl0CXqMh2SC%2FScreenshot%202024-07-15%20at%202.28.38%E2%80%AFPM.png?alt=media&#x26;token=088ad5c6-5d86-4e8c-b868-055cdb7c0ab4" alt=""><figcaption><p>The Add Payment Profile prompt</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/membership-payment-profiles.webp" alt="The Payment Profile tab of a membership"><figcaption><p>The Payment Profile tab of a membership</p></figcaption></figure>
+
+<figure><img src="https://my.simplespa.com/img/docs/membership-payment-profile-add.webp" alt="Adding a payment profile: method, price, frequency and interval"><figcaption><p>Adding a payment profile: method, price, frequency and interval</p></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
 ## Selling a Membership <a href="#viewing-client-memberships" id="viewing-client-memberships"></a>
 
-Once you have created a membership, you sell it to clients in the POS, just like any other item in SimpleSpa (services, products, packages, gift certificates).
+Once you have created a membership, you sell it to clients in the POS from the **Memberships** tab, just like any other item in SimpleSpa (services, products, packages, gift certificates). Press **Select** on the membership you want to sell.
+
+<figure><img src="https://my.simplespa.com/img/docs/pos-memberships-tab.webp" alt="The Memberships tab in the POS"><figcaption><p>The Memberships tab in the POS</p></figcaption></figure>
 
 {% hint style="warning" %}
 A common mistake is creating a membership for a single client (for example, "Jane Doe Membership") on the Memberships page. Memberships should be generic, for example:
@@ -62,18 +67,18 @@ A common mistake is creating a membership for a single client (for example, "Jan
 
 ## Viewing Clients with Memberships <a href="#viewing-client-memberships" id="viewing-client-memberships"></a>
 
-To see clients with standing memberships, go to the **Clients** page and click the **Clients / Memberships** tab. It lists all clients with standing memberships, and you can pause or cancel any membership there.
+To see clients with standing memberships, go to the **Clients** page and click the **Clients / Memberships** tab. The cards at the top show your active members, monthly recurring revenue, past-due members, memberships that are canceling and cards that expire before the next renewal. Below them, filter by status (Active, Trialing, Past due, Canceling, Paused, Canceled, Scheduled), search by name, email or plan, filter by plan or renewal date, or press **Export CSV**. Press the arrow on a row to see its details and payment history.
 
 You can also view memberships directly in the client profile, and pause or cancel them there if needed.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FklL4P1zKklVIdfLrplX8%2FScreenshot%202024-07-15%20at%202.38.40%E2%80%AFPM.png?alt=media&#x26;token=38dc1ac3-0a27-40e5-8c68-a9a722a4c036" alt=""><figcaption><p>The Clients Memberships tab in the Clients page</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/clients-memberships.webp" alt="The Clients / Memberships tab on the Clients page"><figcaption><p>The Clients / Memberships tab on the Clients page</p></figcaption></figure>
 
 ## Pausing or Cancelling a Membership <a href="#pausing-client-memberships" id="pausing-client-memberships"></a>
 
-Find the membership you want to manage in the **Clients / Memberships** tab.
+Open the client's profile and find the membership card.
 
-* **Pause:** click the ![](https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FSuOokGEqMJCUiScG8lD5%2FPause%20Membership%20Button.webp?alt=media\&token=b750e5d5-72f0-49de-ae95-f1e2c96dd2ca) button. The client is not charged while the membership is paused. When you unpause it, billing resumes on the scheduled billing cycle. If a billing date passed while paused, the next billing cycle is charged when it resumes.
-* **Cancel:** click the ![](https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FjYZ1PxPNjNWQKPcYZtQ2%2FCancel%20Membership%20Button.webp?alt=media\&token=da56345d-be4a-4d31-af83-9802b07f10f2) button. Cancelled memberships can't be restored and must be sold again in the POS.
+* **Pause:** press **Pause billing**. The client is not charged while the membership is paused. When you unpause it, billing resumes on the scheduled billing cycle. If a billing date passed while paused, the next billing cycle is charged when it resumes.
+* **Cancel:** press **Cancel membership**. Cancelled memberships can't be restored and must be sold again in the POS.
 
 ## Membership Status in the Client Profile
 

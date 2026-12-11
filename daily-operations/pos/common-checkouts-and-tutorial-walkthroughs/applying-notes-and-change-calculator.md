@@ -10,19 +10,15 @@ This page explains how to add notes to a receipt and how to use the change calcu
 
 ## Receipt notes
 
-Press the discreet notes button to open an area where you can write notes to save with the transaction receipt.
-
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FVvt6PXVDximYrTrtFyiY%2Fimage.png?alt=media&#x26;token=8a3c1d2e-3b5e-478a-81da-5f5462038c5d" alt=""><figcaption></figcaption></figure>
+Press the notes button (pencil and paper), in the row of buttons under **Amount Due**, to open a **Notes** box. What you write is saved with the receipt.
 
 ## Change calculator
 
-Press the calculator button to open an area where you enter the paper bill the client gave you. It calculates the change to return to the client.
+Press the calculator button, on the right of that row, and enter what the client gave you in **Tendered**. SimpleSpa shows the **Change** to give back.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2F49RGvqQi7oiClgt7fjMX%2Fimage.png?alt=media&#x26;token=f6bb77c6-f839-44f7-bfbf-6fdf234e8c1b" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/pos-notes-change.webp" alt="A $140 payment for a $120 total: $20 change, and a note saved with the receipt"><figcaption><p>A $140 payment for a $120 total: $20 change, and a note saved with the receipt</p></figcaption></figure>
 
-For example, this simulates a $100 bill given for a $78 total. The change shown here, $22, is not saved and is for reference only.
-
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FXantfiOHpo7YGLkVFc2z%2Fimage.png?alt=media&#x26;token=61c0830d-9ad8-4b49-ac39-1f37cbe0e2a2" alt=""><figcaption></figcaption></figure>
+For example, a client pays $140 for a $120 total, so the change is $20. The change is for reference only and isn't saved.
 
 ## Related
 

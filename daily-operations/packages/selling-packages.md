@@ -9,7 +9,11 @@ This page explains how to sell a package in the SimpleSpa POS.
 1. In the SimpleSpa POS, go to the **Packages** tab. You will see a list of all packages added to your account.
 2. Select the package you want to sell. Its services and the quantity of credits are shown.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FhKVMaqTbfd5W84hJFeYy%2FScreenshot%202024-06-24%20at%205.05.20%E2%80%AFPM.png?alt=media&#x26;token=febed20f-a84a-4354-b1bf-05ed53cca238" alt=""><figcaption><p>POS Packages tab</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/pos-packages-tab.webp" alt="The Packages tab in the POS"><figcaption><p>The Packages tab in the POS</p></figcaption></figure>
+
+3. Add the client and complete the sale. The package credits are added to the client's profile.
+
+<figure><img src="https://my.simplespa.com/img/docs/pos-package-cart.webp" alt="A package added to the cart"><figcaption><p>A package added to the cart</p></figcaption></figure>
 
 {% hint style="info" %}
 If the client is linked to any services in the package, you will see a **-1 Credit** option. Use it to deduct one credit from the package during the sale.

@@ -60,7 +60,7 @@ When inventory reaches 0, the product shows a warning that no inventory remains.
 
 If **Inventory** is on, you can see the inventory purchases for a product. Open the product's edit prompt and go to the **Inventory Purchases** tab. These are transactions made within your business to add or remove inventory. They are not retail sales made in the POS.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2F5mQyRRItx93ZwGwrAyhu%2FScreenshot%202024-07-13%20at%205.39.29%E2%80%AFPM.png?alt=media&#x26;token=d9eeda78-ce7f-4701-b05e-6f93890f1fe0" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/product-inventory-purchases.webp" alt="The Inventory Purchases tab of a product"><figcaption><p>The Inventory Purchases tab of a product</p></figcaption></figure>
 
 ## Related
 

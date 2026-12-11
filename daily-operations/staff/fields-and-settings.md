@@ -10,7 +10,7 @@ This page describes each field and setting you can customize for a staff member/
 
 Click the person icon at the top to open a file picker, then upload the staff member's image or an icon.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FdzLnEZoFpLwJPOj6wwOa%2FScreenshot%202024-10-24%20at%2010.06.15%E2%80%AFAM.png?alt=media&#x26;token=7eb64785-295f-44af-9004-458a71019873" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/staff-photo.webp" alt="The staff image at the top of the window"><figcaption><p>The staff image at the top of the window</p></figcaption></figure>
 
 ## General contact information
 
@@ -20,14 +20,14 @@ Add the staff member's contact information here. This information is only visibl
 
 Set the days and hours the staff member/provider works.
 
-* To copy the Monday hours, click the ![](https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FOvmNFUasp0bTOiN677Ps%2FMonday%20Hours%20Button.webp?alt=media\&token=cbd97a41-53dd-48f3-8fa2-e08ba054d561) button.
-* To copy the business location hours, click the ![](https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FDSURkjlwJYwfMFF72yVX%2FBusiness%20Location%20Hours%20Button.webp?alt=media\&token=8ca22975-d95f-4b58-a48f-57db367d19c3) button.
+* To copy the Monday hours to every day, click the first button (two squares) at the top right of **Working Slots**.
+* To copy the business location hours, click the second button.
 
 {% hint style="info" %}
 Staff hours and availability always fall within the business location hours. You may need to adjust both the staff working hours and the business hours in **Settings → Locations → (your location) → Location Hours**.
 {% endhint %}
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2F9qZszPwB38gf7cvcbus3%2FScreenshot%202024-10-24%20at%209.56.45%E2%80%AFAM.png?alt=media&#x26;token=9972a14c-a40d-4c67-89c3-3a7f3e5f54ad" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/staff-working-slots.webp" alt="Working Slots, with the two copy buttons at the top right"><figcaption><p>Working Slots, with the two copy buttons at the top right</p></figcaption></figure>
 
 ## Commissions
 
@@ -39,7 +39,7 @@ Staff hours and availability always fall within the business location hours. You
 
 To give a different commission for some service categories, use the [Commissions Tab](commissions-tab.md).
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FDHhBpUxi4HXFZI7aIobh%2FScreenshot%202024-10-24%20at%2010.07.02%E2%80%AFAM.png?alt=media&#x26;token=3c2d40ee-5de4-4369-a715-d6a37425e053" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/staff-commission-prefs.webp" alt="Commission and Preferences"><figcaption><p>Commission and Preferences</p></figcaption></figure>
 
 ## Preferences
 

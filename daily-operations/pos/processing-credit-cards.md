@@ -12,7 +12,7 @@ This page explains the ways to take credit card payments in SimpleSpa: an integr
 
 SimpleSpa has partnered with leading credit card processors\* in the US to offer you competitive rates for processing credit cards directly in our checkout and POS. SimpleSpa is certified to work with a wide range of POS terminals, so your business can accept the new EMV standard. [Contact us](https://www.simplespa.com/contact) to get a quote from our sales team for an integrated solution.
 
-When you press the ![](https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2Fh1eqAWTN0FfIVSzeWmsG%2FUse%20Terminal.webp?alt=media\&token=fe7ca625-ecac-4442-b19b-4adabb2659cb) button, the payment is sent to your terminal automatically.
+When you press your terminal's button at the bottom of the POS (for example **use SPIn**), the payment is sent to your terminal automatically.
 
 ### Terminal manual sale override
 
@@ -49,7 +49,7 @@ SimpleSpa is certified with Dejavoo, CardPointe, Stripe and PayPal. Our team set
 
 Once your Stripe account is connected, **Credit Card** is selected automatically as the payment method when you complete an appointment or make a sale in the POS.
 
-1. Press the ![](https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FNLfcO1rbcZnADzSU5e5X%2FUse%20Stripe.webp?alt=media\&token=b5896c0a-c730-49f1-8285-cd270b61fd57) button. A new window opens.
+1. Press the **use Stripe** button. A new window opens.
 2. Enter the card information for the transaction.
 
 When the transaction is complete, the receipt shows both the Stripe transaction number and the customer ID. Depending on your Stripe settings, Stripe may also send your client a receipt confirming the payment. Funds become available according to your Stripe account.
@@ -58,9 +58,7 @@ When the transaction is complete, the receipt shows both the Stripe transaction 
 To use Stripe directly with SimpleSpa, we charge a transaction fee of 0.10USD or local currency, depending on where your Stripe account was created and the business's physical presence.
 {% endhint %}
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FMzohCdmGIzjUjw0zuSqZ%2FScreenshot%202024-07-04%20at%203.55.18%E2%80%AFPM.png?alt=media&#x26;token=309c5e59-3005-4813-99d7-645c8767f515" alt=""><figcaption><p>Capturing a credit card via the Stripe integration</p></figcaption></figure>
-
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FQLOsrLgitCYuXhxhGC5q%2FScreenshot%202024-07-04%20at%204.06.35%E2%80%AFPM.png?alt=media&#x26;token=35c63a8c-e777-4920-a970-89b25e2b9e14" alt=""><figcaption><p>Using a card on file via the Stripe integration</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/pos-card-window.webp" alt="A card-not-present payment window"><figcaption><p>A card-not-present payment window</p></figcaption></figure>
 
 ## Related
 

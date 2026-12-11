@@ -12,37 +12,37 @@ This page explains how to make a sale without an appointment.
 {% step %}
 ### Open the POS
 
-On the **Dashboard** or **Appointments** page, click the **Make a Sale** button or the **Shopping Cart** button in the top navigation menu. The POS window opens.
+On the **Dashboard**, click **Make a Sale**. From any page, you can also click the cart icon in the top bar, next to **Appointments**. The POS opens.
+
+<figure><img src="https://my.simplespa.com/img/docs/dashboard-actions.webp" alt="Make a Sale on the Dashboard"><figcaption><p>Make a Sale, at the top of the Dashboard</p></figcaption></figure>
+
+<figure><img src="https://my.simplespa.com/img/docs/topbar-cart.webp" alt="The cart icon in the top bar"><figcaption><p>The cart icon in the top bar</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Choose the payment method
 
-At the top of the POS, select the primary payment method used.
+At the top of the POS, choose how the client pays: **Cash**, **Credit Card**, **Balance**, **Other**, or one of your own payment options.
 {% endstep %}
 
 {% step %}
 ### Set a client
 
-Select the client for the sale.
+Search for the client by name, click **Add Client** to create one, or click **WALK IN**.
 {% endstep %}
 
 {% step %}
 ### Add items
 
-Select at least one service, product, gift card, or package to complete the sale.
+Choose at least one service, product, package, gift certificate or membership from the tabs on the left, then complete the sale with **Save** or one of your payment buttons at the bottom.
 {% endstep %}
 {% endstepper %}
 
+<figure><img src="https://my.simplespa.com/img/docs/pos-empty.webp" alt="The SimpleSpa POS"><figcaption><p>The POS, ready for a new sale</p></figcaption></figure>
+
 {% hint style="info" %}
-If you have connected your SimpleSpa account to a credit card processor, [read here](../pos/processing-credit-cards.md) to learn how credit cards are processed with SimpleSpa.
+If you have connected a card processor, see [Processing Credit Cards](../pos/processing-credit-cards.md) to learn how cards are processed with SimpleSpa.
 {% endhint %}
-
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FFZ6X82TwMiigecDCzShg%2FScreenshot%202024-07-03%20at%201.52.10%E2%80%AFPM.png?alt=media&#x26;token=6289e21b-b310-46ea-9e38-5719d7c30e58" alt=""><figcaption><p>Make a Sale button on the top Navigation from the Dashboard or Appointments Page</p></figcaption></figure>
-
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FW7NzUn45GtUnuAAviQB7%2FScreenshot%202024-07-03%20at%201.52.23%E2%80%AFPM.png?alt=media&#x26;token=d7b00e4b-43b3-4e1a-8e3b-779a0f7a5a84" alt=""><figcaption><p>Make a Sale button in the Dashboard</p></figcaption></figure>
-
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2Ffnd2nYkq4Unbi6aBHIiA%2FScreenshot%202024-07-04%20at%203.54.39%E2%80%AFPM.png?alt=media&#x26;token=7616a4c5-af7a-4ecc-9733-e62e7e6cedcc" alt=""><figcaption><p>The SimpleSpa POS</p></figcaption></figure>
 
 ## Related
 

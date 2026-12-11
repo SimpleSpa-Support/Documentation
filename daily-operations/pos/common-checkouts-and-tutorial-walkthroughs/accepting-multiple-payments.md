@@ -12,21 +12,13 @@ This page shows you how to split one checkout across several payments, such as m
 
 Check out your client as you normally would. Instead of using the buttons at the very bottom to save or process via your integrated terminal, press the small orange button just above them.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FU04NtHEr1JUHds8e6rWf%2Fimage.png?alt=media&#x26;token=3ca3af2b-bd2d-4c6a-bde5-31acf9e84419" alt=""><figcaption></figcaption></figure>
-
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FYgI3tbXiM1CfUnT7fu4l%2Fimage.png?alt=media&#x26;token=ae4c0945-6c96-422c-8c75-31066c393454" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/pos-action-buttons.webp" alt="The orange button, above Save and your payment buttons, records the cart on the client&#x27;s balance"><figcaption><p>The orange button, above Save and your payment buttons, records the cart on the client's balance</p></figcaption></figure>
 
 This closes out the cart with the total recorded on the client's balance. The normal receipt prompt then appears, with a quick collect payment button.
 
 ## Collect part of the balance
 
 Press the **Set** button to set the amount to collect against the balance. For example, press **Set** and enter 10 to collect 10 of the 30 total.
-
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FJJdTM6b7v1Q1Sasrw94C%2Fimage.png?alt=media&#x26;token=9ae544bf-14ee-4f7b-912d-abfdecf49d86" alt=""><figcaption></figcaption></figure>
-
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FcTw0gqskGQkxYaxwnqrM%2Fimage.png?alt=media&#x26;token=5562fdd4-7904-4a66-8b0f-30c14faf6d94" alt=""><figcaption></figcaption></figure>
-
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FW0rsdnCihAFyUpkvDbcC%2Fimage.png?alt=media&#x26;token=3e4022cc-459a-485d-b3ad-9e1d5d51fe79" alt=""><figcaption></figcaption></figure>
 
 ## Repeat until the balance is paid
 

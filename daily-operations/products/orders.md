@@ -1,34 +1,55 @@
 ---
-description: Create multi-product orders from a vendor and apply them to your inventory.
+description: >-
+  Create multi-product orders from a vendor and receive them into your
+  inventory.
 ---
 
 # Orders
 
-This page explains how to create a multi-product order and apply it to your inventory.
+This page explains how to create an order for several products and receive it into your inventory.
 
-Use the **Orders** tab on the **Products** page to create an order that contains several products.
+Use the **Orders** tab on the **Products** page. Orders are listed with their number, status, vendor, items and total. Use **Open**, **Received**, **Cancelled** and **All** to filter the list, or search by vendor, reference or product.
+
+<figure><img src="https://my.simplespa.com/img/docs/products-orders.webp" alt="The Orders tab on the Products page"><figcaption><p>The Orders tab</p></figcaption></figure>
 
 ## Creating an Order
 
-1. Press the ![](https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2F9TLoWTnSXlwYPVk8DhGJ%2FOrder%20Button.webp?alt=media\&token=83cb92e2-c1dd-4654-8bd2-21859e60b3ab) button.
-2. Enter the required fields: the **Vendor** and the list of products to add to the order.
+{% stepper %}
+{% step %}
+### Click + Order
+
+The **New order** window opens.
+{% endstep %}
+
+{% step %}
+### Choose the vendor and add products
+
+Pick a **Vendor** (optional) and add a **Reference**, such as a PO or invoice number. Search for each product by name or SKU, enter the unit price and quantity, and click **Add** (or press Enter). Adding a product that is already in the order increases its quantity. **Low-stock items** adds the products that are running low.
+{% endstep %}
+
+{% step %}
+### Save
+
+Click **Save order** to keep it open until the delivery arrives, or **Save & receive** if the products have already arrived.
+{% endstep %}
+{% endstepper %}
+
+<figure><img src="https://my.simplespa.com/img/docs/product-order-new.webp" alt="The New order window"><figcaption><p>A new order</p></figcaption></figure>
 
 {% hint style="info" %}
-Creating an order does not change your standing inventory yet. You need to apply the order first.
+Saving an order doesn't change your stock. Your inventory is updated when you receive the order.
 {% endhint %}
 
-## Applying or Cancelling an Order
+## Receiving, Changing or Cancelling an Order
 
-Click a standing order to apply or cancel it:
+Click an open order to open it. You can:
 
-* **Apply**: updates the stock level of every product in the order in your existing inventory.
-* **Cancel**: cancels the order without changing your existing inventory.
+* Change the products, prices or quantities, then click **Save changes**.
+* Click **Receive…** when the delivery arrives. This adds the products to your inventory.
+* Click **Cancel order** to cancel it without changing your inventory.
+* Click **Copy** to start a new order with the same products, or **Print** to print it.
 
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2Fh5YGFPpznCTWFQiTdAke%2FScreenshot%202024-07-09%20at%205.47.07%E2%80%AFPM.png?alt=media&#x26;token=c426dae2-014e-446c-990b-fef100eb4ddb" alt=""><figcaption><p>The Orders tab in the Products page</p></figcaption></figure>
-
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2F15IptfQ1ILULNVUwCBGX%2FScreenshot%202024-07-09%20at%205.47.46%E2%80%AFPM.png?alt=media&#x26;token=7aed8ce6-933b-4dce-b72e-c596997bb0b6" alt=""><figcaption><p>Adding a new order when pressing the +Order button</p></figcaption></figure>
-
-<figure><img src="https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FERqCsiatFx46qWytR6wn%2FScreenshot%202024-07-09%20at%205.48.15%E2%80%AFPM.png?alt=media&#x26;token=be8a67f7-49cf-45d0-9428-674d4c60dd19" alt=""><figcaption><p>Edit Order prompt</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/product-order-edit.webp" alt="An open order"><figcaption><p>An open order, ready to receive</p></figcaption></figure>
 
 ## Related
 

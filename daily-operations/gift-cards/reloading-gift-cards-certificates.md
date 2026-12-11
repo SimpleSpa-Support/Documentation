@@ -12,13 +12,15 @@ A gift card doesn't have to end once it has been used. With our integrated gift 
 {% step %}
 ### Add a gift card to the sale
 
-In the SimpleSpa POS, add a new gift card to a sale.
+In the SimpleSpa POS, open the **Gift Certificates** tab and add a gift certificate to the sale.
 {% endstep %}
 
 {% step %}
 ### Enter the existing card and amount
 
-Press the ![](https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FsVkYSv2n1ZIDDJCx5qWv%2FPencil%20Button%2002.webp?alt=media\&token=0519b972-51ea-4143-ab13-899b82280f8f) button. Enter the existing gift card number and the amount you want to add.
+Press the **pencil (edit)** button next to it in the cart. In **Number**, enter the existing gift card number. In **Value**, enter the amount you want to add.
+
+<figure><img src="https://my.simplespa.com/img/docs/pos-gc-edit.webp" alt="Enter the existing gift card number and the amount to add"><figcaption><p>Enter the existing gift card number and the amount to add</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

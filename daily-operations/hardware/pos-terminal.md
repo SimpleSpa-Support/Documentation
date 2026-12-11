@@ -20,7 +20,7 @@ Go to **Settings → Locations → (your location) → Payments & Tax Rates**.
 {% step %}
 ### Add the terminal
 
-Click the ![](https://695085455-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fa9tSKQ7Cexg8YEba5Evb%2Fuploads%2FS2fcCGk8I5c8ArUEgxTa%2FAdd%20Terminal.webp?alt=media\&token=5fbce6d6-c20b-4e0d-bcc9-3952b3735618) button. A new window opens, pre-filled with your business information.
+Click the **Add Terminal** button. A new window opens, pre-filled with your business information.
 {% endstep %}
 
 {% step %}
