@@ -1,5 +1,6 @@
 ---
 description: Video showing how to use the POS to check out and complete an appointment.
+icon: circle-play
 ---
 
 # Using the POS & completing an appointment

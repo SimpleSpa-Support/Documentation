@@ -2,6 +2,7 @@
 description: >-
   What microblading software is, including online booking, reminders, intake and
   consent forms, and before/after photos.
+icon: pen-nib
 ---
 
 # What is Microblading Software

@@ -1,5 +1,6 @@
 ---
 description: How to turn off Chrome's saved payment method auto-fill.
+icon: window-maximize
 ---
 
 # How can I disable Credit Card Auto-fill in Chrome?

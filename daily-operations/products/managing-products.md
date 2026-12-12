@@ -1,5 +1,6 @@
 ---
 description: Add and edit product categories, products and product images.
+icon: boxes-stacked
 ---
 
 # Managing Products

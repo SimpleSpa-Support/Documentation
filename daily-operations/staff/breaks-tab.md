@@ -2,6 +2,7 @@
 description: >-
   Set fixed breaks for a staff member in the Breaks tab, which also removes that
   time from online booking.
+icon: mug-hot
 ---
 
 # Breaks Tab

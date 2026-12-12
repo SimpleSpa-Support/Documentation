@@ -1,5 +1,6 @@
 ---
 description: Set up your unique online booking URL and choose your online booking options.
+icon: link
 ---
 
 # Your Custom Booking URL

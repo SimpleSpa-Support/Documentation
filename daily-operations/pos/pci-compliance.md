@@ -2,6 +2,7 @@
 description: >-
   How SimpleSpa's card-present and card-not-present integrations reduce your PCI
   compliance scope.
+icon: shield-halved
 ---
 
 # PCI Compliance

@@ -2,6 +2,7 @@
 description: >-
   Add, edit and merge client profiles, and find each client's files, images,
   notes, appointments, transactions, packages and forms.
+icon: users
 ---
 
 # Clients

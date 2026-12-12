@@ -2,6 +2,7 @@
 description: >-
   How to open appointments, change the date, and find online bookings on the
   Dashboard.
+icon: calendar-day
 ---
 
 # Viewing Appointments

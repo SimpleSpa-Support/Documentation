@@ -1,5 +1,6 @@
 ---
 description: Apply one tax rate to all of your existing products at once.
+icon: percent
 ---
 
 # Assign a Tax Rate to All Products

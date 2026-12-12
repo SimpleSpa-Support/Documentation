@@ -2,6 +2,7 @@
 description: >-
   SimpleSpa uses sequential online bookings by default; parallel bookings can be
   enabled by support.
+icon: people-arrows
 ---
 
 # Does SimpleSpa support parallel bookings?

@@ -2,6 +2,7 @@
 description: >-
   Using a printer-connected cash drawer with SimpleSpa, including setup steps
   for Star TSP100/TSP113/TSP143 printers.
+icon: cash-register
 ---
 
 # Cash drawer / Till

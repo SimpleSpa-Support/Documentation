@@ -1,5 +1,6 @@
 ---
 description: Add and manage the vendors you buy products from.
+icon: handshake
 ---
 
 # Vendors

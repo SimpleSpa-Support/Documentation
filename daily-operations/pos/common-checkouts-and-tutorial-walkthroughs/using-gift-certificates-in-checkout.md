@@ -2,6 +2,7 @@
 description: >-
   Apply a gift certificate or gift card to a checkout, in full or for a custom
   amount.
+icon: gift
 ---
 
 # Using Gift Certificates in Checkout

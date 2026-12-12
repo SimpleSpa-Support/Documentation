@@ -2,6 +2,7 @@
 description: >-
   Contact the SimpleSpa team at least 1 day before your billing cycle ends to
   change your plan.
+icon: arrow-down-short-wide
 ---
 
 # Can I downgrade my plan?

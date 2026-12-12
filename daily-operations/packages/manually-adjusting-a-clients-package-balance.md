@@ -1,5 +1,6 @@
 ---
 description: Change the remaining package credits for a client from their profile.
+icon: pen-to-square
 ---
 
 # Manually Adjusting a Client's Package Balance

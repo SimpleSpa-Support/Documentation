@@ -2,6 +2,7 @@
 description: >-
   How to send an image or PDF for your campaign by email if you can't attach it
   in the marketing tools.
+icon: image
 ---
 
 # Image Campaign

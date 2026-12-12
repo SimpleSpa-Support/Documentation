@@ -1,5 +1,6 @@
 ---
 description: SimpleSpa is a web app that works on iPhone, iPad and Android devices.
+icon: mobile
 ---
 
 # SimpleSpa iOS

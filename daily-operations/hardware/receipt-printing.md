@@ -2,6 +2,7 @@
 description: >-
   Print a receipt on a regular printer from the print popup that appears after a
   sale or appointment checkout.
+icon: print
 ---
 
 # Receipt Printing

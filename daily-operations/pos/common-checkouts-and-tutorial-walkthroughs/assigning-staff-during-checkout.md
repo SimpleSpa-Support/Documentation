@@ -2,6 +2,7 @@
 description: >-
   How staff are assigned to services at checkout and how to change the assigned
   staff member.
+icon: user-check
 ---
 
 # Assigning Staff During Checkout

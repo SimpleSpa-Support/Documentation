@@ -2,6 +2,7 @@
 description: >-
   What spa software is, and how it helps you manage scheduling, bookings and
   inventory.
+icon: spa
 ---
 
 # What is Spa Software

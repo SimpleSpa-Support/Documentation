@@ -1,5 +1,6 @@
 ---
 description: A quick start for booking your first appointment from the Appointments page.
+icon: calendar-plus
 ---
 
 # Creating your first Appointment

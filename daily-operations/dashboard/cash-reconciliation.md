@@ -2,6 +2,7 @@
 description: >-
   How the Reconcile Drawer modal works, how expected cash is calculated, and how
   to read drawer entries.
+icon: scale-balanced
 ---
 
 # Cash Reconciliation

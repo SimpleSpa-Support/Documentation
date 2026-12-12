@@ -2,6 +2,7 @@
 description: >-
   Add and manage staff, their schedules, commissions, specialties, breaks, clock
   in/out and login access.
+icon: user-tie
 ---
 
 # Staff

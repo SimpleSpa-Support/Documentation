@@ -2,6 +2,7 @@
 description: >-
   How clients book several services in one online booking, one after the other
   or two at the same time with different staff.
+icon: calendar-plus
 ---
 
 # Multiple Bookings

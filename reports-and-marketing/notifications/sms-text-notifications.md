@@ -2,6 +2,7 @@
 description: >-
   Customizable SMS/text notifications for clients and staff, supported tags,
   replies, Sender ID and dedicated numbers.
+icon: comment-sms
 ---
 
 # SMS/Text Notifications

@@ -2,6 +2,7 @@
 description: >-
   Add your Google Analytics Measurement ID to track visits and bookings on your
   SimpleSpa online booking page.
+icon: chart-simple
 ---
 
 # Google Analytics

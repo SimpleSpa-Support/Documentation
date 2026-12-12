@@ -1,5 +1,6 @@
 ---
 description: This feature is in beta and available on request
+icon: hourglass-half
 ---
 
 # Waitlist

@@ -2,6 +2,7 @@
 description: >-
   SimpleSpa is cloud-based, so there is nothing to install and updates are
   automatic.
+icon: download
 ---
 
 # Is there anything to install?

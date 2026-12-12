@@ -1,5 +1,6 @@
 ---
 description: Automated email and SMS/text notifications for your clients and staff.
+icon: bell
 ---
 
 # Notifications

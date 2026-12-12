@@ -2,6 +2,7 @@
 description: >-
   How to add the first service and staff member you need before you can book
   appointments, with the setup wizard and the Get set up checklist.
+icon: user-plus
 ---
 
 # Adding your first Service/Staff

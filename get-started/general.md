@@ -2,6 +2,7 @@
 description: >-
   Finding your way around SimpleSpa, and the setup wizard and Get set up
   checklist you see when you sign up.
+icon: compass
 ---
 
 # General

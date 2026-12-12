@@ -2,6 +2,7 @@
 description: >-
   Add notes to a transaction receipt and use the change calculator for cash
   payments in the POS.
+icon: calculator
 ---
 
 # Applying Notes & Change Calculator

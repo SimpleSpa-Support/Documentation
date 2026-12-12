@@ -2,6 +2,7 @@
 description: >-
   Process credit cards in person with a wireless terminal (USA and Canada) or
   online through Stripe in over 41 countries.
+icon: credit-card
 ---
 
 # Can I process Credit Cards with SimpleSpa?

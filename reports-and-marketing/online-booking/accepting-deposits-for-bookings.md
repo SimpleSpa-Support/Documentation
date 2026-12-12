@@ -2,6 +2,7 @@
 description: >-
   Take a deposit or save a card when clients book online, with Stripe, PayPal,
   Dejavoo Online or CardPointe, for single and multi-service bookings.
+icon: hand-holding-dollar
 ---
 
 # Accepting Deposits for Bookings

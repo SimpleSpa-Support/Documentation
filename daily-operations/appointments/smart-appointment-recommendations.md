@@ -2,6 +2,7 @@
 description: >-
   Let SimpleSpa suggest a client's next appointment based on their past booking
   history, and pick a time that is actually free.
+icon: wand-magic-sparkles
 ---
 
 # Smart Appointment Recommendations

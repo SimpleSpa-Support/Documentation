@@ -2,6 +2,7 @@
 description: >-
   SimpleSpa is hosted in secure Tier 4 data centers in Washington and, for
   European clients, Frankfurt.
+icon: server
 ---
 
 # Can you provide me with more information about your data centers?

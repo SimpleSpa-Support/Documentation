@@ -1,5 +1,6 @@
 ---
 description: Sell a package to a client using the Packages tab in the SimpleSpa POS.
+icon: cart-shopping
 ---
 
 # Selling Packages

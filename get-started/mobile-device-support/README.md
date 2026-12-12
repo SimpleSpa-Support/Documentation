@@ -2,6 +2,7 @@
 description: >-
   Using SimpleSpa on Android and iOS phones and tablets, including booking
   appointments on a touch screen.
+icon: mobile-screen
 ---
 
 # Mobile Device Support

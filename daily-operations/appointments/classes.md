@@ -1,7 +1,8 @@
 ---
 description: >-
-  Run group classes with online booking, payments or card capture, class pack
-  credits, roster management, walk-ins and a Dashboard card.
+  Run group classes with online booking, payments or card capture, roster
+  management, walk-ins and a Dashboard card.
+icon: people-group
 ---
 
 # Classes

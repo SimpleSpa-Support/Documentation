@@ -1,5 +1,6 @@
 ---
 description: View and edit all of a client's appointment notes in one place.
+icon: note-sticky
 ---
 
 # Notes

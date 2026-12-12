@@ -2,6 +2,7 @@
 description: >-
   SimpleSpa supports multiple locations, each with its own free online booking
   page.
+icon: location-dot
 ---
 
 # Does SimpleSpa support multiple business locations?

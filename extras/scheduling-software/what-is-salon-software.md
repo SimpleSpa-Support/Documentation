@@ -2,6 +2,7 @@
 description: >-
   What salon software is, and how it helps you manage scheduling, bookings and
   inventory.
+icon: scissors
 ---
 
 # What is Salon Software

@@ -2,6 +2,7 @@
 description: >-
   Hold a client's request on the waitlist when no suitable slot is available,
   without blocking time on the calendar.
+icon: square-parking
 ---
 
 # Park Appointment

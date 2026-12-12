@@ -1,5 +1,6 @@
 ---
 description: Short videos that walk you through common tasks in SimpleSpa.
+icon: circle-play
 ---
 
 # Video Walkthroughs

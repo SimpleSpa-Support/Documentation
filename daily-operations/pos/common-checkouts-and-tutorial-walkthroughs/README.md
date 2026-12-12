@@ -1,5 +1,6 @@
 ---
 description: Step-by-step walkthroughs for common checkout tasks in the SimpleSpa POS.
+icon: graduation-cap
 ---
 
 # Common Checkouts & Tutorial Walkthroughs

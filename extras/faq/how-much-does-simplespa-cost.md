@@ -1,5 +1,6 @@
 ---
 description: Start with a free 14-day trial, then choose a SimpleSpa plan.
+icon: tag
 ---
 
 # How much does SimpleSpa cost?

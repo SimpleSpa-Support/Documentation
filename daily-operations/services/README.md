@@ -2,6 +2,7 @@
 description: >-
   Set up service categories and services, their fields and settings, forms and
   resources.
+icon: spa
 ---
 
 # Services

@@ -2,6 +2,7 @@
 description: >-
   Copy a block to another staff member or date, copy it to all staff, or set it
   to repeat on a schedule.
+icon: clone
 ---
 
 # Cloning a Block

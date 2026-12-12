@@ -3,6 +3,7 @@ description: >-
   Where SimpleSpa uses AI, what each feature uses, and how you stay in control:
   AI assistants, the AI Campaign Generator, Smart Appointment Recommendations
   and the API.
+icon: robot
 ---
 
 # AI in SimpleSpa

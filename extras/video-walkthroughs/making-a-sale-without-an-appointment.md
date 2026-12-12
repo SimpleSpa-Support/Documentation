@@ -1,5 +1,6 @@
 ---
 description: Video showing how to make a sale in the POS without an appointment.
+icon: circle-play
 ---
 
 # Making a sale without an appointment

@@ -2,6 +2,7 @@
 description: >-
   Make services appear on online booking by assigning service categories to
   staff and checking Show Online for staff and services.
+icon: eye-slash
 ---
 
 # My online booking page doesn't show some or all of my services

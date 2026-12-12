@@ -1,5 +1,6 @@
 ---
 description: Add, edit and export staff members on the Staff page.
+icon: users-gear
 ---
 
 # Managing Staff

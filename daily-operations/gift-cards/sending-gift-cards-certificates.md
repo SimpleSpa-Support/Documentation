@@ -1,5 +1,6 @@
 ---
 description: Print or email a gift card or gift certificate to your client after the sale.
+icon: paper-plane
 ---
 
 # Sending Gift Cards/Certificates

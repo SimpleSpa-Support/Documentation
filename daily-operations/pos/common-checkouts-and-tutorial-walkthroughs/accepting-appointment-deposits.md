@@ -1,5 +1,6 @@
 ---
 description: Collect a deposit against an appointment in the POS.
+icon: hand-holding-dollar
 ---
 
 # Accepting Appointment Deposits

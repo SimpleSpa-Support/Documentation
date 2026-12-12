@@ -2,6 +2,7 @@
 description: >-
   See every booking a client has in the system from the client's Appointments
   tab.
+icon: calendar-days
 ---
 
 # Appointments

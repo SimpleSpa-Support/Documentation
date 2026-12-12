@@ -2,6 +2,7 @@
 description: >-
   Add tips in the POS by percentage or amount, show an on-screen tip prompt,
   send a prompt to the terminal, or add a tip-only line item.
+icon: hand-holding-heart
 ---
 
 # Prompting and Collecting Tips

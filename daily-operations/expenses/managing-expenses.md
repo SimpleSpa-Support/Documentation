@@ -1,5 +1,6 @@
 ---
 description: Add and delete simple business expenses and view them in the Expenses report.
+icon: list-check
 ---
 
 # Managing Expenses

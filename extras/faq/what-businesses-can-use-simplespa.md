@@ -2,6 +2,7 @@
 description: >-
   SimpleSpa works for any business that runs on appointments, from salons and
   spas to medical, fitness and service businesses.
+icon: store
 ---
 
 # What businesses can use SimpleSpa?

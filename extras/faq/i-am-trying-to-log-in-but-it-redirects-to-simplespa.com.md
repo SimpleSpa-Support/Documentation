@@ -1,5 +1,6 @@
 ---
 description: Fix login redirects to SimpleSpa.com by clearing an invalid browser session.
+icon: right-to-bracket
 ---
 
 # I am trying to log in but it redirects to SimpleSpa.com

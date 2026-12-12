@@ -2,6 +2,7 @@
 description: >-
   Add and edit custom intake forms, questionnaires and consent forms with client
   signatures.
+icon: list-check
 ---
 
 # Managing Forms

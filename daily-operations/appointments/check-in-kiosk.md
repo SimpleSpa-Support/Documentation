@@ -2,6 +2,7 @@
 description: >-
   Set up a front-desk tablet where clients check in for today's appointment or
   join the walk-in waitlist.
+icon: tablet-screen-button
 ---
 
 # Check-In Kiosk

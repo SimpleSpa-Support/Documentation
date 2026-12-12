@@ -2,6 +2,7 @@
 description: >-
   Use deposits for a single appointment item and client balances for carts with
   several items or payment methods.
+icon: money-bill-transfer
 ---
 
 # Multiple Payment Methods

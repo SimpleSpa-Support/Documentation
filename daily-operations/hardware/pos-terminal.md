@@ -2,6 +2,7 @@
 description: >-
   How to add a certified POS terminal from SimpleSpa's partner processor so you
   can take card payments in the POS.
+icon: credit-card
 ---
 
 # POS Terminal

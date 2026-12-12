@@ -2,6 +2,7 @@
 description: >-
   Add recurring or one-time holidays so online booking marks those dates as
   unavailable.
+icon: umbrella-beach
 ---
 
 # Adding a Holiday

@@ -1,5 +1,6 @@
 ---
 description: Set commission percentages per service category for a staff member.
+icon: percent
 ---
 
 # Commissions Tab

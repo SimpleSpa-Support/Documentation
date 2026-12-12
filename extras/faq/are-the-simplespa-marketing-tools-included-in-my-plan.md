@@ -1,7 +1,8 @@
 ---
 description: >-
-  Marketing tools are included for all SimpleSpa subscribers; texts in campaigns
-  sent from SimpleSpa are paid per campaign.
+  Marketing tools are included for all SimpleSpa subscribers; sending SMS and
+  email campaigns from SimpleSpa is quoted per campaign.
+icon: bullhorn
 ---
 
 # Are the SimpleSpa Marketing Tools included in my plan?

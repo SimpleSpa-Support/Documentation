@@ -2,6 +2,7 @@
 description: >-
   What the Dashboard shows for a day: appointment totals, online bookings to
   confirm, classes, the day's appointments and the Daily Report.
+icon: table-columns
 ---
 
 # Overview

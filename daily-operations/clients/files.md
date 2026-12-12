@@ -2,6 +2,7 @@
 description: >-
   The Files tab in a client's profile, where documents saved for that client are
   kept.
+icon: folder-open
 ---
 
 # Files

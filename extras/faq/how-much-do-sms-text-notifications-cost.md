@@ -3,6 +3,7 @@ description: >-
   SMS/Text appointment notifications cost $5 (USD) per staff member per month,
   or $5 (USD) per month for a 100-message bundle where premium SMS isn't
   supported.
+icon: tag
 ---
 
 # How much do SMS/Text notifications cost?

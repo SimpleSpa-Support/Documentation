@@ -2,6 +2,7 @@
 description: >-
   View a client's packages, edit package balances and see package uses from the
   client's Packages tab.
+icon: layer-group
 ---
 
 # Packages

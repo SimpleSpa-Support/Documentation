@@ -2,6 +2,7 @@
 description: >-
   Customizable email notifications for your clients and staff, and the email
   tags you can use.
+icon: envelope
 ---
 
 # Email Notifications

@@ -2,6 +2,7 @@
 description: >-
   Set up resources such as rooms, machines or equipment, and require them for a
   service to avoid double bookings.
+icon: door-open
 ---
 
 # Assigning Resources to a Service

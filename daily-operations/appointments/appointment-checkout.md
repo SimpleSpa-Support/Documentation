@@ -2,6 +2,7 @@
 description: >-
   Check out an appointment with the Pay Now button and record the payment in the
   POS.
+icon: cash-register
 ---
 
 # Appointment Checkout

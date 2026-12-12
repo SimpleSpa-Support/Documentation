@@ -2,6 +2,7 @@
 description: >-
   The browsers SimpleSpa supports: the latest Chrome, Edge, Firefox and Safari,
   plus iPhone and iPad.
+icon: laptop
 ---
 
 # Browser Support

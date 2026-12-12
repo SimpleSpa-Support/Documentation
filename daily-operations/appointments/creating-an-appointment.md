@@ -2,6 +2,7 @@
 description: >-
   Book an appointment from the New button or by clicking a time on the calendar,
   in five quick steps.
+icon: circle-plus
 ---
 
 # Creating an Appointment

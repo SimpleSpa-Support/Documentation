@@ -1,5 +1,6 @@
 ---
 description: Track stock for each product and record inventory purchases and adjustments.
+icon: warehouse
 ---
 
 # Inventory

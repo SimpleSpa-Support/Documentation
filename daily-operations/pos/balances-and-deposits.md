@@ -2,6 +2,7 @@
 description: >-
   Put a sale on a client's balance, use client credits, and collect deposits in
   the POS or through online booking.
+icon: piggy-bank
 ---
 
 # Balances & Deposits

@@ -1,5 +1,6 @@
 ---
 description: Redeem a gift card or gift certificate at checkout and extend an expired one.
+icon: money-check
 ---
 
 # Using Gift Cards/Certificates

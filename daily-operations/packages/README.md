@@ -2,6 +2,7 @@
 description: >-
   Create, sell and redeem service packages, adjust client package balances and
   set up memberships.
+icon: layer-group
 ---
 
 # Packages

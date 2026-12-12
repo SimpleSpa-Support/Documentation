@@ -1,5 +1,6 @@
 ---
 description: Create, sell, send, redeem, reload and track gift cards and gift certificates.
+icon: gift
 ---
 
 # Gift Cards

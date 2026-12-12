@@ -2,6 +2,7 @@
 description: >-
   Add your logo to your online booking page and email reminders, and customize
   your notification wording.
+icon: brush
 ---
 
 # Can I brand SimpleSpa with my logo?

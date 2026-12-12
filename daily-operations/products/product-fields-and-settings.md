@@ -2,6 +2,7 @@
 description: >-
   Every setting for a product: category, SKU/barcode, retail and special price,
   tax rate, commissions, online visibility and inventory.
+icon: sliders
 ---
 
 # Product Fields and Settings

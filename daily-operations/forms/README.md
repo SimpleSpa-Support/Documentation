@@ -2,6 +2,7 @@
 description: >-
   Create intake, questionnaire and consent forms, assign them to services and
   send them to clients.
+icon: clipboard-list
 ---
 
 # Forms

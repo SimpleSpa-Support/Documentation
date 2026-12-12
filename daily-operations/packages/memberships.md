@@ -2,6 +2,7 @@
 description: >-
   Create recurring memberships with packages, discounts and a payment profile,
   and manage client memberships.
+icon: id-card
 ---
 
 # Memberships

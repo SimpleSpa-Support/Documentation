@@ -1,5 +1,6 @@
 ---
 description: SimpleSpa updates automatically, so you never need to download anything.
+icon: arrows-rotate
 ---
 
 # Do I need to download updates to my computer?

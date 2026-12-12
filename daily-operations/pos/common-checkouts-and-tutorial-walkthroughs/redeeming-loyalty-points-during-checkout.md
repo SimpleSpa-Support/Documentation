@@ -2,6 +2,7 @@
 description: >-
   Take a client's loyalty points off a sale in the POS, change or remove a
   points redemption, and see when points can't be redeemed.
+icon: star
 ---
 
 # Redeeming Loyalty Points During Checkout

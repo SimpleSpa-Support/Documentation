@@ -1,5 +1,6 @@
 ---
 description: Add, edit and remove service categories, and add and edit services.
+icon: list-check
 ---
 
 # Managing Services

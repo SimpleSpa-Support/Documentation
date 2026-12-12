@@ -2,6 +2,7 @@
 description: >-
   Guides for using the SimpleSpa Dashboard to view your day, make sales, and
   reconcile your cash drawer.
+icon: gauge
 ---
 
 # Dashboard

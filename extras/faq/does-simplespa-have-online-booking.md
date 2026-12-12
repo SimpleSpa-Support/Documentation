@@ -2,6 +2,7 @@
 description: >-
   Every SimpleSpa account includes a free online booking page and a widget to
   link it from your website.
+icon: calendar-check
 ---
 
 # Does SimpleSpa have online booking?

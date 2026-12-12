@@ -2,6 +2,7 @@
 description: >-
   How SimpleSpa shows a cached, read-only copy of today's schedule when your
   internet connection drops.
+icon: wifi
 ---
 
 # Offline Mode

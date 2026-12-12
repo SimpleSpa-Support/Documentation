@@ -2,6 +2,7 @@
 description: >-
   Open the POS from an appointment or the dashboard, record a sale, view
   receipts and issue refunds.
+icon: receipt
 ---
 
 # Recording a Sale

@@ -2,6 +2,7 @@
 description: >-
   How SimpleSpa checks availability so online clients cannot book a time slot
   that is already taken.
+icon: calendar-xmark
 ---
 
 # How does SimpleSpa handle double booking for online appointments?

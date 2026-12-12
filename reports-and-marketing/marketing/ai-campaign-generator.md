@@ -2,6 +2,7 @@
 description: >-
   Use AI to generate a campaign subject line, SMS text and promotional email in
   seconds.
+icon: robot
 ---
 
 # AI Campaign Generator

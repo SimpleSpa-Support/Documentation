@@ -2,6 +2,7 @@
 description: >-
   Create and edit discount profiles, such as a VIP discount for a group of
   clients.
+icon: list-check
 ---
 
 # Managing Discounts

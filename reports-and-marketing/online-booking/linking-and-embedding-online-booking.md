@@ -2,6 +2,7 @@
 description: >-
   Add online booking to your website with a link, button code or embed code, and
   share your booking link on Instagram, Facebook, Google and in messages.
+icon: code
 ---
 
 # Linking & Embedding Online Booking

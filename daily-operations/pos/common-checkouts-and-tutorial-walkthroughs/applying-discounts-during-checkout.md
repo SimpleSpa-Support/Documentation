@@ -2,6 +2,7 @@
 description: >-
   Apply a preset, custom percentage, fixed-amount or saved discount profile to a
   cart in the POS, and remove a discount.
+icon: percent
 ---
 
 # Applying Discounts During Checkout

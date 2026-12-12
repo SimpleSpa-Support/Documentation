@@ -1,5 +1,6 @@
 ---
 description: Where to find instructions for recording and collecting a client balance.
+icon: scale-balanced
 ---
 
 # Adding a Balance to a Client

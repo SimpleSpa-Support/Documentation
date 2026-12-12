@@ -2,6 +2,7 @@
 description: >-
   Create multi-product orders from a vendor and receive them into your
   inventory.
+icon: truck
 ---
 
 # Orders

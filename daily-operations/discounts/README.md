@@ -1,5 +1,6 @@
 ---
 description: Create discount profiles and apply them to clients in the POS.
+icon: tags
 ---
 
 # Discounts

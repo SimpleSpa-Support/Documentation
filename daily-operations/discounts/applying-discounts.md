@@ -2,6 +2,7 @@
 description: >-
   Assign a discount profile to a client, or apply one to a single sale in the
   POS.
+icon: percent
 ---
 
 # Applying Discounts

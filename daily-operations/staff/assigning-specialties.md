@@ -2,6 +2,7 @@
 description: >-
   Assign service categories (specialties) to staff so they are bookable online
   for those services.
+icon: star
 ---
 
 # Assigning Specialties

@@ -2,6 +2,7 @@
 description: >-
   Work through the common reasons an email or text reminder didn't reach a
   client, from missing contact details to booking too close to the appointment.
+icon: bell-slash
 ---
 
 # My client didn't get their reminder

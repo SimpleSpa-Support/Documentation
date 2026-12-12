@@ -2,6 +2,7 @@
 description: >-
   Sell a gift card or gift certificate in the SimpleSpa POS, with a custom code
   or amount if needed.
+icon: cart-shopping
 ---
 
 # Selling Gift Cards/Certificates

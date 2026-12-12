@@ -2,6 +2,7 @@
 description: >-
   Add rich-text notes to an appointment and see them carry over to the client's
   future appointments for the same service.
+icon: note-sticky
 ---
 
 # Appointment Notes

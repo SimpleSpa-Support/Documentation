@@ -1,5 +1,6 @@
 ---
 description: Track simple business expenses and view them in reports.
+icon: file-invoice-dollar
 ---
 
 # Expenses

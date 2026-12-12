@@ -2,6 +2,7 @@
 description: >-
   Offer optional extras, such as hot stones, a French tip, LED therapy or lounge
   access, that clients can add to a service while booking online.
+icon: puzzle-piece
 ---
 
 # Service Add-Ons

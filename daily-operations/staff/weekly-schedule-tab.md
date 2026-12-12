@@ -1,5 +1,6 @@
 ---
 description: Override a staff member's regular schedule for a specific week.
+icon: calendar-week
 ---
 
 # Weekly Schedule Tab

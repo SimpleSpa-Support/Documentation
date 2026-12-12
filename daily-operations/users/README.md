@@ -2,6 +2,7 @@
 description: >-
   Add and manage the users who log in to your SimpleSpa account, and the roles
   that control what they can do.
+icon: user-lock
 ---
 
 # Users

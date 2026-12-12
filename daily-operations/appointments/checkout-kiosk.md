@@ -1,7 +1,8 @@
 ---
 description: >-
   Put an iPad on the counter so clients see their cart, add a tip or donation,
-  pay by QR code and see their loyalty points, with your offers on standby.
+  pay by QR code and see their loyalty points.
+icon: tablet
 ---
 
 # Checkout Kiosk

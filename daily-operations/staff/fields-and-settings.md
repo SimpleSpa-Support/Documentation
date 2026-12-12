@@ -1,5 +1,6 @@
 ---
 description: Fields and settings available for each staff member/provider.
+icon: sliders
 ---
 
 # Fields and Settings

@@ -2,6 +2,7 @@
 description: >-
   Browser print settings for receipt printers in Firefox, Chrome, and Safari,
   plus AirPrint notes.
+icon: screwdriver-wrench
 ---
 
 # Receipt Printer Setup

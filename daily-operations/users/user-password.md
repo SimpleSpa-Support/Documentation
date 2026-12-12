@@ -2,6 +2,7 @@
 description: >-
   How Manager and Admin users set another user's password, and where each user
   changes their own password and turns on 2-step sign-in.
+icon: key
 ---
 
 # User Password

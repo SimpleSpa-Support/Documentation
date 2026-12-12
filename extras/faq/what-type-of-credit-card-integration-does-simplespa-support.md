@@ -2,6 +2,7 @@
 description: >-
   SimpleSpa supports Card Not Present (Stripe, Dejavoo Online, CardPointe) and
   Card Present (certified terminal) credit card integrations.
+icon: plug
 ---
 
 # What type of credit card integration does SimpleSpa support?

@@ -2,6 +2,7 @@
 description: >-
   How to install SimpleSpa as a Progressive Web App (PWA) in Google Chrome or
   Safari.
+icon: download
 ---
 
 # Installing PWA

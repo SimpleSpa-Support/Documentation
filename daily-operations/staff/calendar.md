@@ -2,6 +2,7 @@
 description: >-
   Add an external calendar, such as Google Calendar, so its appointments show as
   blocks in SimpleSpa.
+icon: calendar-days
 ---
 
 # Calendar

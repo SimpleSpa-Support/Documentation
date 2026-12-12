@@ -1,5 +1,6 @@
 ---
 description: Allow your staff to login and manage their schedule
+icon: right-to-bracket
 ---
 
 # Staff Login

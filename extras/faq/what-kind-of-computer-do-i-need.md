@@ -2,6 +2,7 @@
 description: >-
   SimpleSpa runs in a modern browser on Mac, PC, laptops and tablets such as the
   iPad.
+icon: computer
 ---
 
 # What kind of computer do I need?

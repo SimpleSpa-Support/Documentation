@@ -2,6 +2,7 @@
 description: >-
   Add and edit service packages, including services, credit quantity, price and
   expiration.
+icon: list-check
 ---
 
 # Managing Packages

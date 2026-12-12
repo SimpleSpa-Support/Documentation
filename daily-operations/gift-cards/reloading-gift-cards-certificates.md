@@ -1,5 +1,6 @@
 ---
 description: Add a new amount to an existing gift card's balance in the SimpleSpa POS.
+icon: rotate
 ---
 
 # Reloading Gift Cards/Certificates

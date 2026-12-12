@@ -2,6 +2,7 @@
 description: >-
   How SimpleSpa monitors and defends its network against threats such as
   hackers, data breaches and DDoS attacks.
+icon: shield-halved
 ---
 
 # How is the data on the SimpleSpa network protected?

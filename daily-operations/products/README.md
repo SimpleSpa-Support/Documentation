@@ -2,6 +2,7 @@
 description: >-
   Set up and manage the retail products you sell, including categories,
   inventory, orders and vendors.
+icon: box
 ---
 
 # Products

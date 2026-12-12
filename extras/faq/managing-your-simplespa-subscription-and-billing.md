@@ -2,6 +2,7 @@
 description: >-
   Add or change the card or bank account that pays for SimpleSpa, see your
   invoices, and what to do if a payment fails.
+icon: file-invoice-dollar
 ---
 
 # Managing your SimpleSpa subscription and billing

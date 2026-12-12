@@ -2,6 +2,7 @@
 description: >-
   Optional form settings, including private forms, prompt once and copying a
   form.
+icon: sliders
 ---
 
 # Additional Settings

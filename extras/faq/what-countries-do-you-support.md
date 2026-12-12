@@ -2,6 +2,7 @@
 description: >-
   SimpleSpa is available globally, with payment processing supported in 41
   countries.
+icon: earth-americas
 ---
 
 # What countries do you support?

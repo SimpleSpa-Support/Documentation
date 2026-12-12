@@ -3,6 +3,7 @@ description: >-
   Every setting for a service: price, duration, commissions, per-minute pricing,
   required resources and staff, downtime, add-ons, forms, online visibility and
   AI service descriptions.
+icon: sliders
 ---
 
 # Fields and Service Settings

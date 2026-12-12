@@ -1,5 +1,6 @@
 ---
 description: The question and field types you can add to a SimpleSpa form.
+icon: pen-to-square
 ---
 
 # Additional Questions (Form Editor)

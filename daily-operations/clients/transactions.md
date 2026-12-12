@@ -2,6 +2,7 @@
 description: >-
   See every line item a client purchased through the SimpleSpa POS from the
   client's Transactions tab.
+icon: receipt
 ---
 
 # Transactions

@@ -2,6 +2,7 @@
 description: >-
   SimpleSpa automatically emails clients a reminder 24 hours before their
   appointment.
+icon: bell
 ---
 
 # Does SimpleSpa send appointment reminders?

@@ -1,5 +1,6 @@
 ---
 description: Book, manage and check out appointments, blocks and classes in SimpleSpa.
+icon: calendar
 ---
 
 # Appointments

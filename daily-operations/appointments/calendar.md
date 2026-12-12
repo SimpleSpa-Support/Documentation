@@ -2,6 +2,7 @@
 description: >-
   Find your way around the SimpleSpa appointments calendar, its views, printing,
   staff filter and search.
+icon: calendar-days
 ---
 
 # Calendar

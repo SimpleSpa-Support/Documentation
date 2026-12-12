@@ -2,6 +2,7 @@
 description: >-
   A video tour of SimpleSpa's main screens for new users and anyone evaluating
   the software.
+icon: circle-play
 ---
 
 # Demo Walkthrough

@@ -2,6 +2,7 @@
 description: >-
   No. SimpleSpa is sold as a subscription only, with no perpetual or one-time
   license.
+icon: key
 ---
 
 # Where can I get a SimpleSpa perpetual license?

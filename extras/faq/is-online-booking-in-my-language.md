@@ -1,5 +1,6 @@
 ---
 description: Online booking automatically appears in your client's browser language.
+icon: language
 ---
 
 # Is online booking in my language?

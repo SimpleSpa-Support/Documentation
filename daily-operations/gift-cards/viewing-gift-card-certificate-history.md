@@ -1,5 +1,6 @@
 ---
 description: See the redemption history of a gift card or gift certificate.
+icon: clock-rotate-left
 ---
 
 # Viewing Gift Card/Certificate History

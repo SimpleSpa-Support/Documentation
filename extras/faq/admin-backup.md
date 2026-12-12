@@ -2,6 +2,7 @@
 description: >-
   How to export your SimpleSpa data (logs, reports, clients, products, services
   and gift certificates) to CSV/Excel for backup.
+icon: database
 ---
 
 # Admin Backup

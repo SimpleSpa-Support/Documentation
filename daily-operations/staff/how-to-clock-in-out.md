@@ -1,5 +1,6 @@
 ---
 description: How staff clock in and out of SimpleSpa from the dashboard.
+icon: stopwatch
 ---
 
 # How to Clock In/Out

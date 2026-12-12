@@ -2,6 +2,7 @@
 description: >-
   Block out hours in a staff member's day with a block or a custom weekly
   schedule.
+icon: ban
 ---
 
 # Block Hours on Calendar

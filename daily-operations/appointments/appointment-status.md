@@ -2,6 +2,7 @@
 description: >-
   What each appointment status means, which ones are set automatically, and how
   to change a status.
+icon: circle-half-stroke
 ---
 
 # Appointment Status

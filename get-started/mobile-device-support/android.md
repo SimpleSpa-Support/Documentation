@@ -1,5 +1,6 @@
 ---
 description: How to install SimpleSpa on an Android device using Google Chrome.
+icon: mobile-screen-button
 ---
 
 # Android

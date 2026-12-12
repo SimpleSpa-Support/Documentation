@@ -2,6 +2,7 @@
 description: >-
   How to scan product barcodes and QR codes in the POS using your device camera
   or a USB scanner.
+icon: barcode
 ---
 
 # Barcode Scanning

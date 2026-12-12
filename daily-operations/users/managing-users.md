@@ -1,5 +1,6 @@
 ---
 description: Add and edit the users who can log in to your SimpleSpa account.
+icon: users-gear
 ---
 
 # Managing Users

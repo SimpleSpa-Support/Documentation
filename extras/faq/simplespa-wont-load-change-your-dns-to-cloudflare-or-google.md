@@ -2,6 +2,7 @@
 description: >-
   If SimpleSpa won't load on one network or device, switch your DNS to
   Cloudflare (1.1.1.1) or Google (8.8.8.8) to fix most connection problems.
+icon: network-wired
 ---
 
 # SimpleSpa won't load: change your DNS to Cloudflare or Google

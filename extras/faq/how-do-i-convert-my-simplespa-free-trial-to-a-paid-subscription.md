@@ -2,6 +2,7 @@
 description: >-
   Add a credit card under Settings → Billing or use the subscribe now bar to
   switch from a trial to a paid plan.
+icon: arrow-up-right-dots
 ---
 
 # How do I convert my SimpleSpa free trial to a paid subscription?

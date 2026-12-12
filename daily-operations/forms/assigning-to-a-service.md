@@ -2,6 +2,7 @@
 description: >-
   Assign forms to the services that need them, one service at a time or in bulk
   from the Forms page.
+icon: link
 ---
 
 # Assigning to a Service

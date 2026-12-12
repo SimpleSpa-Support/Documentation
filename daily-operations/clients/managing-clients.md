@@ -2,6 +2,7 @@
 description: >-
   Add and edit clients, save a credit card on file, and merge duplicate client
   profiles.
+icon: address-book
 ---
 
 # Managing Clients

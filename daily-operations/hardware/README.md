@@ -2,6 +2,7 @@
 description: >-
   Guides for setting up receipt printers, cash drawers, barcode scanning, and
   POS terminals with SimpleSpa.
+icon: print
 ---
 
 # Hardware

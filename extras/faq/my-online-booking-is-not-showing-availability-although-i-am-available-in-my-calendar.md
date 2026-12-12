@@ -2,6 +2,7 @@
 description: >-
   Troubleshoot missing online booking availability by checking staff hours,
   location hours, breaks, blocks, holidays and service duration.
+icon: calendar-xmark
 ---
 
 # My online booking is not showing availability although I am available in my calendar

@@ -1,5 +1,6 @@
 ---
 description: How to add SimpleSpa to the Home Screen on an iPhone or iPad using Safari.
+icon: mobile
 ---
 
 # iOS (iPhone & iPad)

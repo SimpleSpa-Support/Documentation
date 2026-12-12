@@ -2,6 +2,7 @@
 description: >-
   Clients can save SimpleSpa gift certificates to Apple Wallet and redeem them
   by QR code at checkout.
+icon: wallet
 ---
 
 # Apple Wallet

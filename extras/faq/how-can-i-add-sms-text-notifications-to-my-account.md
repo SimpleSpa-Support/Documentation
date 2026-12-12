@@ -2,6 +2,7 @@
 description: >-
   Active subscribers can add an SMS plan through the SimpleSpa Contact Page or
   by email.
+icon: circle-plus
 ---
 
 # How can I add SMS/Text Notifications to my account?

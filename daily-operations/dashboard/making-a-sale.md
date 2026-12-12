@@ -2,6 +2,7 @@
 description: >-
   How to make a sale without an appointment using the Make a Sale button and the
   POS.
+icon: cart-shopping
 ---
 
 # Making a Sale

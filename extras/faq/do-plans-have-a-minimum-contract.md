@@ -2,6 +2,7 @@
 description: >-
   Monthly plans can be canceled anytime; annual plans are paid upfront for 12
   months.
+icon: file-contract
 ---
 
 # Do plans have a minimum contract?

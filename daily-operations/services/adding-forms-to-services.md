@@ -2,6 +2,7 @@
 description: >-
   Attach one or more existing forms to a service so they are included with its
   appointments.
+icon: file-signature
 ---
 
 # Adding Forms to Services

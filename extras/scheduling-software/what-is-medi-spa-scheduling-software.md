@@ -2,6 +2,7 @@
 description: >-
   What medi-spa scheduling software is, and how it helps you manage
   appointments, forms and before/after images.
+icon: syringe
 ---
 
 # What is Medi-Spa Scheduling Software

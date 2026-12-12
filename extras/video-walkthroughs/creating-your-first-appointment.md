@@ -1,5 +1,6 @@
 ---
 description: Video showing how to create your first appointment in SimpleSpa.
+icon: circle-play
 ---
 
 # Creating your first appointment

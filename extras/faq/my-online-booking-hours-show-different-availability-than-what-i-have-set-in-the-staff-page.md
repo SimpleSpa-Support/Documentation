@@ -2,6 +2,7 @@
 description: >-
   Online booking slots depend on service duration, business location hours and
   staff hours.
+icon: clock
 ---
 
 # My online booking hours show different availability than what I have set in the staff page

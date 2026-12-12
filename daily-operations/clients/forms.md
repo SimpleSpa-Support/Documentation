@@ -1,5 +1,6 @@
 ---
 description: View or download a client's completed forms from the client's Forms tab.
+icon: clipboard-list
 ---
 
 # Forms

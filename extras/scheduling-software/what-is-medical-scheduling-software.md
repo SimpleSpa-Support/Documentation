@@ -2,6 +2,7 @@
 description: >-
   What medical scheduling software is, and how it helps medical practices manage
   appointments.
+icon: stethoscope
 ---
 
 # What is Medical Scheduling Software

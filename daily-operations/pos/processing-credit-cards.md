@@ -2,6 +2,7 @@
 description: >-
   Take card payments in the SimpleSpa POS with an integrated terminal, or
   without the card present with Stripe, Dejavoo Online or CardPointe.
+icon: credit-card
 ---
 
 # Processing Credit Cards

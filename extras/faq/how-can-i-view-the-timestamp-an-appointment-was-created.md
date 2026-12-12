@@ -2,6 +2,7 @@
 description: >-
   See when an appointment or block was created in the appointment or block
   window.
+icon: clock
 ---
 
 # How can I view the timestamp an appointment was created?

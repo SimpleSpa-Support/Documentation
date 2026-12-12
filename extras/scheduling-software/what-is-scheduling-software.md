@@ -2,6 +2,7 @@
 description: >-
   What appointment scheduling software is, and how SimpleSpa delivers it as
   web-based software.
+icon: calendar
 ---
 
 # What is Scheduling Software

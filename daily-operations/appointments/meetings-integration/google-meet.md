@@ -2,6 +2,7 @@
 description: >-
   Create Google Meet links instantly from any appointment, no switching apps, no
   copying calendars, just one click to schedule secure virtual sessions.
+icon: video
 ---
 
 # Google Meet

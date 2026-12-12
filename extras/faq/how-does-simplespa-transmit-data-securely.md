@@ -2,6 +2,7 @@
 description: >-
   SimpleSpa uses TLS encryption and layered monitoring to protect data in
   transit.
+icon: lock
 ---
 
 # How does SimpleSpa transmit data securely?

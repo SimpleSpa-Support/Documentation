@@ -1,5 +1,6 @@
 ---
 description: Four ways to check the current balance of a gift card or gift certificate.
+icon: wallet
 ---
 
 # Viewing Gift Card/Certificate Balance

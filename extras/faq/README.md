@@ -2,6 +2,7 @@
 description: >-
   Answers to common questions about SimpleSpa pricing, setup, online booking,
   notifications, payments, data and security.
+icon: circle-question
 ---
 
 # FAQ

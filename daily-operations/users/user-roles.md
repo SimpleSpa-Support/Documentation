@@ -1,5 +1,6 @@
 ---
 description: What each SimpleSpa user role can access, from Viewer to Admin.
+icon: user-shield
 ---
 
 # User Roles

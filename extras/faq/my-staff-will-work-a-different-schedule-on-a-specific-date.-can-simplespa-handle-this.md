@@ -2,6 +2,7 @@
 description: >-
   Set a custom schedule for a staff member for any selected week from the Weekly
   Schedule/Roster tab.
+icon: calendar-week
 ---
 
 # My staff will work a different schedule on a specific date. Can SimpleSpa handle this?

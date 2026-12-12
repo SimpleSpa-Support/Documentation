@@ -1,5 +1,6 @@
 ---
 description: How to check out a client and record payment for a scheduled appointment.
+icon: receipt
 ---
 
 # Creating your first Transaction/Checking out a Client

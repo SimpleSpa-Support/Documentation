@@ -2,6 +2,7 @@
 description: >-
   Block out time on the appointment calendar so it can't be booked, online or by
   your team.
+icon: ban
 ---
 
 # Creating a Block

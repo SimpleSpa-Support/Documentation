@@ -2,6 +2,7 @@
 description: >-
   Your clients can install your online booking page on their phone or computer
   like an app, with no app store needed.
+icon: mobile-screen
 ---
 
 # Online Booking App

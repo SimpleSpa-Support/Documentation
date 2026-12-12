@@ -2,6 +2,7 @@
 description: >-
   Create gift certificates and set their name, cost, value, expiry and online
   options.
+icon: gift
 ---
 
 # Gift Cards & Gift Certificates

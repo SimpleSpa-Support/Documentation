@@ -2,6 +2,7 @@
 description: >-
   How SimpleSpa protects ePHI and when you need a Business Associate Agreement
   (BAA) under HIPAA.
+icon: hospital
 ---
 
 # SimpleSpa HIPAA

@@ -2,6 +2,7 @@
 description: >-
   Send form links to clients automatically by email and review completed forms
   in the appointment.
+icon: paper-plane
 ---
 
 # Sending a Form

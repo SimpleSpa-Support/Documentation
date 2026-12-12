@@ -1,5 +1,6 @@
 ---
 description: Add Google Meet or Zoom meeting links to your SimpleSpa appointments.
+icon: video
 ---
 
 # Meetings Integration

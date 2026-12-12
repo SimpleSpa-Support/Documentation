@@ -2,6 +2,7 @@
 description: >-
   Split a checkout across several payments or cards by recording the cart on the
   client's balance and collecting in parts.
+icon: money-bill-transfer
 ---
 
 # Accepting Multiple Payments

@@ -2,6 +2,7 @@
 description: >-
   Record sales, take payments, handle deposits and balances, and process credit
   cards in the SimpleSpa POS.
+icon: cash-register
 ---
 
 # POS

@@ -2,6 +2,7 @@
 description: >-
   How to view the day's receipts from the Dashboard, share receipt permalinks,
   and edit or refund completed receipts.
+icon: list-ul
 ---
 
 # Viewing Transactions

@@ -2,6 +2,7 @@
 description: >-
   SimpleSpa can send automated SMS/Text appointment reminders and confirmations
   to your clients and staff.
+icon: comment-sms
 ---
 
 # Does SimpleSpa send SMS/Text reminders?

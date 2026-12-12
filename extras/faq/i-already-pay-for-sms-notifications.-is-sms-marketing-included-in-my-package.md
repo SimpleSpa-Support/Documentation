@@ -1,7 +1,8 @@
 ---
 description: >-
   SMS notification plans cover automated appointment notifications only;
-  marketing texts are paid per campaign.
+  marketing SMS is charged separately per campaign.
+icon: comment-sms
 ---
 
 # I already pay for SMS notifications. Is SMS marketing included in my package?

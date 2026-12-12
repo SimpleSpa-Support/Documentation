@@ -1,5 +1,6 @@
 ---
 description: The Images tab in a client's profile, where that client's photos are kept.
+icon: image
 ---
 
 # Images

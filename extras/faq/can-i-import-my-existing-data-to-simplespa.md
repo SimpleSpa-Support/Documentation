@@ -2,6 +2,7 @@
 description: >-
   How to bring your existing clients, services and products into SimpleSpa using
   our import templates.
+icon: file-import
 ---
 
 # Can I import my existing data to SimpleSpa?

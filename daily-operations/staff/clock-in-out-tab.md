@@ -2,6 +2,7 @@
 description: >-
   Review, add, correct and remove a staff member's clock in/out shifts, one day
   at a time.
+icon: clock
 ---
 
 # Clock In/Out Tab

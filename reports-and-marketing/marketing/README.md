@@ -1,5 +1,6 @@
 ---
 description: Create and send marketing campaigns to your clients by email and text message.
+icon: bullhorn
 ---
 
 # Marketing

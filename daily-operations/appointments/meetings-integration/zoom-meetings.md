@@ -3,6 +3,7 @@ description: >-
   Turn every booking into a professional virtual consultation experience: no
   separate scheduling tools, no confusion for clients, and everything sits right
   with your appointment.
+icon: video
 ---
 
 # Zoom Meetings

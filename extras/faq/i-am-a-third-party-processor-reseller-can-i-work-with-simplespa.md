@@ -2,6 +2,7 @@
 description: >-
   SimpleSpa only works with payment integrations it has certified; it does not
   partner with third-party processors or resellers.
+icon: handshake
 ---
 
 # I am a third party processor/reseller, can I work with SimpleSpa?
