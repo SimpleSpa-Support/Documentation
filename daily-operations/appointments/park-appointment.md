@@ -6,7 +6,7 @@ description: >-
 
 # Park Appointment
 
-Parking an appointment lets you hold a client's request on a waiting list when no suitable slot is currently available — without blocking time on the calendar. Parked appointments stay on the waitlist until a slot opens up and staff are ready to convert them into confirmed bookings.
+Parking an appointment lets you hold a client's request on a waiting list when no suitable slot is currently available — without blocking time on the calendar. Parked appointments stay on the waitlist until a slot opens up and staff are ready to convert them
 
 ***
 
@@ -15,7 +15,7 @@ Parking an appointment lets you hold a client's request on a waiting list when n
 | Feature                | Details                                                              |
 | ---------------------- | -------------------------------------------------------------------- |
 | **Access**             | Dashboard and Appointments page — **Park** button in the top toolbar |
-| **Requires**           | A client, a service. Staff and date are optional.                    |
+| **Requires**           | A client, a service. Staff, date and preferred time are optional.    |
 | **Visible in**         | The Waitlist panel (bell/tasks icon in the top navigation bar)       |
 | **Effect on calendar** | None — parked appointments do not occupy any time slot               |
 
@@ -53,6 +53,7 @@ Click the **Park** button in the top toolbar on the Dashboard or Appointments pa
 
 * **Staff preference:** If the client has a preferred staff member, select them here. Defaults to "No preference."
 * **Preferred date:** If the client has a target date in mind, enter it here. This is for reference only and does not reserve the slot.
+* **Preferred time:** Tap **Morning**, **Afternoon** or **Evening**, and the days that suit the client (**Mon** to **Sun**). Leave it empty for any time. It's used to spot open times that fit the request; nobody is notified.
 * **Notes:** Internal notes visible only to staff. Use this for context such as scheduling constraints, client preferences or follow-up reminders.
 {% endstep %}
 
@@ -85,6 +86,18 @@ Click the **Waitlist** icon (checklist icon) in the top navigation bar to open t
 | **Service**   | Requested service                        |
 | **Staff**     | Staff preference, or "No preference"     |
 | **Type**      | Standard or Urgent                       |
+
+***
+
+## Requests that fit an open time
+
+On the Appointments page, SimpleSpa quietly checks each parked request against the day shown on the calendar: the service length, the staff preference, the preferred time, days and date, staff hours, breaks and bookings.
+
+* A request that fits an open time on that day gets a green **fits** label in the waitlist.
+* The **Waitlist** button shows how many parked requests fit.
+* The check runs again when appointments change and when you move the calendar to another day.
+
+Nothing is sent to the client. It's a hint for your front desk to call the client and book the time.
 
 ***
 

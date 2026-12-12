@@ -14,6 +14,33 @@ Some of the newest screens (the new dashboard, calendar look, booking wizard and
 {% endhint %}
 
 {% updates format="full" %}
+{% update date="2026-12-13" %}
+## Kiosk offers on standby, and the kiosk in your language
+
+* **Your offers between sales.** The checkout kiosk's standby screen now shows cards for what you've set up: **Book your next visit** when online booking is on, your packages and gift certificates, each with a QR code clients scan with their phone, and how your loyalty points work. Turn them off in the kiosk setup window under **Promos on the standby screen**.
+* **Donation card.** When donations are turned on for your location, standby also shows a **Give back** card.
+* **Kiosk languages.** The kiosk follows your business language: Italian, French, Spanish and Greek, with euro prices shown the local way (for example 12,50 €). Other languages show in English.
+
+[Checkout Kiosk](../daily-operations/appointments/checkout-kiosk.md)
+{% endupdate %}
+
+{% update date="2026-12-12" %}
+## Text campaigns paid per campaign, new location settings and QuickBooks export
+
+* **Text messages paid per campaign.** Tick **Text message (paid)** in a new campaign and the price shows as you choose who to reach: $20 per 500 recipients in the US, CA$20 per 500 in Canada and €5 per 100 everywhere else. You agree to a hold before you submit, and you're charged only for the texts sent.
+* **Faster campaign audience counts.** Email-only campaigns count only clients who can receive emails.
+* **New Edit location window.** Location settings are organised into sections with switches, email templates open in a full-window editor with a live preview, and a map shows next to your address.
+* **Booking page map** uses the Plus Code or coordinates from your location settings.
+* **Export to QuickBooks** in **Reports › Revenue** downloads your daily journal entries for QuickBooks Online.
+* **Classes:** pay a booked, unpaid class with a class pack credit. Clients who hold a pack aren't offered **Charge**.
+* **Waitlist:** add a preferred time when you park a request, and see a **fits** label when a request fits an open time.
+* **Online order emails** for products, gift certificates and packages have a cleaner look.
+* **Clover terminals:** the tip prompt shows the sale amount, and the tip is worked out on services only.
+* **Fixes:** Stripe **Balance/Payouts** works again, paying by Stripe QR code on the checkout kiosk works again, and the kiosk returns to standby when a sale is cancelled.
+
+[Text Message Campaigns](../reports-and-marketing/marketing/text-message-campaigns.md) · [Location Settings](location-settings.md) · [QuickBooks Export](../reports-and-marketing/reports/quickbooks-export.md) · [Classes](../daily-operations/appointments/classes.md) · [Park Appointment](../daily-operations/appointments/park-appointment.md)
+{% endupdate %}
+
 {% update date="2026-12-11" %}
 ## Dejavoo Online and CardPointe for payments without the card present
 

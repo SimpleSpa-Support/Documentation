@@ -34,7 +34,7 @@ If the product has a special price, set it here. The Online Booking page and the
 
 ## Tax Rate
 
-Each product can have its own tax rate. Tax is calculated based on your location's tax type (Sales Tax or VAT), found in **Settings → Locations → (your location) → Payments & Tax Rates → Tax Type**.
+Each product can have its own tax rate. Tax is calculated based on your location's tax type (Sales Tax or VAT), found in **Settings → Locations → (your location) → Taxes & receipts → Tax type**.
 
 ## Enable Commissions
 

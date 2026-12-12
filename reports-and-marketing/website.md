@@ -15,21 +15,21 @@ https://{your-slug}.simplespa.com/site
 
 `{your-slug}` is the short name of your business in your booking link. Clients can learn about your business and book straight from the site, so it works well as a simple website or a link in your social media bio.
 
-## Website Tools
+## Promote your booking page
 
-The **Website Tools** tab in your location settings gives you everything you need to promote your booking page.
+The **Online booking** section of your location settings gives you everything you need to promote your booking page.
 
 {% stepper %}
 {% step %}
 ### Open your location settings
 
-Go to **Settings → Locations**, choose your location and open the **Website Tools** tab.
+Go to **Settings → Locations**, choose your location and click **Online booking** on the left.
 {% endstep %}
 
 {% step %}
 ### Add booking to your own website
 
-Copy the **booking button** code to add a **Book now** button to your existing website, or the **embed** code to show the booking page inside one of your pages. The button briefly reads **Copied** when it has worked.
+In the **Add booking to your website** card, copy the **booking button** code to add a **Book now** button to your existing website, or the **embed** code to show the booking page inside one of your pages. The button briefly reads **Copied** when it has worked.
 {% endstep %}
 
 {% step %}
@@ -40,7 +40,7 @@ Click **Share / QR** next to **View your online booking page**. From the **Share
 {% endstepper %}
 
 {% hint style="warning" %}
-If you see **Enable Online Booking first to generate the button code**, turn on online booking for the location, then come back to Website Tools.
+If you see **Enable Online Booking first to generate the button code**, turn on online booking for the location, then come back to this section.
 {% endhint %}
 
 {% hint style="success" %}

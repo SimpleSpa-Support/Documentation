@@ -1,7 +1,7 @@
 ---
 description: >-
-  Run group classes with online booking, payments or card capture, roster
-  management, walk-ins and a Dashboard card.
+  Run group classes with online booking, payments or card capture, class pack
+  credits, roster management, walk-ins and a Dashboard card.
 ---
 
 # Classes
@@ -12,6 +12,7 @@ This page covers the latest additions to the Classes module:
 
 * Online class booking with payments (pay in full or card capture)
 * Payment status on the class roster
+* Paying a booked class with a class pack credit
 * Card-on-file badges for attendees
 * Walk-in bookings for classes
 * Client profile links from the roster
@@ -59,6 +60,13 @@ Each attendee row displays a payment chip based on how they booked:
 * **Paid** — the seat was paid in full online (shows the amount).
 * **Card captured** — no charge was made, but a card is securely saved and can be charged per your policy.
 * No chip — the seat was reserved without payment (book-and-pay-at-desk).
+
+### Paying with a class pack credit
+
+When a client who holds a class pack is booked into a class and hasn't paid, their roster row shows **Use credit · N left**. Tap it to pay for the seat with one credit from their pack. Clients who hold a pack aren't offered **Charge**.
+
+* **Package · N left** means the client has a package, but it doesn't include this class, so it can't take a credit. Add the class's service to the package to use it here.
+* **Package on another record** means a client record with the same mobile number holds the package. Merge the two client records in **Clients** to use it here.
 
 ### Card badge
 
@@ -118,3 +126,4 @@ Card capture requires **Stripe**. PayPal cannot save cards for later charging; P
 
 * [Accepting Deposits for Bookings](../../reports-and-marketing/online-booking/accepting-deposits-for-bookings.md)
 * [Cards on File](../pos/cards-on-file.md)
+* [Packages](../packages/)

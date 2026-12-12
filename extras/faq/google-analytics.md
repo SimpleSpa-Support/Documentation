@@ -10,13 +10,9 @@ This page shows how to add Google Analytics to your SimpleSpa online booking pag
 
 ## Is Google Analytics supported in the SimpleSpa online booking?
 
-Yes. Add your Google Analytics Measurement ID under **Settings → Locations → (your location) → Website Tools**, in the **URL Redirection** (Website Redirect) field.
+Yes. Go to **Settings → Locations → (your location) → Online booking** and, in the **Tracking & thank-you page** card, paste your Measurement ID into **Google Analytics 4 ID**. You can paste the ID or Google's whole code snippet: SimpleSpa picks out the ID. Then press **Save**.
 
-The same field can also hold a thank-you page URL and a Google Ads conversion, separated by spaces, for example:
-
-```
-https://www.yoursite.com/thank-you G-XXXXXXXXXX
-```
+The same card also has fields for a Google Ads conversion and a thank-you page.
 
 Each completed booking is recorded in GA4 as an `sspa_booking_complete` event with its value. See [Conversion Tracking](../../reports-and-marketing/online-booking/conversion-tracking.md) for the full setup, including Google Ads.
 

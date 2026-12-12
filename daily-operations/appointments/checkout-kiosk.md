@@ -1,12 +1,12 @@
 ---
 description: >-
   Put an iPad on the counter so clients see their cart, add a tip or donation,
-  pay by QR code and see their loyalty points.
+  pay by QR code and see their loyalty points, with your offers on standby.
 ---
 
 # Checkout Kiosk
 
-Kiosk checkout turns a counter iPad into a client-facing screen. When you start a sale in the POS, the kiosk shows the client's cart. They can add a tip or a donation, pay with their phone by scanning a QR code, and see the loyalty points they earned. Staff never need to hand over their own device.
+Kiosk checkout turns a counter iPad into a client-facing screen. When you start a sale in the POS, the kiosk shows the client's cart. They can add a tip or a donation, pay with their phone by scanning a QR code, and see the loyalty points they earned. Between sales, the standby screen shows your own offers. Staff never need to hand over their own device.
 
 ![The four kiosk screens: waiting, cart with tip and donation, scan to pay, and thank you with points](../../.gitbook/assets/kiosk-screens-light.webp)
 
@@ -23,6 +23,8 @@ Kiosk checkout is included in the **Pro** and **Enterprise** plans. Open it from
 | **Device**         | Any iPad or tablet running Safari or Chrome                                                                               |
 | **Connection**     | An internet connection (Wi-Fi is fine)                                                                                    |
 | **Design**         | Light or dark, chosen when you set up the kiosk                                                                           |
+| **Standby offers** | Book your next visit, packages, gift cards and loyalty points, from what you've set up                                    |
+| **Language**       | Follows your business language: English, Italian, French, Spanish or Greek                                                |
 | **Tips**           | 15%, 20%, 25%, a custom amount, or no tip                                                                                 |
 | **Donations**      | Round up, $1, $5, $10 or another amount, when donations are turned on                                                     |
 | **Payment**        | QR code with Stripe (card, Apple Pay, Google Pay and more), or your card terminal, cash or another payment taken by staff |
@@ -68,6 +70,7 @@ Click the **tablet icon** at the top of the dashboard. The setup window shows:
 
 * the **kiosk link** for your counter iPad, and a **QR code** you can scan with the iPad's camera,
 * the **Light** or **Dark** design choice,
+* **Promos on the standby screen**: **On** or **Off**,
 * which device the kiosk is locked to, with buttons to reset the lock or make a new link.
 
 ### 2. Choose light or dark
@@ -76,7 +79,11 @@ Pick the design that suits your space. The link and QR code update to match. You
 
 ![The dark kiosk design: cart with tip and donation](../../.gitbook/assets/kiosk-cart-dark.webp)
 
-### 3. Open the link on the iPad
+### 3. Choose whether to show promos
+
+Promos are on by default. Choose **Off** to keep the original standby screen with just your logo and name. The link and QR code update to match, so open the new link on the iPad after you change it.
+
+### 4. Open the link on the iPad
 
 On the counter iPad, scan the QR code with the camera or open the kiosk link in Safari.
 
@@ -87,10 +94,10 @@ On the counter iPad, scan the QR code with the camera or open the kiosk link in 
 The first device that opens the link is locked to it, so clients can't open the kiosk from their own phones.
 
 {% hint style="info" %}
-If your iPad uses a kiosk link from before December 2026, open the link from the setup window again to get the new light or dark design.
+If your iPad uses a kiosk link from before December 2026, open the link from the setup window again to get the new light or dark design, standby promos and languages.
 {% endhint %}
 
-### 4. Run a test sale
+### 5. Run a test sale
 
 1. In the POS, add a client and a service.
 2. The kiosk shows the cart with the client's name and items.
@@ -101,9 +108,9 @@ If your iPad uses a kiosk link from before December 2026, open the link from the
 
 ## Kiosk screens
 
-### Waiting
+### Waiting (standby)
 
-Shows your logo and business name while no sale is in progress. The kiosk returns here after every checkout.
+Shows your logo and business name while no sale is in progress. When promos are on and you have offers set up, your offers appear next to it (see [Standby promos](checkout-kiosk.md#standby-promos)). The kiosk returns here after every checkout.
 
 ### Cart, tip and donation
 
@@ -122,6 +129,30 @@ Shown when staff take payment on a card terminal, in cash or another way.
 ### Thank you and points
 
 Thanks the client by name and shows the amount paid and any donation. When the client earns loyalty points on the sale, the screen shows the points earned and their new balance. It returns to the waiting screen after a few seconds.
+
+***
+
+## Standby promos
+
+Between sales, the standby screen shows your offers as cards, one at a time, changing every few seconds. Clients scan the QR code on a card with their phone camera to open that page. Only cards for what you've set up are shown. If none apply, the standby screen shows just your logo and name.
+
+| Card                     | Shown when                                                                                         | What it shows                                                                |
+| ------------------------ | -------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| **Book your next visit** | Online booking is on for the location                                                              | "Loved your visit? Book the next one." with a QR code to your booking page   |
+| **Packages**             | **Online sales** is on, you can take payments online, and at least one package is available online | Your lowest-priced online package, its price, and a QR code to buy it online |
+| **Gift cards**           | You sell gift cards online                                                                         | A QR code to your online gift card page                                      |
+| **Loyalty points**       | Loyalty points are set up in **Marketing → Loyalty**                                               | How many points clients earn for what they spend, and what points are worth  |
+| **Give back**            | Donations are turned on for your location                                                          | A reminder that clients can add a donation at checkout                       |
+
+The kiosk checks for changes to your offers every 10 minutes, so a new package or setting shows up on the standby screen shortly after you save it.
+
+***
+
+## Languages
+
+The kiosk follows your business language in **Settings**. Italian, French, Spanish and Greek are supported, as well as English. Every screen is translated: standby and promos, the cart, tips and donations, scan to pay and the thank-you screen.
+
+With the euro, prices are shown the local way, for example `12,50 €`. Other languages show in English.
 
 ***
 
@@ -163,11 +194,15 @@ Yes. The kiosk link works in any modern browser. On an iPad, **Add to Home Scree
 **Can two locations share one iPad?**\
 No. Each kiosk link belongs to one location and is locked to the first device that opens it.
 
-**The kiosk is stuck on a payment screen after a cancelled sale.**\
-It usually clears within a couple of seconds. If not, tap **Cancel** on the kiosk, or reload the page.
+**What happens on the kiosk when I cancel a sale?**\
+When you cancel or close the sale in the POS, the kiosk goes back to its standby screen within a couple of seconds, even from the scan-to-pay screen. If you close only the **Pay by QR** window, the kiosk goes back to the cart so the client can try again. If it still looks stuck, reload the page.
+
+**Can I choose which offers show on standby?**\
+The kiosk shows a card for each offer you've set up. To leave one out, turn it off where you set it up (for example, a package's online availability), or turn all promos off in the kiosk setup window.
 
 ## Related
 
 * [Check-In Kiosk](check-in-kiosk.md)
 * [Prompting and Collecting Tips](../pos/common-checkouts-and-tutorial-walkthroughs/prompting-and-collecting-tips.md)
 * [Processing Credit Cards](../pos/processing-credit-cards.md)
+* [Loyalty Points](../../reports-and-marketing/marketing/loyalty-points.md)

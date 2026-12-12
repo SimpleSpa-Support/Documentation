@@ -21,8 +21,8 @@ Each location has its own unique kiosk URL and QR code. To access them:
 
 1. Go to **Settings → Locations**.
 2. Click the location you want to configure.
-3. Open the **Settings** tab.
-4. Scroll to the **Check-In** section.
+3. Click **Kiosks & check-in** on the left.
+4. Find the **Check-in** card.
 
 From here you can:
 
@@ -146,11 +146,11 @@ The waitlist entry appears instantly in the SimpleSpa Waitlist view for this loc
 
 #### "Link unavailable" Error Screen
 
-| Message                                   | Cause                                          | Fix                                                  |
-| ----------------------------------------- | ---------------------------------------------- | ---------------------------------------------------- |
-| We couldn't find a location in this link. | The location parameter is missing from the URL | Re-copy the URL from Settings → Locations → Check-In |
-| This QR code has expired.                 | Daily token is from a previous day             | Reload the kiosk URL from the Settings page          |
-| This link may be expired or incorrect.    | Invalid location ID or malformed token         | Re-copy the URL; contact support if it persists      |
+| Message                                   | Cause                                          | Fix                                                           |
+| ----------------------------------------- | ---------------------------------------------- | ------------------------------------------------------------- |
+| We couldn't find a location in this link. | The location parameter is missing from the URL | Re-copy the URL from Settings → Locations → Kiosks & check-in |
+| This QR code has expired.                 | Daily token is from a previous day             | Reload the kiosk URL from the Settings page                   |
+| This link may be expired or incorrect.    | Invalid location ID or malformed token         | Re-copy the URL; contact support if it persists               |
 
 #### Services Not Showing on Waitlist
 

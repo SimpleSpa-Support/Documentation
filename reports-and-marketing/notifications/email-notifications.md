@@ -10,13 +10,11 @@ This page explains the email notifications SimpleSpa sends to your clients and s
 
 ## Accessing Email Notifications
 
-Go to **Settings → Locations**, press the pencil next to your location and open the **Email Notifications** tab. Each email has a subject line and a rich text editor. Press **Reset to default** under a template to go back to the original wording, and press **Save** when you are done.
+Go to **Settings → Locations**, press the pencil next to your location and click **Emails** on the left. The **Email templates** card lists each email: Appointment reminder, Online booking confirmation, Thank you, Gift card, Staff: new appointment and Staff: confirm email. Click **Edit** next to one to open it in a full-window editor, with its subject, its message and a live preview with a sample client. Press **Reset to default** in the editor to go back to the original wording, and press **Save** when you are done.
 
 <figure><img src="https://my.simplespa.com/img/docs/settings-locations.webp" alt="Settings → Locations: press the pencil next to your location"><figcaption><p>Settings → Locations: press the pencil next to your location</p></figcaption></figure>
 
-<figure><img src="https://my.simplespa.com/img/docs/email-notifications-tab.webp" alt="The Email Notifications tab, with the reminder timing and the tags you can use"><figcaption><p>The Email Notifications tab, with the reminder timing and the tags you can use</p></figcaption></figure>
-
-On the **Email Notifications** tab, you can set when reminders are sent: 24 hours, 48 hours, 72 hours or 1 week before the appointment, or **Off** to turn reminders off. The default is 24 hours.
+In the **Reminders** card, under **Send the reminder**, you can set when reminders are sent: 24 hours, 48 hours, 72 hours or 1 week before the appointment, or **Off** to turn reminders off. The default is 24 hours.
 
 {% hint style="warning" %}
 If an appointment is scheduled less than 24h in advance, an automated email reminder will not go out to the client.

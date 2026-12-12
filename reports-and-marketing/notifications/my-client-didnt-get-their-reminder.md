@@ -32,7 +32,7 @@ For those bookings:
 * **Email:** open the appointment and click **Send Email**.
 * **Text:** set the appointment status to **Confirmed**. This sends the client the text confirmation.
 
-To change the reminder timing (24 hours, 48 hours or 1 week), go to **Settings → Locations → (your location) → Email Notifications**.
+To change the reminder timing (24 hours, 48 hours or 1 week), go to **Settings → Locations → (your location) → Emails**.
 
 ## 4. Check your SMS plan (text reminders only)
 
@@ -50,7 +50,7 @@ Some email providers file automated emails as spam or move them to a Promotions 
 
 ## 6. Check the message templates
 
-If the reminder arrived but looked wrong or empty, review your templates in **Settings → Locations → (your location) → Email Notifications** and the SMS templates. Make sure tags are typed exactly, such as `[CLIENT_NAME]` and `[DATETIME]`, including the square brackets.
+If the reminder arrived but looked wrong or empty, review your templates in **Settings → Locations → (your location) → Emails** and the SMS templates. Make sure tags are typed exactly, such as `[CLIENT_NAME]` and `[DATETIME]`, including the square brackets.
 
 ## Still not working?
 

@@ -12,7 +12,7 @@ This page explains how to record sales on a client's balance, apply credits and 
 
 ### Enabling balances
 
-Go to **Settings → Locations → (your location) → Payments & Tax Rates** and add the payment option labeled **Balance**.
+Go to **Settings → Locations → (your location) → Payments** and, under **Accepted at checkout**, add the payment option labeled **Balance**.
 
 ### Putting a cart on a client's balance
 
@@ -42,7 +42,7 @@ When you add a client in the POS, or if the client is already filled in, SimpleS
 
 ### Online booking deposits
 
-Clients can pay a deposit when they book online, for one service or several. To enable it, go to **Settings → Locations → (your location) → Website Tools**, turn on **require payment** for online bookings and set the deposit as a percentage of the booking total. Stripe or PayPal must be connected. See [Accepting Deposits for Bookings](../../reports-and-marketing/online-booking/accepting-deposits-for-bookings.md).
+Clients can pay a deposit when they book online, for one service or several. To enable it, go to **Settings → Locations → (your location) → Online booking**, and in the **Deposits** card turn on **require payment** for online bookings and set the deposit as a percentage of the booking total. Stripe, PayPal, Dejavoo Online or CardPointe must be connected. See [Accepting Deposits for Bookings](../../reports-and-marketing/online-booking/accepting-deposits-for-bookings.md).
 
 ### Collecting a deposit in the POS
 

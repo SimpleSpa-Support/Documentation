@@ -10,7 +10,7 @@ This page explains how online booking deposits and card capture work.
 
 ## Set it up
 
-Go to **Settings → Locations → (your location) → Website Tools**, turn on **require payment** for online bookings and set the deposit as a percentage. Stripe, PayPal, Dejavoo Online or CardPointe must be connected.
+Go to **Settings → Locations → (your location) → Online booking**, and in the **Deposits** card turn on **require payment** for online bookings and set the deposit as a percentage. Stripe, PayPal, Dejavoo Online or CardPointe must be connected.
 
 {% hint style="info" %}
 Our team sets up Dejavoo Online and CardPointe with you. Email [support@simplespa.com](mailto:support@simplespa.com) to get started.

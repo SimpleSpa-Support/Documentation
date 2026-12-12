@@ -14,7 +14,7 @@ SimpleSpa is integrated with certified POS terminals through our certified merch
 {% step %}
 ### Open your location's payment settings
 
-Go to **Settings → Locations → (your location) → Payments & Tax Rates**.
+Go to **Settings → Locations → (your location) → Payments**, and find the **Terminals & pay links** card.
 {% endstep %}
 
 {% step %}

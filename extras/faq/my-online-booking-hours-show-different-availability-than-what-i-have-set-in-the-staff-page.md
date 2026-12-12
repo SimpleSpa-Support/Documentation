@@ -20,7 +20,7 @@ You need to set your hours in two places.
 {% step %}
 ### Set your business location hours
 
-Go to **Settings → Locations → (your location) → Location Hours**. This sets the hours your business is open.
+Go to **Settings → Locations → (your location) → Hours & holidays**. This sets the hours your business is open.
 {% endstep %}
 
 {% step %}

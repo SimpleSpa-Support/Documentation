@@ -8,6 +8,7 @@
 * [Switching to the New UI](get-started/new-ui.md)
 * [AI in SimpleSpa](get-started/ai-in-simplespa.md)
 * [General](get-started/general.md)
+* [Location Settings](get-started/location-settings.md)
 * [Adding your first Service/Staff](get-started/adding-your-first-service-staff.md)
 * [Creating your first Appointment](get-started/creating-your-first-appointment.md)
 * [Creating your first Transaction/Checking out a Client](get-started/creating-your-first-transaction-checking-out-a-client.md)
@@ -141,6 +142,7 @@
 
 * [Reports](reports-and-marketing/reports/README.md)
   * [Revenue & Sales Reports](reports-and-marketing/reports/revenue-and-sales-reports.md)
+  * [QuickBooks Export](reports-and-marketing/reports/quickbooks-export.md)
   * [Forecast](reports-and-marketing/reports/forecast.md)
   * [Client Reports](reports-and-marketing/reports/client-reports.md)
   * [Client At-Risk](reports-and-marketing/reports/client-at-risk.md)
@@ -149,6 +151,7 @@
 * [Marketing](reports-and-marketing/marketing/README.md)
   * [Campaigns](reports-and-marketing/marketing/campaigns.md)
   * [Creating a New Campaign](reports-and-marketing/marketing/creating-a-new-campaign.md)
+  * [Text Message Campaigns](reports-and-marketing/marketing/text-message-campaigns.md)
   * [Email Designer](reports-and-marketing/marketing/email-designer.md)
   * [Campaign Templates](reports-and-marketing/marketing/campaign-templates.md)
   * [Exporting Clients to Email Tools](reports-and-marketing/marketing/exporting-clients-to-email-tools.md)

@@ -10,9 +10,9 @@ Online booking is available to subscribed accounts. You can use it as a link, em
 
 ## Link
 
-You'll find the link to your online booking page in **Settings → Locations → (your location) → Website Tools**. Press **View** to open it, or **Share / QR** to copy the link or download a QR code.
+You'll find the link to your online booking page in **Settings → Locations → (your location) → Online booking**, in the **Booking page** card. Press **View** to open it, or **Share / QR** to copy the link or download a QR code.
 
-<figure><img src="https://my.simplespa.com/img/docs/website-tools-link.webp" alt="Your booking link in Website Tools, with View and Share / QR"><figcaption><p>Your booking link in Website Tools, with View and Share / QR</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/website-tools-link.webp" alt="Your booking link, with View and Share / QR"><figcaption><p>Your booking link, with View and Share / QR</p></figcaption></figure>
 
 ## Button Code
 
@@ -35,7 +35,7 @@ For ads and social media, link to your booking page directly rather than to a pa
 Most clients find you on social media, Google or in a message from a friend. Put your booking link everywhere they look.
 
 {% hint style="success" %}
-Open **Settings → Locations → (your location) → Website Tools** and click **Share / QR** to copy your booking link or download a QR code. See [Your Website](../website.md).
+Open **Settings → Locations → (your location) → Online booking** and click **Share / QR** to copy your booking link or download a QR code. See [Your Website](../website.md).
 {% endhint %}
 
 ### Instagram

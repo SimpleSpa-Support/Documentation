@@ -7,20 +7,20 @@ icon: chart-line
 
 # Conversion Tracking
 
-SimpleSpa can measure your online bookings in **Google Analytics 4** and **Google Ads** without any code. Set it up in one field: the **URL Redirection** (Website Redirect) field under **Settings → Locations → (your location) → Website Tools**.
+SimpleSpa can measure your online bookings in **Google Analytics 4** and **Google Ads** without any code. Set it up in the **Tracking & thank-you page** card under **Settings → Locations → (your location) → Online booking**.
 
-That field can hold three things, in any order, separated by spaces:
+The card has three fields:
 
-| What                  | Example                              | What it does                                                              |
-| --------------------- | ------------------------------------ | ------------------------------------------------------------------------- |
-| Thank-you page        | `https://www.yoursite.com/thank-you` | Sends clients to this page after a completed booking.                     |
-| Google Analytics 4    | `G-XXXXXXXXXX`                       | Loads GA4 on your booking pages and records each completed booking.       |
-| Google Ads conversion | `AW-123456789/AbCdEfGhIjK`           | Loads the Google tag and reports a conversion for each completed booking. |
+| What                                                | Example                              | What it does                                                              |
+| --------------------------------------------------- | ------------------------------------ | ------------------------------------------------------------------------- |
+| **After booking, send clients to** (thank-you page) | `https://www.yoursite.com/thank-you` | Sends clients to this page after a completed booking.                     |
+| **Google Analytics 4 ID**                           | `G-XXXXXXXXXX`                       | Loads GA4 on your booking pages and records each completed booking.       |
+| **Google Ads conversion**                           | `AW-123456789/AbCdEfGhIjK`           | Loads the Google tag and reports a conversion for each completed booking. |
 
-All three are optional. Use any combination.
+All three are optional. Use any combination. You can paste an ID or Google's whole code snippet: SimpleSpa picks out the ID.
 
 {% hint style="info" %}
-Fields saved before this update keep working exactly as before. A field holding only a URL, or only a `G-` ID, behaves the same as it always has.
+Settings saved before this card was added keep working exactly as before, and show in the matching fields.
 {% endhint %}
 
 ## Set it up
@@ -34,13 +34,9 @@ Fields saved before this update keep working exactly as before. A field holding 
 {% endstep %}
 
 {% step %}
-### Enter them in URL Redirection
+### Enter them in the Tracking & thank-you page card
 
-Go to **Settings → Locations → (your location) → Website Tools** and find **URL Redirection**. Enter your values separated by a space, for example:
-
-```
-https://www.yoursite.com/thank-you G-XXXXXXXXXX AW-123456789/AbCdEfGhIjK
-```
+Go to **Settings → Locations → (your location) → Online booking** and find the **Tracking & thank-you page** card. Paste each value into its field: **Google Analytics 4 ID**, **Google Ads conversion**, and, if you want one, **After booking, send clients to** (a full address starting with `https://`).
 
 Copy the conversion label exactly as Google shows it. Labels are case-sensitive.
 {% endstep %}
@@ -131,17 +127,9 @@ Custom scripts and Google Tag Manager containers can't be added to SimpleSpa boo
 
 <details>
 
-<summary>I used to have a G- ID in this field. Do I need to change anything?</summary>
+<summary>I already had a G- ID or a thank-you page set up. Do I need to change anything?</summary>
 
-No. It keeps working. You can now add a thank-you page URL and/or a Google Ads conversion alongside it.
-
-</details>
-
-<details>
-
-<summary>What if I enter two URLs?</summary>
-
-Only the first URL is used as the thank-you page.
+No. It keeps working and now shows in its own field in the card. You can add a Google Ads conversion alongside it.
 
 </details>
 

@@ -34,7 +34,7 @@ Save the staff profile. A welcome email goes out to the staff member, giving the
 
 The welcome email is sent the first time a staff member is set to log in. You can customize its wording to include your welcome text, instructions and any additional information your business requires.
 
-To edit it, go to **Settings → Locations → (your location) → Email Notifications → Staff Email**.
+To edit it, go to **Settings → Locations → (your location) → Emails** and click **Edit** next to **Staff: confirm email**.
 
 Every welcome email includes your welcome text along with a password setup link, so the staff member can set up their account.
 

@@ -8,18 +8,18 @@ SimpleSpa lets you have your own unique booking URL. This page shows you how to 
 
 ## Assigning a URL for your business
 
-1. Go to **Settings → Locations → (your location) → Website Tools**.
-2. Next to **Online Booking**, tick the checkbox and enter the name you would like for your address (it becomes `yourname.simplespa.com`). Turning it on publishes your booking page.
+1. Go to **Settings → Locations → (your location) → Online booking**.
+2. In the **Booking page** card, next to **Online Booking**, tick the checkbox and enter the name you would like for your address (it becomes `yourname.simplespa.com`). Turning it on publishes your booking page.
 
 {% hint style="info" %}
 You need an active SimpleSpa plan to set up your online booking URL. Online booking is not available for trial accounts.
 {% endhint %}
 
-<figure><img src="https://my.simplespa.com/img/docs/website-tools-link.webp" alt="The Online Booking address in Website Tools"><figcaption><p>The Online Booking address in Website Tools</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/website-tools-link.webp" alt="The Online Booking address"><figcaption><p>The Online Booking address</p></figcaption></figure>
 
-With online booking enabled, you also have the following options further down the same tab.
+With online booking enabled, you also have the following options further down the same section, under **What clients see**.
 
-<figure><img src="https://my.simplespa.com/img/docs/website-tools-options.webp" alt="The online booking options in Website Tools"><figcaption><p>The online booking options in Website Tools</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/website-tools-options.webp" alt="The online booking options"><figcaption><p>The online booking options</p></figcaption></figure>
 
 ## Show Prices
 

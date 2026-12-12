@@ -32,7 +32,7 @@ All our CNP merchants need to complete an SAQ A and an Attestation of Compliance
 
 Card-not-present transactions are supported for accounts connected via [_Stripe_](https://stripe.com/).
 
-To board and connect your Stripe account, go to **Settings → Locations → (your location) → Payments & Tax Rates** and scroll to the bottom to connect your SimpleSpa account with Stripe.
+To board and connect your Stripe account, go to **Settings → Locations → (your location) → Payments** and connect your SimpleSpa account with Stripe in the **Online payments** card.
 
 * If you do not have a Stripe account, you can create one with a very quick boarding process.
 * If you already have a Stripe account, log in to get started immediately.

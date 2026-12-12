@@ -27,6 +27,12 @@ The POS can show an on-screen tip prompt with the cart total and the items being
 
 <figure><img src="https://my.simplespa.com/img/docs/pos-tip-prompt.webp" alt="The tip prompt the client sees"><figcaption><p>The tip prompt the client sees</p></figcaption></figure>
 
+## Tips on card terminals
+
+When you send the tip prompt to a card terminal, the tip is worked out on the services in the sale that can be tipped. Products, and services where **Clients can tip on this service** is unticked, are left out. If nothing in the sale can be tipped, the terminal skips the tip screen.
+
+**Clover terminals:** when a sale has both products and services, the tip prompt shows the sale amount and works the tip out on the services only. If the client doesn't choose a tip, the terminal asks again.
+
 ## Tip adjust
 
 If you need to collect a tip for a staff member/provider without selling a service or product, add a tip adjust line item to the cart. This is a zero-value item that you assign to a staff member, with the tip amount set underneath it.
@@ -43,3 +49,4 @@ In the example below, a tip adjust item has been added to the cart and the tip a
 
 * [Checkout Kiosk](../../appointments/checkout-kiosk.md)
 * [Assigning Staff During Checkout](assigning-staff-during-checkout.md)
+* [Processing Credit Cards](../processing-credit-cards.md)

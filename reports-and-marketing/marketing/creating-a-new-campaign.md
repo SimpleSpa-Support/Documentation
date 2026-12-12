@@ -27,7 +27,7 @@ Pick an audience card. Each card shows a live count of matching clients.
 
 Use **Refine** to narrow it by gender, birthday, age, visit dates, staff or service, and **Limit** to cap the number of clients.
 
-The reach bar shows how many clients are selected, how many can receive a text and how many can receive an email. In the client list, **No text consent** and **No email** badges show who can't be reached on each channel.
+The reach bar shows how many clients are selected, how many can receive a text and how many can receive an email. When you send by email only, only clients who can receive emails are counted. In the client list, **No text consent** and **No email** badges show who can't be reached on each channel.
 {% endstep %}
 
 {% step %}
@@ -45,6 +45,8 @@ Design your email with the [Email Designer](email-designer.md). Skip this step t
 {% step %}
 ### Text message
 
+Texts are paid per campaign. Tick **Text message (paid)** to include one: it's off by default, and the price shows as you choose who to reach. See [Text Message Campaigns](text-message-campaigns.md).
+
 Write your text and see it in a phone preview.
 
 * Insert the client's name, your booking link or opt-out wording with one tap.
@@ -58,6 +60,8 @@ Skip this step to send an email only.
 ### Send for review
 
 Check the **Before you send** list, read the terms (**Read the full terms**), and send the campaign to SimpleSpa for review.
+
+If the campaign has a text message, tick the **Text message hold** box above **Submit** to agree to a hold for the price shown, on the card in **Settings › Billing**. You're charged only for the texts sent, and the hold is released if the campaign isn't approved.
 {% endstep %}
 {% endstepper %}
 

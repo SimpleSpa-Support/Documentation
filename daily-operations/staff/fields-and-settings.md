@@ -24,7 +24,7 @@ Set the days and hours the staff member/provider works.
 * To copy the business location hours, click the second button.
 
 {% hint style="info" %}
-Staff hours and availability always fall within the business location hours. You may need to adjust both the staff working hours and the business hours in **Settings → Locations → (your location) → Location Hours**.
+Staff hours and availability always fall within the business location hours. You may need to adjust both the staff working hours and the business hours in **Settings → Locations → (your location) → Hours & holidays**.
 {% endhint %}
 
 <figure><img src="https://my.simplespa.com/img/docs/staff-working-slots.webp" alt="Working Slots, with the two copy buttons at the top right"><figcaption><p>Working Slots, with the two copy buttons at the top right</p></figcaption></figure>

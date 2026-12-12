@@ -14,7 +14,7 @@ Once your forms are assigned to a service, SimpleSpa can automatically include f
 {% step %}
 ### Add the \[FORMS] tag to your email notifications
 
-Add the **\[FORMS]** tag to each email notification you want your forms to appear in (Online Booking and Email Reminders). Go to **Settings → Locations**, press the pencil next to your location and open the **Email Notifications** tab. The default templates already include it.
+Add the **\[FORMS]** tag to each email notification you want your forms to appear in (Online Booking and Email Reminders). Go to **Settings → Locations**, press the pencil next to your location and click **Emails** on the left. The default templates already include it.
 
 <figure><img src="https://my.simplespa.com/img/docs/email-reminder-template.webp" alt="The Email Reminder template with the [FORMS] tag"><figcaption><p>The Email Reminder template with the [FORMS] tag</p></figcaption></figure>
 {% endstep %}

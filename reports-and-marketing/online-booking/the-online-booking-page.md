@@ -14,6 +14,8 @@ This page walks through what your clients see when they book on your online book
 
 Your business name, address and today's opening hours sit in a compact header at the top, with **call** and **directions** buttons. The **info** button opens your full hours, map and any extra information you've added. Clients can switch the page language with the language picker in the top-right corner.
 
+The map pin uses the Plus Code or coordinates in your location settings, so it lands right at your door. See [Your address on the map](../../get-started/location-settings.md#your-address-on-the-map).
+
 ![The info panel with contact buttons, map and business hours](../../.gitbook/assets/ob6-info-panel.webp)
 
 ## The steps
@@ -31,7 +33,7 @@ Clients can tap an earlier step to go back and change their services or time. On
 
 You can show a short message to clients at the top of the booking page, under the step title, for example parking instructions or what to bring to a first visit.
 
-Set it in **Settings → Locations → (your location) → Website Tools → Welcome Message**. Simple formatting is kept; anything unsafe, such as scripts, is removed. Leave the field empty to show no message.
+Set it in **Settings → Locations → (your location) → Online booking**, in the **Welcome Message** field of the **Messages** card. Simple formatting is kept; anything unsafe, such as scripts, is removed. Leave the field empty to show no message.
 
 ## Choosing services
 
@@ -114,3 +116,4 @@ On phones and small screens, buttons are larger, long service descriptions are s
 * [Linking & Embedding Online Booking](linking-and-embedding-online-booking.md)
 * [Accepting Deposits for Bookings](accepting-deposits-for-bookings.md)
 * [Custom Theme & Fonts](custom-theme-and-fonts.md)
+* [Location Settings](../../get-started/location-settings.md)

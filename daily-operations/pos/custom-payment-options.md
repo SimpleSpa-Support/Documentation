@@ -15,7 +15,7 @@ Besides Cash, Credit Card and Other, you can add your own payment options for ea
 {% step %}
 ### Open the location's payment settings
 
-Go to **Settings → Locations → (your location) → Payments & Tax Rates** and find the accepted payment methods.
+Go to **Settings → Locations → (your location) → Payments** and find **Accepted at checkout**.
 {% endstep %}
 
 {% step %}

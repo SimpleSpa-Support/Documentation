@@ -20,10 +20,10 @@ This page shows you how to add holidays to your SimpleSpa schedule so it accurat
 {% endstep %}
 
 {% step %}
-### Open Location Hours
+### Open Hours & holidays
 
-1. In the popup window, click the **Location Hours** tab.
-2. Click **Add Holiday**.
+1. In the **Edit location** window, click **Hours & holidays** on the left.
+2. Under **Holidays & special hours**, click **Add Holiday**.
 {% endstep %}
 
 {% step %}

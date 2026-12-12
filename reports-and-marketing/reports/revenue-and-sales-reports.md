@@ -21,6 +21,10 @@ Gift card redemptions are left out because the money was already counted when th
 | **Where it came from** | Revenue split into services, products, and gift cards, packages and memberships. Updated overnight, through yesterday.                                                                                                      |
 | **Table**              | Day by day (or month by month for long ranges), with a column for each payment method plus tips, tax, gift card redemptions, receipts and average ticket. Days with no sales are hidden, and the last row shows the totals. |
 
+### Export to QuickBooks
+
+Click **QuickBooks** at the top of the Revenue report to download your daily sales as journal entries you can import into QuickBooks Online. See [QuickBooks Export](quickbooks-export.md).
+
 ## Transactions
 
 Lists every receipt in the date range. Use the **Show** menu next to the date range to narrow the list:

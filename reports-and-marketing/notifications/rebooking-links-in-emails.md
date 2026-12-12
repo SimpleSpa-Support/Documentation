@@ -46,7 +46,7 @@ The links follow the location's language: English, Greek, Italian, Spanish, Fren
 
 ## Placing the links inside your message
 
-To show the links inside your own message instead of in the footer, add the `[BOOK_AGAIN]` tag to your confirmation or reminder template in **Settings → Locations → (your location) → Email Notifications**. The tag is replaced with a small block that includes the service name. When the tag is used, the footer line is left out, so the links never appear twice.
+To show the links inside your own message instead of in the footer, add the `[BOOK_AGAIN]` tag to your confirmation or reminder template in **Settings → Locations → (your location) → Emails**. The tag is replaced with a small block that includes the service name. When the tag is used, the footer line is left out, so the links never appear twice.
 
 {% hint style="info" %}
 If the links can't be included for an appointment (for example, the service isn't bookable online), the `[BOOK_AGAIN]` tag is simply removed.

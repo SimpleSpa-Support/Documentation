@@ -31,7 +31,7 @@ Use the filter chips to show **All**, **In review**, **Sent** or **Cancelled** c
 | **Cancelled** | Will not be sent.             |
 
 {% hint style="info" %}
-SimpleSpa reviews and quotes every campaign before it goes out. Review usually takes 24 to 48 hours during business days. SMS and email marketing are quoted separately from your plan and from SMS appointment reminders.
+SimpleSpa reviews every campaign before it goes out. Review usually takes 24 to 48 hours during business days. Text messages are paid per campaign: you see the price and agree to a hold before you submit, and you're charged only for the texts sent. Campaign texts are separate from your plan and from SMS appointment reminders. See [Text Message Campaigns](text-message-campaigns.md).
 {% endhint %}
 
 ## Preview or duplicate a campaign
@@ -42,5 +42,6 @@ SimpleSpa reviews and quotes every campaign before it goes out. Review usually t
 ## Related
 
 * [Creating a New Campaign](creating-a-new-campaign.md)
+* [Text Message Campaigns](text-message-campaigns.md)
 * [Campaign Templates](campaign-templates.md)
 * [Exporting Clients to Email Tools](exporting-clients-to-email-tools.md)

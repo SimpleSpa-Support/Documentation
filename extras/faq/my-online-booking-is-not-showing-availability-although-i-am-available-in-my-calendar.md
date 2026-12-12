@@ -34,7 +34,7 @@ If the Agenda view shows availability, go to the **Staff** page and check the ho
 {% step %}
 ### Check location hours and holidays
 
-Finally, go to **Settings → Locations → (your location) → Location Hours**. Review the location hours and check whether any holidays are set up that affect your availability.
+Finally, go to **Settings → Locations → (your location) → Hours & holidays**. Review the location hours and check whether any holidays are set up that affect your availability.
 {% endstep %}
 {% endstepper %}
 
