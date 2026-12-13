@@ -115,6 +115,8 @@
   * [Additional Questions (Form Editor)](daily-operations/forms/additional-questions-form-editor.md)
   * [Assigning to a Service](daily-operations/forms/assigning-to-a-service.md)
   * [Sending a Form](daily-operations/forms/sending-a-form.md)
+  * [Visit Records](daily-operations/forms/visit-records.md)
+  * [Medical Approvals](daily-operations/forms/medical-approvals.md)
 * [Discounts](daily-operations/discounts/README.md)
   * [Managing Discounts](daily-operations/discounts/managing-discounts.md)
   * [Applying Discounts](daily-operations/discounts/applying-discounts.md)

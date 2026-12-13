@@ -15,18 +15,27 @@ Only **Manager** and **Admin** users can add, edit or delete users. Only an **Ad
 
 ## Adding a user
 
-Click the add user button, then enter the email, role and password. The password must be at least 6 characters.
+Click the add user button, then enter:
+
+* **Name** (optional): shown instead of the email wherever SimpleSpa records who did something, such as signed records and appointment history. Leave it blank to show the email.
+* **Email:** what they sign in with.
+* **Role:** see [User Roles](user-roles.md) for what each role can do.
+* **Password:** choose **Create a temporary password** (recommended) and SimpleSpa creates a strong password and shows it to you once after you save, with **Copy**. Or choose **Set a password myself** and enter one (at least 6 characters).
+
+Two more options:
+
+* **Ask them to choose their own password when they first sign in** (on by default). They use the password you give them once, then choose their own.
+* **Email them a welcome message with the temporary password.** The email tells them who added them, gives the temporary password and links to the sign-in page. It is available with a temporary password when they choose their own password at first sign-in.
 
 If you choose **Staff**, **Staff (restricted)** or **Staff (view only)**, also choose the staff member this login belongs to. Staff users only see their own schedule, so the link is required. Each staff member can have only one active login.
 
-See [User Roles](user-roles.md) for what each role can do.
-
 ## Edit a user
 
-Click the user in your list of users. You can then update the user's role, password and login information.
+Click the user in your list of users. You can then update the user's name, role, password and login information.
 
 ## Related
 
 * [User Roles](user-roles.md)
 * [Account Security](account-security.md)
 * [Staff Login](../staff/staff-login.md)
+* [Medical Approvals](../forms/medical-approvals.md)

@@ -15,6 +15,11 @@ This page describes the optional settings you can use with your forms. Open a fo
 
 Turn this on to hide the form from your clients. It only shows in the appointment window, so you can use it for internal forms that your staff complete.
 
+Private forms are used in two ways:
+
+* **Record templates:** forms your staff fill in during the visit, such as a SOAP note or treatment chart. They are listed under **Record templates** on the Forms page and open on the appointment's **Notes** tab. See [Visit Records](visit-records.md).
+* **Private client forms:** a consent or intake that the client signs at the visit instead of before it. A private form with a **Signature** question, or named like a consent, waiver, release, intake, agreement or questionnaire, stays under **Client forms** and is never picked as a visit record.
+
 ## Prompt Once
 
 Turn this on to show the form only if the client has never completed it.
@@ -26,3 +31,4 @@ To create a form with a similar format, press **Duplicate** in the form editor, 
 ## Related
 
 * [Managing Forms](managing-forms.md)
+* [Visit Records](visit-records.md)

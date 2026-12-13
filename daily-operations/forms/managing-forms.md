@@ -1,7 +1,7 @@
 ---
 description: >-
   Add and edit custom intake forms, questionnaires and consent forms with client
-  signatures.
+  signatures, and record templates for your staff.
 icon: list-check
 ---
 
@@ -9,15 +9,22 @@ icon: list-check
 
 This page explains how to add and edit forms in SimpleSpa.
 
-SimpleSpa has integrated forms, so you can quickly add your own custom intake forms, questionnaires and even consent forms that capture your client's signature.
+SimpleSpa has integrated forms, so you can quickly add your own custom intake forms, questionnaires and even consent forms that capture your client's signature, as well as record templates your staff fill in during a visit.
+
+## The Forms page
+
+The **Forms** page has two tabs. Each one starts with a short strip that explains how that kind of form works.
+
+* **Client forms:** the forms your clients fill in, with the number of responses for each.
+* **Record templates:** the templates your staff fill in during a visit, with the services each one is linked to and how often it's used. See [Visit Records](visit-records.md).
 
 ## Adding a Form
 
 {% stepper %}
 {% step %}
-### Open the Add Form prompt
+### Choose what you're making
 
-Press the **+ Form** button at the top right of the **Forms** page.
+Press **New** at the top right of the **Forms** page and choose **Client form** (intake, consent or questionnaire, filled in by the client) or **Record template** (filled in by staff during the visit). A record template has **Private Form** turned on for you.
 {% endstep %}
 
 {% step %}
@@ -32,8 +39,6 @@ Enter the **Name** of the form. Click **More options** to add a description and 
 Press **Create & add questions** to go to the form editor, where you add your questions.
 {% endstep %}
 {% endstepper %}
-
-<figure><img src="https://my.simplespa.com/img/docs/forms-list.webp" alt="The Forms page; + Form is at the top right"><figcaption><p>The Forms page; + Form is at the top right</p></figcaption></figure>
 
 <figure><img src="https://my.simplespa.com/img/docs/form-add.webp" alt="The Add Form window"><figcaption><p>The Add Form window</p></figcaption></figure>
 
@@ -64,3 +69,4 @@ The **Responses** tab lists the responses clients have submitted for this form.
 * [Additional Questions (Form Editor)](additional-questions-form-editor.md)
 * [Additional Settings](additional-settings.md)
 * [Assigning to a Service](assigning-to-a-service.md)
+* [Visit Records](visit-records.md)

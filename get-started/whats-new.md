@@ -14,6 +14,21 @@ Some of the newest screens (the new dashboard, calendar look, booking wizard and
 {% endhint %}
 
 {% updates format="full" %}
+{% update date="2026-12-14" %}
+## Visit records, medical approvals and a clearer Forms page
+
+* **Visit records.** Staff fill in a record during the visit, such as a SOAP note, an injectables chart with face and body points, or a grooming note, right on the appointment's **Notes** tab. Records save as you type, can copy from the last visit, and are signed and locked; corrections are added as an addendum.
+* **The right template for each service.** The records card opens the template linked to the booked service, the one your staff use most, or the one whose name fits, and suggests one of ours when nothing fits. It's named for the work (Clinical, Treatment, Session, Grooming or Coaching record) and shrinks to one line for services that don't need a record.
+* **New templates:** session notes (DAP, BIRP, PIE, APIE, PAIP, GIRP, IER and FIRP), lash and brow, grooming, diet and nutrition, workout plans and a medical clearance; and client forms for weight loss intake, GLP-1 consent, dog and cat profiles, and hormone intake and symptoms.
+* **From NOTE & SOAP Templates to records.** Choosing an old template offers the matching record, and a note written with an old template can be turned into a record in one tap. Older appointment notes show under **Earlier visits**.
+* **Forms page:** **Client forms** and **Record templates** tabs, **New** asks which one you're making, and record templates show their linked services and how often they're used. Private forms the client signs stay under Client forms.
+* **Medical approvals.** Choose your medical director as an approver, record medical clearances (Good Faith Exams) with what they cover and until when, and have staff records co-signed from the appointment or the **To review** list. Approvers get a reminder on the dashboard.
+* **Users:** add a name to each user, shown instead of the email on records and history. New users get a temporary password, shown to you once, and can be emailed a welcome message; they choose their own password when they first sign in.
+* **Gift certificates online:** the custom amount is listed first, with an **Any amount** label and a **Choose amount** button.
+
+[Visit Records](../daily-operations/forms/visit-records.md) · [Medical Approvals](../daily-operations/forms/medical-approvals.md) · [Managing Forms](../daily-operations/forms/managing-forms.md) · [Managing Users](../daily-operations/users/managing-users.md)
+{% endupdate %}
+
 {% update date="2026-12-13" %}
 ## Kiosk offers on standby, and the kiosk in your language
 
