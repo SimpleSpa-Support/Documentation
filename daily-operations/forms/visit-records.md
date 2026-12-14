@@ -1,7 +1,7 @@
 ---
 description: >-
   Keep a signed record of each visit, such as a SOAP note, an injectables chart
-  or a grooming note, on the appointment's Notes tab.
+  or a grooming note, on the appointment's Notes & records tab.
 icon: notes-medical
 ---
 
@@ -12,7 +12,7 @@ This page explains visit records: structured notes your staff fill in during a v
 A visit record is more than a note. It is made from a **record template**, so the same questions come up at every visit. It is saved with the appointment, and once it is signed it can't be changed, only added to. Records suit clinical and treatment work such as SOAP notes, injectables, laser, IV therapy, massage, facials, lashes, coaching, therapy sessions and pet grooming.
 
 {% hint style="info" %}
-Records appear on the **Notes** tab of the new appointment editor. See [Switching to the New UI](../../get-started/new-ui.md). The free-text **Appointment note** on the same tab stays for quick remarks.
+Records appear on the **Notes & records** tab of the new appointment editor. See [Switching to the New UI](../../get-started/new-ui "relative-link"). The free-text **Appointment note** on the same tab stays for quick remarks.
 {% endhint %}
 
 ## Set up record templates
@@ -60,7 +60,7 @@ If none fits, Manager and Admin users see a suggestion such as **Suggested for L
 
 The card is named after the kind of work: **Clinical record**, **Treatment record**, **Session record**, **Grooming record** or **Coaching record**, and **Visit record** for anything else. When records aren't usually needed, for example a manicure at a medspa, the card shrinks to one line, such as **Visit record · Not usually needed for Gel Manicure**, with **Add a record** if you want one anyway.
 
-Consent and intake forms are never picked for a visit. See [Additional Settings](additional-settings.md).
+Consent and intake forms are never picked for a visit. See Additional Settings.
 
 ## Write a record
 
@@ -83,11 +83,11 @@ The **NOTE & SOAP Templates** menu in the appointment note still works, and help
 
 * Manager and Admin users add record templates and link them to services.
 * Staff users linked to a staff member see the records on their own appointments.
-* If your business needs a medical director to clear clients or co-sign records, see [Medical Approvals](medical-approvals.md).
+* If your business needs a medical director to clear clients or co-sign records, see Medical Approvals.
 
 ## Related
 
-* [Medical Approvals](medical-approvals.md)
-* [Managing Forms](managing-forms.md)
-* [Additional Questions (Form Editor)](additional-questions-form-editor.md)
-* [Appointment Notes](../appointments/appointment-notes.md)
+* Medical Approvals
+* Managing Forms
+* Additional Questions (Form Editor)
+* [Appointment Notes](../appointments/appointment-notes "relative-link")

@@ -12,7 +12,7 @@ This page explains how to add notes to an appointment and how they carry over to
 ## Adding notes
 
 * **When you book:** the **Client** step of the booking wizard has an **Appointment notes** box. These notes are internal; the client doesn't see them.
-* **On an existing appointment:** click the appointment, open the **Notes** tab, write your note and click **Save**.
+* **On an existing appointment:** click the appointment, open the **Notes** tab (**Notes & records** in the new appointment editor), write your note and click **Save**.
 
 Notes are rich text: use the toolbar for bold, lists, colors and tables. **NOTE & SOAP Templates** inserts one of your note templates. In the new appointment editor, it first offers the matching visit record.
 
@@ -20,7 +20,7 @@ Notes are rich text: use the toolbar for bold, lists, colors and tables. **NOTE 
 
 ## Visit records
 
-For clinical and treatment work, use a visit record instead of a note. A record is made from a template, saved with the appointment, and signed and locked, with any corrections added as an addendum. Records appear above the appointment note on the **Notes** tab of the new appointment editor. See [Visit Records](../forms/visit-records.md).
+For clinical and treatment work, use a visit record instead of a note. A record is made from a template, saved with the appointment, and signed and locked, with any corrections added as an addendum. Records appear above the appointment note on the **Notes & records** tab of the new appointment editor. See [Visit Records](../forms/visit-records "relative-link").
 
 ## How notes carry over
 
@@ -32,7 +32,7 @@ The **Summary** tab also shows the client's own notes from their profile, so you
 
 ## Related
 
-* [Appointment Editor](appointment-editor.md)
-* [Appointment Photos and Markup](appointment-photos-and-markup.md)
-* [Client Notes](../clients/notes.md)
-* [Visit Records](../forms/visit-records.md)
+* Appointment Editor
+* Appointment Photos and Markup
+* [Client Notes](../clients/notes "relative-link")
+* [Visit Records](../forms/visit-records "relative-link")

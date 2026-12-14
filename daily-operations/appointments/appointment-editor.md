@@ -1,7 +1,7 @@
 ---
 description: >-
   View, change and manage a booked appointment from one window with Summary,
-  Edit, Notes, Transactions and Audit tabs.
+  Edit, Notes & records, Transactions and Audit tabs.
 icon: pen-to-square
 ---
 
@@ -10,18 +10,18 @@ icon: pen-to-square
 When the New UI is on, clicking an appointment on the calendar opens the Appointment Editor. Everything about the booking is in one window, organized in tabs.
 
 {% hint style="info" %}
-To turn on the editor, use the wizard toggle in the calendar toolbar. See [Switching to the New UI](../../get-started/new-ui.md).
+To turn on the editor, use the wizard toggle in the calendar toolbar. See [Switching to the New UI](../../get-started/new-ui "relative-link").
 {% endhint %}
 
 ## The tabs
 
-| Tab              | What you'll find                                                                                                                      |
-| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| **Summary**      | Client card, cost and payments, forms, photos, card on file, message delivery status and meeting links.                               |
-| **Edit**         | Change the service, staff, date, time, duration or client.                                                                            |
-| **Notes**        | Notes for this appointment and earlier notes for the same service.                                                                    |
-| **Transactions** | Payments linked to this appointment.                                                                                                  |
-| **Audit**        | Every status change, who made it and when. Online bookings start with a **Booked Online** row (or **Booked Online (Staff Request)**). |
+| Tab                 | What you'll find                                                                                                                                                   |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Summary**         | Client card, cost and payments, forms, photos, card on file, message delivery status and meeting links.                                                            |
+| **Edit**            | Change the service, staff, date, time, duration or client.                                                                                                         |
+| **Notes & records** | The appointment note, earlier notes for the same service, and the visit records for this appointment. See [Visit Records](../forms/visit-records "relative-link"). |
+| **Transactions**    | Payments linked to this appointment.                                                                                                                               |
+| **Audit**           | Every status change, who made it and when. Online bookings start with a **Booked Online** row (or **Booked Online (Staff Request)**).                              |
 
 ## Change the status
 
@@ -48,7 +48,7 @@ When an appointment is covered by a client's package, a package card shows:
 * **Credits remaining**, and how many will be left after this visit.
 * The **expiry date** and the days remaining.
 
-The card follows the package's **auto-deduct** setting (see [Managing Packages](../packages/managing-packages.md)):
+The card follows the package's **auto-deduct** setting (see [Managing Packages](../packages/managing-packages "relative-link")):
 
 | Auto-deduct | What the card shows                                                           |
 | ----------- | ----------------------------------------------------------------------------- |
@@ -98,7 +98,8 @@ You can't change the client once the appointment has been paid or has a package 
 
 ## Related
 
-* [New Appointment Wizard](new-appointment-wizard.md)
-* [Appointment Status](appointment-status.md)
-* [Appointment Photos & Markup](appointment-photos-and-markup.md)
-* [Managing Packages](../packages/managing-packages.md)
+* New Appointment Wizard
+* Appointment Status
+* Appointment Photos & Markup
+* [Managing Packages](../packages/managing-packages "relative-link")
+* [Visit Records](../forms/visit-records "relative-link")
