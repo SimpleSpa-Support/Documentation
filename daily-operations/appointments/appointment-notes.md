@@ -33,9 +33,11 @@ A line already in the note shows a check. Press **×** to hide the suggestions f
 
 It is **off** until a manager or admin turns it on for the location: press **Turn on** next to _Draft with AI is off for this location_ under any appointment note, and **Turn off** to stop it.
 
-{% hint style="warning" %}
-To write a draft, SimpleSpa sends the service, today's record, the note so far and the client's earlier notes to OpenAI. Client names, email addresses and phone numbers are removed first. If you store health information under a HIPAA Business Associate Agreement, check that your agreements cover this before you turn it on.
+{% hint style="info" %}
+Draft with AI is not available for **HIPAA accounts** or at locations where [medical approvals](../forms/medical-approvals "relative-link") are set up. Note suggestions still work there.
 {% endhint %}
+
+To write a draft, SimpleSpa sends the service, today's record, the note so far and the client's earlier notes to OpenAI. Client names, email addresses and phone numbers are removed first.
 
 Each location can make up to 300 drafts a day. The draft is written in your business language.
 
