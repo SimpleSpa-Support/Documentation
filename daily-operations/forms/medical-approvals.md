@@ -1,7 +1,7 @@
 ---
 description: >-
   Let a medical director clear clients before treatment (Good Faith Exam) and
-  co-sign the records your staff write.
+  co-sign the records your staff write, with their drawn signature.
 icon: user-doctor
 ---
 
@@ -61,14 +61,28 @@ A clearance counts once a medical approver signs it. If another provider or a te
 
 A clearance covers the treatments ticked in it; with none ticked, it covers every treatment. It lasts until its **Valid until** date, or for the number of months set in the Medical approvers panel.
 
+## The provider's signature
+
+When an approver presses **Sign & lock** on a medical clearance, or **Co-sign** on a record, a signing window opens. They:
+
+1. Draw their signature with a finger, stylus or mouse.
+2. Check their **Name**, choose their **Credentials** (MD, DO, NP, PA, RN, DDS, DMD or Other) and enter their **Licence number**.
+3. Press **Sign & lock** (or **Co-sign**).
+
+All three are required. The name, credentials and licence number are filled in from their last signature next time.
+
+The signed record, and its printout, show the drawn signature with the provider's name, credentials, licence number and the date and time, under **Provider signature** or **Medical co-signature**. They are saved with the record and can't be changed afterwards.
+
+A clearance recorded from an **outside provider** is signed by staff without a drawn signature, because the outside provider did the exam.
+
 ## Co-signing records
 
-When someone who isn't an approver signs a record on a template marked **Needs medical co-sign**, the record shows **Awaiting medical review**. Once an approver co-signs it, it shows **Co-signed by** their name, with the date.
+When someone who isn't an approver signs a record on a template marked **Needs medical co-sign**, the record shows **Awaiting medical review**. Once an approver co-signs it, it shows **Co-signed by** their name, with the date, and their signature.
 
 Approvers can co-sign:
 
 * **On the appointment:** press **Co-sign** on the record.
-* **On the Forms page:** the **To review** tab lists every record waiting, with who signed it, when it's due and an **Overdue** flag. Press **View** to read a record, **Co-sign** for one, or **Select all** and **Co-sign selected**.
+* **On the Forms page:** the **To review** tab lists every record waiting, with who signed it, when it's due and an **Overdue** flag. Press **View** to read a record, **Co-sign** for one, or **Select all** and **Co-sign selected**. One signature is added to each record you co-sign.
 
 Manager and Admin users can see the **To review** list too, but only approvers can co-sign.
 
