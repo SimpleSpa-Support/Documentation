@@ -1,13 +1,14 @@
 ---
 description: >-
-  Add rich-text notes to an appointment, use suggestions or an AI draft, and see
-  notes carry over to the client's future appointments for the same service.
+  Add rich-text notes to an appointment, use suggestions from earlier visits,
+  and see notes carry over to the client's future appointments for the same
+  service.
 icon: note-sticky
 ---
 
 # Appointment Notes
 
-This page explains how to add notes to an appointment, how suggestions and Draft with AI help you write them, and how notes carry over to the client's future appointments.
+This page explains how to add notes to an appointment, how suggestions help you write them, and how notes carry over to the client's future appointments.
 
 ## Adding notes
 
@@ -26,20 +27,6 @@ In the new appointment editor, suggestions appear under the appointment note. Ta
 * **Often written for this service:** lines your team has written for this service for at least three different clients in the last year. Lines with a phone number or an email address are never suggested.
 
 A line already in the note shows a check. Press **×** to hide the suggestions for that appointment.
-
-## Draft with AI
-
-**Draft note with AI** writes a first draft of the appointment note from the service, today's visit record, what you have written so far and the client's earlier notes. Parts only you know, such as **\[units used]**, are highlighted in yellow for you to fill in. Always read and correct the draft before you save it.
-
-It is **off** until a manager or admin turns it on for the location: press **Turn on** next to _Draft with AI is off for this location_ under any appointment note, and **Turn off** to stop it.
-
-{% hint style="info" %}
-Draft with AI is not available for **HIPAA accounts** or at locations where [medical approvals](../forms/medical-approvals "relative-link") are set up. Note suggestions still work there.
-{% endhint %}
-
-To write a draft, SimpleSpa sends the service, today's record, the note so far and the client's earlier notes to OpenAI. Client names, email addresses and phone numbers are removed first.
-
-Each location can make up to 300 drafts a day. The draft is written in your business language.
 
 ## Visit records
 
