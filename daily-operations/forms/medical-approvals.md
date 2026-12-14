@@ -22,7 +22,7 @@ Who can approve, and how often records must be reviewed, depends on your state a
 {% step %}
 ### Give them a login
 
-In **Users**, add a user with their name (for example Dr Maria Patel) and email. Choose the **Manager** role so they can open any appointment and the Forms page. See [Managing Users](../users/managing-users.md).
+In **Users**, add a user with their name (for example Dr Maria Patel) and email. Choose the **Manager** role so they can open any appointment and the Forms page. See [Managing Users](../users/managing-users "relative-link").
 {% endstep %}
 
 {% step %}
@@ -76,8 +76,12 @@ Manager and Admin users can see the **To review** list too, but only approvers c
 
 Approvers see a reminder on the dashboard when records are waiting, for example **2 records waiting for your medical co-signature · 1 overdue**, with **Review**. Managers and admins who aren't approvers see it only when records are overdue. Press **×** to hide it until the next day.
 
+### Notifications on the approver's phone
+
+Where SimpleSpa notifications are available for your account, an approver who has turned them on (with the bell at the top of the dashboard) also gets a notification as soon as a record needs their co-signature, for example **Record to co-sign: Brenda N. · Injectables chart · signed by Anna Smith · 3 waiting**. Tapping it opens the **To review** list. The person who signed the record isn't notified.
+
 ## Related
 
-* [Visit Records](visit-records.md)
-* [Managing Users](../users/managing-users.md)
-* [User Roles](../users/user-roles.md)
+* Visit Records
+* [Managing Users](../users/managing-users "relative-link")
+* [User Roles](../users/user-roles "relative-link")

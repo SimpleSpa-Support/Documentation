@@ -1,13 +1,13 @@
 ---
 description: >-
-  Add rich-text notes to an appointment and see them carry over to the client's
-  future appointments for the same service.
+  Add rich-text notes to an appointment, use suggestions or an AI draft, and see
+  notes carry over to the client's future appointments for the same service.
 icon: note-sticky
 ---
 
 # Appointment Notes
 
-This page explains how to add notes to an appointment and how they carry over to the client's future appointments.
+This page explains how to add notes to an appointment, how suggestions and Draft with AI help you write them, and how notes carry over to the client's future appointments.
 
 ## Adding notes
 
@@ -17,6 +17,27 @@ This page explains how to add notes to an appointment and how they carry over to
 Notes are rich text: use the toolbar for bold, lists, colors and tables. **NOTE & SOAP Templates** inserts one of your note templates. In the new appointment editor, it first offers the matching visit record.
 
 <figure><img src="https://my.simplespa.com/img/docs/appt-notes.webp" alt="The Notes tab of an appointment"><figcaption><p>The Notes tab, with NOTE &#x26; SOAP Templates</p></figcaption></figure>
+
+## Note suggestions
+
+In the new appointment editor, suggestions appear under the appointment note. Tap one to add it to the end of the note; nothing is saved until you press **Save**.
+
+* **From the last visit:** each line of the client's last note (for the same service when there is one). **Copy whole note** adds all of it, so you can update it for today.
+* **Often written for this service:** lines your team has written for this service for at least three different clients in the last year. Lines with a phone number or an email address are never suggested.
+
+A line already in the note shows a check. Press **×** to hide the suggestions for that appointment.
+
+## Draft with AI
+
+**Draft note with AI** writes a first draft of the appointment note from the service, today's visit record, what you have written so far and the client's earlier notes. Parts only you know, such as **\[units used]**, are highlighted in yellow for you to fill in. Always read and correct the draft before you save it.
+
+It is **off** until a manager or admin turns it on for the location: press **Turn on** next to _Draft with AI is off for this location_ under any appointment note, and **Turn off** to stop it.
+
+{% hint style="warning" %}
+To write a draft, SimpleSpa sends the service, today's record, the note so far and the client's earlier notes to OpenAI. Client names, email addresses and phone numbers are removed first. If you store health information under a HIPAA Business Associate Agreement, check that your agreements cover this before you turn it on.
+{% endhint %}
+
+Each location can make up to 300 drafts a day. The draft is written in your business language.
 
 ## Visit records
 

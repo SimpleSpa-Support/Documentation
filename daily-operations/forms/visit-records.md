@@ -64,13 +64,34 @@ Consent and intake forms are never picked for a visit. See Additional Settings.
 
 ## Write a record
 
-* Choose a template and press **New record**. The record saves as a draft while you type.
-* **Copy from last visit** fills the record from the client's last record of the same kind. Check and update it before you sign.
+{% stepper %}
+{% step %}
+### Start the record
+
+Press the start button on the records card. It names the template picked for the service, for example **Start Facial and skin treatment record**, and says why it was picked (linked to the service, or what your team uses for it). To use a different template, press **Use another template**, choose one and press **Start record**.
+{% endstep %}
+
+{% step %}
+### Fill it in
+
+The record saves as a draft while you type. **Copy from last visit** fills it from the client's last record of the same kind; check and update it before you sign.
+{% endstep %}
+
+{% step %}
+### Sign and lock
+
+Press **Sign & lock** when you're done. After that the record can't be edited.
+{% endstep %}
+{% endstepper %}
+
 * **Charts:** tap the face, body front or body back to add a numbered point. Each point has an area (suggested from where you tap), product, units, lot number and a note. Totals per product show under the chart.
-* **Sign & lock** when you're done. After that the record can't be edited. To correct or add something, write an **addendum**; it is saved with your name and the time.
+* **Corrections:** to correct or add something to a signed record, write an **addendum**; it is saved with your name and the time.
+* **More than one record:** once a visit has a record, press **Add another record** at the top of the card.
 * A draft can be discarded by the person who wrote it or by a manager. Signed records are kept.
 * **Print** prints the record.
 * **Earlier visits** lists the client's past records, with older appointment notes alongside them.
+
+For quick remarks, use the **Appointment note** under the records card. It suggests lines from the last visit and can draft the note with AI. See [Appointment Notes](../appointments/appointment-notes "relative-link").
 
 ## Moving from NOTE & SOAP Templates
 
