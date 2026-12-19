@@ -16,69 +16,55 @@ coverY: 0
 
 ## Overview
 
-The Products API allows Enterprise accounts to retrieve a list of active products offered at their business location, including product details like name, stock, price, and categorization.
+The Products API allows Enterprise accounts to retrieve a list of active products, including name, stock, price and category.
 
 ## Endpoint
 
 ```
-POST https://my.simplespa.com/api/v1/products
+POST https://my.simplespa.com/api/v1/products.php
 ```
 
 ## Authentication
-
-You must include a valid Authorization header using your SimpleSpa API Key:
 
 ```http
 Authorization: Bearer YOUR_API_KEY
 Content-Type: application/json
 ```
 
-> Replace YOUR\_API\_KEY with your SimpleSpa Enterprise API Key.
+> Replace YOUR\_API\_KEY with your SimpleSpa Enterprise API Key. The key needs read access (read only, or read + write).
 
 ## Request Body
 
-The API expects a JSON body with optional parameters to control pagination and filtering.
+All parameters are optional. GET with URL parameters works too.
 
-Example Request Body
-
-```json
-{
-  "page": 1,
-  "per_page": 100,
-  "pos": true
-}
-```
-
-| Field     | Type    | Required | Description                               |
-| --------- | ------- | -------- | ----------------------------------------- |
-| page      | integer | No       | Page number to retrieve (default = 1)     |
-| per\_page | integer | No       | Number of results per page (maximum 1000) |
-| pos       | string  | No       | Filter products with an inventory qty > 0 |
+| Field          | Type    | Description                                                                                 |
+| -------------- | ------- | ------------------------------------------------------------------------------------------- |
+| page           | integer | Page number to retrieve (default 1)                                                         |
+| per\_page      | integer | Results per page (default and max 1000)                                                     |
+| pos            | boolean | `true` = only products with stock above 0                                                   |
+| location\_only | boolean | Businesses that share products across locations: `true` returns only the API key's location |
 
 ## Example CURL Request
 
 ```bash
-curl -X POST https://my.simplespa.com/api/v1/services.php \
+curl -X POST https://my.simplespa.com/api/v1/products.php \
 -H "Authorization: Bearer YOUR_API_KEY" \
 -H "Content-Type: application/json" \
 -d '{
   "page": 1,
-  "per_page": 100
+  "per_page": 100,
+  "pos": true
 }'
 ```
 
-## Response Format
-
-The API responds with a JSON object containing the list of products and pagination information.
-
-Example Response
+## Example Response
 
 ```json
 {
   "success": true,
   "products": [
     {
-      "product_id": "a4f3e0c0c56d...",
+      "product_id": "f4c5fb4b980c92140e26629c9c652549",
       "name": "Shampoo 250ml",
       "sku": "SHAMP-250",
       "stock": 24,
@@ -87,7 +73,7 @@ Example Response
       "tax": 24.0,
       "unlimited": false,
       "label": "Hair Care",
-      "label_id": "9c13f2...",
+      "label_id": "b7f1aaf244066369b64d971792805ab9",
       "image_url": "/uploads/products/123.png"
     }
   ],
@@ -99,31 +85,27 @@ Example Response
 
 ## Response Fields
 
-| Field          | Description                               |
-| -------------- | ----------------------------------------- |
-| success        | Always true if the request was successful |
-| products       | List of product records                   |
-| product\_id    | Unique hashed ID of the service           |
-| name           | Product name                              |
-| sku            | SKU number                                |
-| stock          | Inventory stock qty                       |
-| price          | Regular price for the product             |
-| special\_price | Discounted special price (if applicable)  |
-| tax            | Tax rate for this product                 |
-| unlimited      | If inventory stock is being recorded      |
-| label          | Name of the category                      |
-| label\_id      | Unique Category ID                        |
-| image\_url     | URL which hosts the image                 |
-| page           | Current page number                       |
-| per\_page      | Number of results per page                |
-| total\_results | Total number of services available        |
+| Field          | Description                                       |
+| -------------- | ------------------------------------------------- |
+| product\_id    | Unique 32-character ID of the product             |
+| name           | Product name                                      |
+| sku            | SKU                                               |
+| stock          | Stock at the API key's location                   |
+| price          | Regular price                                     |
+| special\_price | Special (discounted) price, 0 when there is none  |
+| tax            | Tax rate for this product at this location        |
+| unlimited      | `true` when stock is not tracked for this product |
+| label          | Category name                                     |
+| label\_id      | Category ID                                       |
+| image\_url     | Product image URL, or null                        |
+| page           | Current page number                               |
+| per\_page      | Number of results per page                        |
+| total\_results | Total number of matching products                 |
 
 ## Notes
 
-* Pagination: Default per\_page is 100 if not specified. Maximum allowed is 1000.
-* Prices:
-  * If the product has a special discounted price, both price and special\_price will be shown.
-  * If no special price exists, special\_price may be null.
-* Rate Limiting: Please ensure reasonable usage to avoid throttling. It is recommended to poll no faster than once per minute.
+* To change stock, use [Update Product Inventory](write/product-inventory.md).
+* Pagination: Default and maximum per\_page is 1000.
+* Rate Limiting: 60 requests per minute per key. It is recommended to poll no faster than once per minute.
 
 > ⚠️ IMPORTANT: Never expose your private API key in client-side JavaScript. Always use secure, server-side code to handle sensitive credentials.

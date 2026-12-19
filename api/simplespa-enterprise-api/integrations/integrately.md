@@ -18,14 +18,14 @@ icon: code
 
 * Select Webhook → Custom Webhook.
 * Integrately supports sending requests (outbound) and receiving requests (inbound).
-* Because you want to pull appointments, you should send a webhook request to your API.
+* Because you want to pull appointments, you should send a webhook request to the SimpleSpa API.
 
 ## Set up the Webhook Request (HTTP Request)
 
 | Field        | What to put                                                                                         |
 | ------------ | --------------------------------------------------------------------------------------------------- |
-| Method       | POST (or GET if you change your API to accept GET)                                                  |
-| Webhook URL  | https://my.simplespa.com/api/appointments.php                                                       |
+| Method       | POST (GET with URL parameters also works)                                                           |
+| Webhook URL  | https://my.simplespa.com/api/v1/appointments.php                                                    |
 | Headers      | <p>Add 2 headers:</p><p>Authorization: Bearer YOUR_API_KEY</p><p>Content-Type: application/json</p> |
 | Body Type    | Raw (application/json)                                                                              |
 | Request Body | JSON like:                                                                                          |
@@ -34,16 +34,18 @@ icon: code
 {
   "start": "2025-04-01",
   "end": "2025-04-30",
-  "status": 0,
+  "status": 20,
   "page": 1,
   "per_page": 100
 }
 ```
 
+Leave out `status` to get appointments in every status. See the [Appointment Endpoint](../appointment-endpoint.md) for all filters.
+
 ## Test the Webhook
 
 * Press Send Test Request inside Integrately.
-* If successful, Integrately will show the JSON response from your API.
+* If successful, Integrately will show the JSON response from the API.
 * You can now map the fields (appointments) to another app.
 
 ## How it fits Integrately
@@ -60,7 +62,7 @@ icon: code
 1. Create Automation
 2. Choose Webhook > Custom Webhook
 3. Set Method = POST
-4. Set URL = your API
+4. Set URL = https://my.simplespa.com/api/v1/appointments.php
 5. Add Authorization and Content-Type Headers
 6. Set JSON body
 7. Test

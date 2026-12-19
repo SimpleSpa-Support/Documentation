@@ -42,7 +42,7 @@ Authorization: Bearer YOUR_API_KEY
 Content-Type: application/json
 ```
 
-> Replace YOUR\_API\_KEY with your SimpleSpa Enterprise API Key.
+> Replace YOUR\_API\_KEY with your SimpleSpa Enterprise API Key. The key needs read access (read only, or read + write).
 
 ## Request Method
 
@@ -51,22 +51,25 @@ Content-Type: application/json
 
 ## Request Parameters
 
-| Parameter              | Type                | Description                                       |
-| ---------------------- | ------------------- | ------------------------------------------------- |
-| `page`                 | integer             | Page number (default `1`)                         |
-| `per_page`             | integer             | Results per page (max `1000`)                     |
-| `search`               | string              | Search by first name, last name, email, or mobile |
-| `created_before`       | date (`YYYY-MM-DD`) | Clients created before this date                  |
-| `created_after`        | date (`YYYY-MM-DD`) | Clients created after this date                   |
-| `first_visit_before`   | date (`YYYY-MM-DD`) | First visit before this date                      |
-| `first_visit_after`    | date (`YYYY-MM-DD`) | First visit after this date                       |
-| `last_visit_before`    | date (`YYYY-MM-DD`) | Last visit before this date                       |
-| `last_visit_after`     | date (`YYYY-MM-DD`) | Last visit after this date                        |
-| `min_completed_visits` | integer             | Clients with at least X visits                    |
-| `max_completed_visits` | integer             | Clients with no more than X visits                |
-| `birthday_month`       | integer (1-12)      | Clients with a birthday in this month             |
-| `birthday_day`         | integer (1-31)      | Clients born on this day of month                 |
-| `min_points`           | integer             | Minimum points to search                          |
+| Parameter              | Type                | Description                                        |
+| ---------------------- | ------------------- | -------------------------------------------------- |
+| `page`                 | integer             | Page number (default `1`)                          |
+| `per_page`             | integer             | Results per page (default and max `1000`)          |
+| `search`               | string              | Search by first name, last name, email, or mobile  |
+| `created_before`       | date (`YYYY-MM-DD`) | Clients created before this date                   |
+| `created_after`        | date (`YYYY-MM-DD`) | Clients created after this date                    |
+| `first_visit_before`   | date (`YYYY-MM-DD`) | First visit before this date                       |
+| `first_visit_after`    | date (`YYYY-MM-DD`) | First visit after this date                        |
+| `last_visit_before`    | date (`YYYY-MM-DD`) | Last visit before this date                        |
+| `last_visit_after`     | date (`YYYY-MM-DD`) | Last visit after this date                         |
+| `min_completed_visits` | integer             | Clients with at least X completed visits           |
+| `max_completed_visits` | integer             | Clients with no more than X completed visits       |
+| `no_future_visits`     | boolean             | `true` = only clients with no upcoming appointment |
+| `birthday_month`       | integer (1-12)      | Clients with a birthday in this month              |
+| `birthday_day`         | integer (1-31)      | Clients born on this day of month                  |
+| `min_points`           | integer             | Minimum loyalty points                             |
+
+> Unknown parameter names are ignored, so check the spelling: a misspelled filter returns all clients.
 
 ***
 
@@ -80,14 +83,14 @@ curl -X POST https://my.simplespa.com/api/v1/clients.php \
   "page": 1,
   "per_page": 100,
   "created_before": "2022-01-01",
-  "completed_visits_min": 5
+  "min_completed_visits": 5
 }'
 ```
 
 ### Example GET Request (Zapier/Make.com Friendly)
 
 ```http
-https://my.simplespa.com/api/v1/clients.php?page=1&per_page=100&created_before=2022-01-01&completed_visits_min=5
+https://my.simplespa.com/api/v1/clients.php?page=1&per_page=100&created_before=2022-01-01&min_completed_visits=5
 ```
 
 ## Response Format
@@ -101,19 +104,20 @@ The API responds with a JSON object containing the results and pagination inform
   "success": true,
   "clients": [
     {
-      "client_id": "1",
+      "client_id": "b7f1aaf244066369b64d971792805ab9",
       "firstname": "John",
       "lastname": "Doe",
       "email": "john@example.com",
       "mobile": "1234567890",
-      "created": "2021-05-15",
-      "first_visit": "2021-06-01",
-      "last_visit": "2022-12-15",
-      "next_visit": "2023-01-10",
+      "dob_year": "1990",
+      "dob_month": "7",
+      "dob_day": "15",
+      "created": "2021-05-15 10:00:00",
+      "first_visit": "2021-06-01 09:00:00",
+      "last_visit": "2022-12-15 13:30:00",
       "completed_visits": 12,
       "points": 100
-    },
-    ...
+    }
   ],
   "page": 1,
   "per_page": 100,
@@ -135,34 +139,6 @@ Get all clients born on **July 15**:
 ```bash
 curl -X GET "https://my.simplespa.com/api/v1/clients.php?birthday_month=7&birthday_day=15" \
 -H "Authorization: Bearer YOUR_API_KEY"
-```
-
-## Example Birthday Search Response
-
-```json
-{
-  "success": true,
-  "clients": [
-    {
-      "client_id": "e4bc12f93b...",
-      "firstname": "John",
-      "lastname": "Doe",
-      "email": "john@example.com",
-      "mobile": "1234567890",
-      "dob_year": "1990",
-      "dob_month": "7",
-      "dob_day": "15",
-      "created": "2020-01-15 10:00:00",
-      "first_visit": "2020-02-01 09:00:00",
-      "last_visit": "2024-04-28 13:30:00",
-      "completed_visits": 18,
-      "points": 100
-    }
-  ],
-  "page": 1,
-  "per_page": 50,
-  "total_results": 1
-}
 ```
 
 ## Other Examples
@@ -190,14 +166,14 @@ curl -X POST https://my.simplespa.com/api/v1/clients.php \
 GET
 
 ```bash
-https://my.simplespa.com/api/v1/clients.php?last_visit_before=2025-04-30&no_future_visits=true&page=1&per_page=100
+https://my.simplespa.com/api/v1/clients.php?last_visit_before=2024-04-30&no_future_visits=true&page=1&per_page=100
 ```
 
 ## Response Fields
 
 | Field             | Description                      |
 | ----------------- | -------------------------------- |
-| client\_id        | Unique ID                        |
+| client\_id        | Unique 32-character ID           |
 | firstname         | Client’s first name              |
 | lastname          | Client’s last name               |
 | email             | Client’s email address           |
@@ -208,17 +184,15 @@ https://my.simplespa.com/api/v1/clients.php?last_visit_before=2025-04-30&no_futu
 | created           | When client record was created   |
 | first\_visit      | First appointment date           |
 | last\_visit       | Last appointment date            |
-| next\_visit       | Next booked appointment          |
 | completed\_visits | Number of completed appointments |
 | points            | Loyalty Points accumulated       |
 
 ## Ideas for Marketing or Automation
 
 * Build **Birthday Campaigns** (clients with upcoming birthdays)
-* Send **Loyalty Rewards** (clients with `completed_visits >= 10`)
-* **Remind inactive clients** (e.g., "last\_visit\_before": "2023-01-01")
-* **Create birthday campaigns** (extend API with birthday field if needed)
-* **Target VIP clients** who spend more frequently
+* Send **Loyalty Rewards** (`min_completed_visits`: 10)
+* **Remind inactive clients** (e.g., `"last_visit_before": "2023-01-01"`)
+* **Target VIP clients** who visit most often
 * **Target clients** with the most accumulated loyalty points
 * **Export segmented client lists** to Mailchimp or any email platform
 * **Trigger SMS** via Twilio for last-minute promos
@@ -229,7 +203,7 @@ https://my.simplespa.com/api/v1/clients.php?last_visit_before=2025-04-30&no_futu
 * `dob_year`, `dob_month`, and `dob_day` are separate fields.
 * Search Behavior: The search field performs a partial match across first name, last name, email, and mobile phone.
 * Dates must be in `YYYY-MM-DD` format.
-* Pagination: Default per\_page is 100 if not specified. Maximum allowed is 1000 per page.
-* Rate Limiting: Please ensure reasonable usage to avoid throttling. It is recommended to poll no faster than once per minute.
+* Pagination: Default and maximum per\_page is 1000. Use a smaller per\_page (for example 100) for automation tools.
+* Rate Limiting: 60 requests per minute per key. It is recommended to poll no faster than once per minute.
 
 > ⚠️ IMPORTANT: Never expose your private API key in client-side JavaScript. Always use secure, server-side code to handle sensitive credentials.

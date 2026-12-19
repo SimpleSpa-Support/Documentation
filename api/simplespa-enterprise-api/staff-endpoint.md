@@ -16,18 +16,7 @@ coverY: 0
 
 ## Overview
 
-The Staff API allows Enterprise accounts to retrieve a list of active staff at their business location, including details like name, contact information, and general staff work hours.
-
-## Authentication
-
-You must include a valid Authorization header using your SimpleSpa API Key:
-
-```http
-Authorization: Bearer YOUR_API_KEY
-Content-Type: application/json
-```
-
-> Replace YOUR\_API\_KEY with your SimpleSpa Enterprise API Key.
+The Staff API allows Enterprise accounts to retrieve the active staff at their location, with contact details and regular working hours.
 
 ## Endpoint
 
@@ -37,32 +26,21 @@ POST https://my.simplespa.com/api/v1/staff.php
 
 ## Authentication
 
-You must include a valid Authorization header using your SimpleSpa API Key:
+```http
+Authorization: Bearer YOUR_API_KEY
+Content-Type: application/json
+```
 
-| Header Name   | Header Value          |
-| ------------- | --------------------- |
-| Authorization | Bearer YOUR\_API\_KEY |
-| Content-Type  | application/json      |
-
-> Replace YOUR\_API\_KEY with your SimpleSpa Enterprise API Key.
+> Replace YOUR\_API\_KEY with your SimpleSpa Enterprise API Key. The key needs read access (read only, or read + write).
 
 ## Request Body
 
-The API expects a JSON body with optional parameters to control pagination and filtering.
+All parameters are optional. GET with URL parameters works too.
 
-## Example Request Body
-
-```json
-{
-  "page": 1,
-  "per_page": 100
-}
-```
-
-| Field     | Type    | Required | Description                               |
-| --------- | ------- | -------- | ----------------------------------------- |
-| page      | integer | No       | Page number to retrieve (default = 1)     |
-| per\_page | integer | No       | Number of results per page (maximum 1000) |
+| Field     | Type    | Description                             |
+| --------- | ------- | --------------------------------------- |
+| page      | integer | Page number to retrieve (default 1)     |
+| per\_page | integer | Results per page (default and max 1000) |
 
 ## Example CURL Request
 
@@ -76,67 +54,47 @@ curl -X POST https://my.simplespa.com/api/v1/staff.php \
 }'
 ```
 
-## Response Format
-
-The API responds with a JSON object containing the list of staff members and pagination information.
-
-Example Response
+## Example Response
 
 ```json
 {
   "success": true,
   "staff": [
     {
-      "staff_id": "1",
-      "first_name": "Jane",
-      "last_name": "Doe",
-      "email": "john@example.com",
+      "staff_id": "3763f86bdd596294305d7629ae16b93c",
+      "firstname": "Jane",
+      "lastname": "Doe",
+      "email": "jane@example.com",
       "phone": "+15551234567",
-      "gender": "Male",
-      "color_code": "#FF5733",
-      "labels": ["Massage", "Therapy"],
-      "label_ids": ["1", "2"],
-      "working_hours": [
-        { "day": 1, "start_time": "09:00", "end_time": "17:00" },
-        { "day": 3, "start_time": "10:00", "end_time": "18:00" }
-      ],
-      "staff_image_url": "https://my.simplespa.com/uploads/staff/12345.jpg",
-      "deleted": false
+      "hours": [
+        { "day": "0", "startTime": "09:00", "endTime": "17:00" },
+        { "day": "2", "startTime": "10:00", "endTime": "18:00" }
+      ]
     }
   ],
   "page": 1,
-  "per_page": 100,
-  "total_results": 20
+  "per_page": 100
 }
 ```
 
 ## Response Fields
 
-| Field             | Description                                                 |
-| ----------------- | ----------------------------------------------------------- |
-| success           | Always true if the request was successful                   |
-| staff             | List of staff records                                       |
-| staff\_id         | Unique ID of the staff member                               |
-| first\_name       | Staff member’s first name                                   |
-| last\_name        | Staff member’s last name                                    |
-| email             | Staff member’s email address                                |
-| phone             | Staff member’s phone number                                 |
-| gender            | Gender of the staff member (if provided)                    |
-| color\_code       | Assigned color code for calendar views                      |
-| labels            | Skills or categories associated with the staff              |
-| label\_ids        | IDs of the labels (category)                                |
-| working\_hours    | Weekly working hours array (day: 0 = Monday, 6 = Sunday)    |
-| staff\_image\_url | Public URL of the staff member’s avatar image (if uploaded) |
-| deleted           | If true, this staff is currently inactive/deleted           |
-| page              | Current page number                                         |
-| per\_page         | Number of results per page                                  |
-| total\_results    | Total number of staff available                             |
+| Field     | Description                                                                          |
+| --------- | ------------------------------------------------------------------------------------ |
+| staff\_id | Unique 32-character ID of the staff member (use it as `staff_id` in other endpoints) |
+| firstname | First name                                                                           |
+| lastname  | Last name                                                                            |
+| email     | Email address                                                                        |
+| phone     | Phone number                                                                         |
+| hours     | Regular weekly hours: `day` (0 = Monday … 6 = Sunday), `startTime`, `endTime`        |
+| page      | Current page number                                                                  |
+| per\_page | Number of results per page                                                           |
 
 ## Notes
 
-* Working Hours: Only the first time range per day is returned. Days without hours are skipped.
-* Pagination: Default per\_page is 100 if not specified. Maximum allowed is 1000.
-* Filtering Inactive Staff: Only staff with active = 1 are returned (deleted staff are flagged with "deleted": true).
-* Rate Limiting: It is recommended to query no faster than once per minute.
+* Only active staff are returned.
+* Working hours: days without hours are left out.
+* Pagination: Default and maximum per\_page is 1000.
+* Rate Limiting: 60 requests per minute per key.
 
 > ⚠️ IMPORTANT: Never expose your private API key in client-side JavaScript. Always use secure, server-side code to handle sensitive credentials.

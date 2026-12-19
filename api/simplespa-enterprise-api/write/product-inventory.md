@@ -7,7 +7,7 @@ icon: gear-code
 
 # Update Product Inventory
 
-> Note: API Beta Access, see [API Terms of Use](https://docs.simplespa.net/simplespa-documentation/api/simplespa-enterprise-api/integrations/api-terms-of-use)
+> Note: API Beta Access, see [API Terms of Use](../integrations/api-terms-of-use.md)
 
 ***
 
@@ -22,10 +22,9 @@ This endpoint is designed for integrations that need to:
 * Add stock when new inventory is received
 * Record inventory adjustments (e.g., damaged, lost, manual corrections)
 
-Each call creates an inventory transaction record and updates the product’s current quantity for the specific business location.
+Each call records an inventory transaction and changes the product’s stock for the API key’s location.
 
-> 🧾 For reading products and their current stock levels, use the **Products Endpoint**:\
-> `POST https://my.simplespa.com/api/v1/products.php`
+> 🧾 For reading products and their current stock levels, use the [Product Endpoint](../product-endpoint.md).
 
 ***
 
@@ -37,43 +36,35 @@ POST https://my.simplespa.com/api/v1/write/product.php
 
 ### Authentication
 
-You must include a valid Authorization header using your SimpleSpa API Key:
-
 ```http
 Authorization: Bearer YOUR_API_KEY
 Content-Type: application/json
 ```
 
-> Replace YOUR\_API\_KEY with your SimpleSpa Enterprise API Key.\
-> API Key Mode must be 2 (Write) or 3 (Read + Write) to use this endpoint.
-
-***
+> The key needs write access (write only, or read + write).
 
 ### Rate Limiting
 
-This endpoint has a strict rate limit of:
-
 ```
-10 requests per 60 seconds per API key
+10 write requests per 60 seconds per API key
 ```
 
-If exceeded, the API will return a 429 response.
+If exceeded, the API returns HTTP 429.
 
 ***
 
 ### Request Body
 
-| Parameter    | Type    | Required | Description                                                                                                   |
-| ------------ | ------- | -------- | ------------------------------------------------------------------------------------------------------------- |
-| product\_id  | string  | ✔        | The product ID.                                                                                               |
-| qty          | integer | ✔        | Quantity change. Positive to add stock, negative to deduct stock. The final stock cannot go below 0.          |
-| unit\_price  | number  | ✔        | Unit cost for this inventory movement (used for reporting and cost tracking).                                 |
-| date         | string  | Optional | Inventory transaction date in YYYY-MM-DD format. If omitted, the current date/time is used.                   |
-| vendor\_id   | integer | Optional | Existing vendor ID in SimpleSpa. If provided, this vendor will be used.                                       |
-| vendor\_name | string  | Optional | Vendor name. If vendor\_id is not provided and vendor\_name is provided, a vendor may be created or matched.  |
-| reason       | string  | Optional | Free-text reason or note for this adjustment (e.g., external\_pos\_sale, manual\_adjustment, damaged\_stock). |
-
-> You should provide at least one of vendor\_id or vendor\_name when recording purchases or adjustments tied to a supplier or source.
+| Parameter    | Type    | Required | Description                                                                                        |
+| ------------ | ------- | -------- | -------------------------------------------------------------------------------------------------- |
+| product\_id  | string  | ✔        | The product ID from the Product Endpoint (or the numeric ID).                                      |
+| qty          | integer | ✔        | Quantity change. Positive adds stock, negative removes it. 0 is refused. Stock cannot go below 0.  |
+| unit\_price  | number  | Optional | Unit cost for this movement (used for reporting). Default 0. Cannot be negative.                   |
+| vendor\_id   | integer | Optional | Existing vendor ID in SimpleSpa.                                                                   |
+| vendor\_name | string  | Optional | Vendor name, used when vendor\_id is not sent. Matched or created. Default `Adjustment`.           |
+| reason       | string  | Optional | Your note for this adjustment. Returned in the response.                                           |
+| source       | string  | Optional | Your label for where the change came from. Returned in the response.                               |
+| date         | string  | Optional | Returned in the response for your reconciliation. The transaction is recorded at the current time. |
 
 ***
 
@@ -87,19 +78,10 @@ curl -X POST https://my.simplespa.com/api/v1/write/product.php \
   "product_id": "a4f3e0c0c56d6ab3e9b0b51e77e9b123",
   "qty": -2,
   "unit_price": 15.50,
-  "date": "2025-12-06",
   "vendor_name": "External POS",
   "reason": "external_pos_sale"
 }'
 ```
-
-In this example:
-
-* Stock for the specified product will be reduced by 2 units.
-* A new inventory transaction will be recorded using the provided unit\_price.
-* If needed, a vendor entry named External POS may be created or reused.
-
-***
 
 ### Example Request – Add Stock for New Purchase
 
@@ -111,17 +93,10 @@ curl -X POST https://my.simplespa.com/api/v1/write/product.php \
   "product_id": "1234",
   "qty": 10,
   "unit_price": 8.00,
-  "date": "2025-12-06",
   "vendor_id": 5,
   "reason": "new_shipment_from_supplier"
 }'
 ```
-
-In this example:
-
-* Stock for product ID 1234 will be increased by 10 units.
-* Vendor with ID 5 will be used for this inventory transaction.
-* Cost and stock levels are updated for reporting and stock tracking.
 
 ***
 
@@ -130,12 +105,16 @@ In this example:
 ```json
 {
   "success": true,
-  "product_id": "a4f3e0c0c56d6ab3e9b0b51e77e9b123",
-  "product_id_raw": 1234,
-  "old_stock": 5,
+  "transaction_id": 5821,
+  "product_id": 1234,
+  "qty": 10,
+  "unit_price": 8,
+  "total_price": 80,
   "new_stock": 15,
-  "qty_delta": 10,
-  "reason": "new_shipment_from_supplier"
+  "vendor_id": 5,
+  "reason": "new_shipment_from_supplier",
+  "source": "api",
+  "date": "2025-12-06 10:15:00"
 }
 ```
 
@@ -143,55 +122,20 @@ In this example:
 
 ### Error Responses
 
-#### Missing or Invalid Authorization
-
-```json
-{ "error": "Missing or invalid Authorization header" }
-```
-
-#### API Key Not Authorized
-
-```json
-{ "error": "This API key is not authorized for inventory write operations (requires mode 2 or 3)." }
-```
-
-#### Product Not Found
-
-```json
-{ "error": "Product not found for this business/location." }
-```
-
-#### Invalid Parameters
-
-```json
-{ "error": "product_id is required." }
-```
-
-```json
-{ "error": "qty must be a non-zero integer." }
-```
-
-```json
-{ "error": "Resulting stock cannot be negative." }
-```
-
-#### Rate Limit Exceeded
-
-```json
-{
-  "error": "Rate limit exceeded for product inventory writes. Please slow down your requests.",
-  "retry_after": 60
-}
-```
+| HTTP | Error                                                                                                                   |
+| ---- | ----------------------------------------------------------------------------------------------------------------------- |
+| 400  | `product_id is required.`                                                                                               |
+| 400  | `qty is required and must be a non-zero integer (positive to add stock, negative to remove).`                           |
+| 400  | `unit_price cannot be negative.`                                                                                        |
+| 400  | `Inventory adjustment would result in negative stock, which is not allowed.` (with `current_stock` and `attempted_qty`) |
+| 403  | `This API key is not authorized for inventory write operations.`                                                        |
+| 404  | `Product not found for this business/location.`                                                                         |
+| 429  | `Rate limit exceeded for inventory writes. Please slow down your requests.` (with `retry_after`)                        |
 
 ### Notes
 
-* Use the Products Endpoint (/api/v1/products.php) to fetch product lists, labels, and current stock before writing.
-* This endpoint is idempotent per call in the sense that each call records a separate inventory movement; it does not overwrite stock; it adjusts it.
-* Inventory writes are per business location. The API key’s lid determines which location’s stock is affected.
-* Always store your API key securely on the server side.
-* Do not expose your API key to client-side JavaScript, mobile apps, or public environments.
+* **Not idempotent.** Every call applies its `qty` again. If a call times out or returns 429, read the current stock from the Product Endpoint before retrying, or you may count the change twice.
+* Call this endpoint once per sale or stock event.
+* Inventory writes are per location: the API key’s location is the one changed.
 
-> ⚠️ IMPORTANT: For external POS or e-commerce integrations, ensure you only call this endpoint once per sale or stock event to avoid double-counting inventory changes.
->
 > ⚠️ IMPORTANT: Never expose your private API key in client-side JavaScript, mobile apps, or public code repositories. Always perform API calls from secure, server-side code.
