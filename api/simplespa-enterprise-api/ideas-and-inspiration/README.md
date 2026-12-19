@@ -7,7 +7,7 @@ icon: lightbulb
 
 # Ideas & Inspiration
 
-> Note: API Beta Access, see [API Terms of Use](integrations/api-terms-of-use.md)
+> Note: API Beta Access, see [API Terms of Use](../integrations/api-terms-of-use.md)
 
 With our new Enterprise API, powerful AI integrations, and support for Zapier, Make.com, and more — you're now equipped to automate workflows, personalize marketing, and grow smarter.
 
