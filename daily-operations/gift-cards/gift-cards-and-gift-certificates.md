@@ -1,7 +1,7 @@
 ---
 description: >-
-  Create gift certificates and set their name, cost, value, expiry and online
-  options.
+  Create gift certificates, set their name, cost, value, expiry and online
+  options, and choose a design.
 icon: gift
 ---
 
@@ -60,6 +60,22 @@ A gift certificate here is a **template only**. A unique redeemable code is gene
 {% endhint %}
 
 <figure><img src="https://my.simplespa.com/img/docs/gc-add.webp" alt="The Add Gift Certificate window"><figcaption><p>The Add Gift Certificate window</p></figcaption></figure>
+
+## Designs
+
+When you print, email or share a gift certificate, pick a design from the row of small previews. Every design uses your business colour and logo, and the printout, PDF and email match the preview.
+
+| Design                                                        | Look                                           |
+| ------------------------------------------------------------- | ---------------------------------------------- |
+| **Spotlight** (default), **Ticket**, **Editorial**, **Color** | The original designs.                          |
+| **Satin**                                                     | A soft satin bow and ribbon.                   |
+| **Wrapped box**                                               | A gift box with a flat gold ribbon and bow.    |
+| **Noir & Gold**                                               | A dark card with gold sparkles.                |
+| **Gift tag**                                                  | A tag with a silk cord bow through the eyelet. |
+| **Wax seal**                                                  | A card closed with a wax seal.                 |
+| **Receipt**                                                   | A 58 mm layout for receipt printers.           |
+
+When you print on a receipt printer, the receipt layout is always used, whatever design you picked.
 
 ## Editing a Gift Certificate
 

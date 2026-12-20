@@ -2,7 +2,7 @@
 description: >-
   Guides and FAQs for SimpleSpa, the spa, salon and med spa booking software:
   setup, appointments, online booking, POS, clients, staff, marketing, reports
-  and the Enterprise API.
+  and the SimpleSpa API.
 ---
 
 # SimpleSpa Documentation
@@ -12,7 +12,7 @@ description: >-
 **SimpleSpa®** is scheduling and business management software for salons, spas and medical spas. It brings together online booking, appointments, a point of sale with card processing, clients, staff and commissions, packages and memberships, gift cards, forms, marketing, reports and text and email reminders.
 
 {% hint style="success" %}
-**New this month:** a redesigned Reports page with Forecast and Client At-Risk, a new campaign designer with templates, and export to Mailchimp. See [What's New](get-started/whats-new.md).
+**New this month:** Fill my slots (early access) for your quiet days, new gift certificate designs, choice questions on forms, a larger appointment window, visit records with medical approvals, and API v2 with online booking and webhooks. See [What's New](get-started/whats-new.md).
 {% endhint %}
 
 ## Find what you need

@@ -17,13 +17,13 @@ To start quickly, use **Start from a template** or **Generate with AI** at the t
 
 Pick an audience card. Each card shows a live count of matching clients.
 
-| Audience                   | Who it includes                                                     |
-| -------------------------- | ------------------------------------------------------------------- |
-| **Haven't visited lately** | Clients who haven't visited in 90 days (you can change the number). |
-| **Birthdays this month**   | Clients with a birthday this month.                                 |
-| **Top spenders**           | Your highest-spending clients.                                      |
-| **Most frequent**          | Clients who visit most often.                                       |
-| **Everyone**               | All active clients.                                                 |
+| Audience                 | Who it includes                                                                                                                                                              |
+| ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Haven't rebooked**     | Clients whose last visit was between 30 days ago and the period you choose (for example 6 months), with no visit and nothing booked since. The card shows the range it uses. |
+| **Birthdays this month** | Clients with a birthday this month.                                                                                                                                          |
+| **Top spenders**         | Your highest-spending clients.                                                                                                                                               |
+| **Most frequent**        | Clients who visit most often.                                                                                                                                                |
+| **Everyone**             | All active clients.                                                                                                                                                          |
 
 Use **Refine** to narrow it by gender, birthday, age, visit dates, staff or service, and **Limit** to cap the number of clients.
 
@@ -67,6 +67,10 @@ If the campaign has a text message, tick the **Text message hold** box above **S
 
 {% hint style="info" %}
 Email and text message are each optional, but a campaign needs at least one of them.
+{% endhint %}
+
+{% hint style="info" %}
+To fill quiet days automatically with personal emails to clients who are due, see [Fill my slots](fill-my-slots.md) (early access).
 {% endhint %}
 
 ## Before you send

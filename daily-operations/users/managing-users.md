@@ -1,5 +1,7 @@
 ---
-description: Add and edit the users who can log in to your SimpleSpa account.
+description: >-
+  Add and edit the users who can log in to your SimpleSpa account, and choose
+  where each one can sign in.
 icon: users-gear
 ---
 
@@ -32,6 +34,21 @@ If you choose **Staff**, **Staff (restricted)** or **Staff (view only)**, also c
 ## Edit a user
 
 Click the user in your list of users. You can then update the user's name, role, password and login information.
+
+Admins and managers also add or remove a user's 2-step verification mobile numbers here. Users can't remove those numbers themselves. When SimpleSpa support resets a password for you, the user list shows it as reset by **SimpleSpa Support**.
+
+## Staff access: where each user can sign in
+
+On the Users page, **Staff access** sets where each user may sign in:
+
+| Choice                            | What it means                                                 |
+| --------------------------------- | ------------------------------------------------------------- |
+| **Any device**                    | Sign in from anywhere (the default).                          |
+| **Approved devices only**         | A manager approves each new device the first time it is used. |
+| **Approved devices, at a branch** | An approved device and your branch network are both needed.   |
+| **Branch network only**           | Any device, but only on your branch network.                  |
+
+Devices waiting for approval are listed under Staff access, and managers who have phone notifications turned on get a notification.
 
 ## Related
 

@@ -1,7 +1,8 @@
 ---
 description: >-
   View, charge and remove a client's saved cards, including cards saved with
-  Dejavoo Online or CardPointe, and the safety check before charging a card.
+  Dejavoo Online or CardPointe, duplicate cards, card history and the safety
+  check before charging a card.
 icon: credit-card
 ---
 
@@ -14,6 +15,20 @@ Saved cards let you charge a client without them presenting a card, for example 
 Open the client and expand **Cards on file**. Each card shows its brand, last four digits and when it was added.
 
 To remove a card, click remove next to it and confirm. Cards saved through older versions of SimpleSpa can be removed in the same way.
+
+## Duplicate cards
+
+When the same card is saved again for a client with Stripe, for example from a booking deposit, a card request email or the POS, SimpleSpa keeps one copy and removes the extra one automatically. A card that is holding a deposit or paying a membership is never removed.
+
+If a client already has the same card listed more than once, a bar above the list offers **Merge duplicates**. It shows which copy will be kept (the one charged most recently) before anything changes. Users with a view-only role can't merge cards.
+
+## Card history
+
+Press **History** on the Stripe cards panel to see the client's card payments with Stripe: date, amount, card and status, 50 at a time with **Load more**.
+
+## Card requests
+
+When a client adds a card from the link in the appointment email, it appears in **Messages** and you get a notification in SimpleSpa.
 
 ## Charge a saved card
 

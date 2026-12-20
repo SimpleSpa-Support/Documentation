@@ -14,6 +14,40 @@ Some of the newest screens (the new dashboard, calendar look, booking wizard and
 {% endhint %}
 
 {% updates format="full" %}
+{% update date="2026-12-20" %}
+## Fill my slots, API v2, new gift certificate designs and choice questions on forms
+
+* **Fill my slots (early access).** Your dashboard spots the quiet days ahead and writes a short, personal email to clients who are due for a visit, with your logo, colours and a **Book now** button. You check the emails and send them, or let Autopilot send them after a review window. Results show who opened, clicked and booked. We are switching it on for a small group of businesses first.
+* **API v2 (Enterprise add-on).** A new, secure API for your website, app or tools: read and update clients, see open times and book or cancel appointments, read sales, products and gift cards, and get webhooks the moment something changes. Each key gets only the access it needs. API v1 keeps working, but its old addresses such as `/api/clients.php` are retired; use `/api/v1/`.
+* **Five new gift certificate designs:** Satin bow, Wrapped box, Noir & Gold, Gift tag and Wax seal, in your business colour. The receipt-printer version is unchanged.
+* **Multiple choice and Checkboxes questions** on forms. The forms box in the appointment window is simpler and has a QR code, so a client can open the form on their own phone.
+* **Forms and privacy.** Staff users only see the forms and answers of clients they have appointments with.
+* **Appointment window:** a day bar shows the staff member's working hours and bookings for that day.
+* **Cards on file.** When a client's card is saved again, the extra copy is removed automatically, **Merge duplicates** tidies up older copies, and **History** shows the client's card payments.
+* **Card requests.** When a client adds a card from the appointment email, you see it in Messages and get a notification.
+* **Phone notifications.** Tapping a notification opens that appointment. Managers and admins can also turn on **Online orders** and **Gift certificates sold**.
+* **Campaigns:** the **Haven't rebooked** audience finds clients who are overdue and have nothing booked.
+* **Online booking:** a clearer card to add your booking page to a phone's home screen, and choosing your booking page address in Settings tells you if it's taken.
+* **Staff access.** Choose where each user can sign in: any device, approved devices only, or your branch network.
+* **Users and 2-step:** adding a user is one window; admins and managers manage 2-step mobile numbers; password resets by our team show as **SimpleSpa Support**.
+* **Billing:** a Stripe Link payment method counts as your card on file, and Settings › Billing lists every saved payment method.
+* **Security:** online payments are checked with Stripe or PayPal before a sale is recorded, 2-step codes are better protected, and several old pages were closed.
+
+[Fill my slots](../reports-and-marketing/marketing/fill-my-slots.md) · [SimpleSpa API v2](../api/simplespa-api-v2 "relative-link") · [Gift Cards & Gift Certificates](../daily-operations/gift-cards/gift-cards-and-gift-certificates.md) · [Additional Questions (Form Editor)](../daily-operations/forms/additional-questions-form-editor.md) · [Cards on File](../daily-operations/pos/cards-on-file.md) · [Creating a New Campaign](../reports-and-marketing/marketing/creating-a-new-campaign.md) · [Managing Users](../daily-operations/users/managing-users.md) · [SimpleSpa API v1](../api/simplespa-enterprise-api/)
+{% endupdate %}
+
+{% update date="2026-12-17" %}
+## A larger appointment window and contact options with the country code
+
+* **Appointment window, new look.** On a computer the window is larger: the client and appointment on the left, forms, images and notes on the right, and the date, time, staff, service and cost in one card.
+* **Deposits and payments:** the cost shows **Total**, **Paid** and **Balance due** on separate lines, and a fully paid appointment shows a green **Paid** tag.
+* **Call, text and WhatsApp with the country code.** Contact options add your location's country code when a number was saved without it.
+* **Dashboard:** **Online Appointments** stays open or closed the way you left it on each computer.
+* **Account security:** see which Google or Apple sign-ins are linked to your account, and turn off text-message 2-step verification for your own numbers.
+
+[Appointment Editor](../daily-operations/appointments/appointment-editor.md) · [Account Security](../daily-operations/users/account-security.md)
+{% endupdate %}
+
 {% update date="2026-12-14" %}
 ## Visit records, medical approvals and a clearer Forms page
 
@@ -28,7 +62,7 @@ Some of the newest screens (the new dashboard, calendar look, booking wizard and
 * **Users:** add a name to each user, shown instead of the email on records and history. New users get a temporary password, shown to you once, and can be emailed a welcome message; they choose their own password when they first sign in.
 * **Gift certificates online:** the custom amount is listed first, with an **Any amount** label and a **Choose amount** button.
 
-[Visit Records](../daily-operations/forms/visit-records "relative-link") · [Appointment Notes](../daily-operations/appointments/appointment-notes "relative-link") · [Medical Approvals](../daily-operations/forms/medical-approvals "relative-link") · [Managing Forms](../daily-operations/forms/managing-forms "relative-link") · [Managing Users](../daily-operations/users/managing-users "relative-link")
+[Visit Records](../daily-operations/forms/visit-records.md) · [Appointment Notes](../daily-operations/appointments/appointment-notes.md) · [Medical Approvals](../daily-operations/forms/medical-approvals.md) · [Managing Forms](../daily-operations/forms/managing-forms.md) · [Managing Users](../daily-operations/users/managing-users.md)
 {% endupdate %}
 
 {% update date="2026-12-13" %}
@@ -38,7 +72,7 @@ Some of the newest screens (the new dashboard, calendar look, booking wizard and
 * **Donation card.** When donations are turned on for your location, standby also shows a **Give back** card.
 * **Kiosk languages.** The kiosk follows your business language: Italian, French, Spanish and Greek, with euro prices shown the local way (for example 12,50 €). Other languages show in English.
 
-[Checkout Kiosk](../daily-operations/appointments/checkout-kiosk "relative-link")
+[Checkout Kiosk](../daily-operations/appointments/checkout-kiosk.md)
 {% endupdate %}
 
 {% update date="2026-12-12" %}
@@ -55,7 +89,7 @@ Some of the newest screens (the new dashboard, calendar look, booking wizard and
 * **Clover terminals:** the tip prompt shows the sale amount, and the tip is worked out on services only.
 * **Fixes:** Stripe **Balance/Payouts** works again, paying by Stripe QR code on the checkout kiosk works again, and the kiosk returns to standby when a sale is cancelled.
 
-[Text Message Campaigns](../reports-and-marketing/marketing/text-message-campaigns "relative-link") · Location Settings · [QuickBooks Export](../reports-and-marketing/reports/quickbooks-export "relative-link") · [Classes](../daily-operations/appointments/classes "relative-link") · [Park Appointment](../daily-operations/appointments/park-appointment "relative-link")
+[Text Message Campaigns](../reports-and-marketing/marketing/text-message-campaigns.md) · Location Settings · [QuickBooks Export](../reports-and-marketing/reports/quickbooks-export.md) · [Classes](../daily-operations/appointments/classes.md) · [Park Appointment](../daily-operations/appointments/park-appointment.md)
 {% endupdate %}
 
 {% update date="2026-12-11" %}
@@ -69,7 +103,7 @@ Some of the newest screens (the new dashboard, calendar look, booking wizard and
 * **Simpler Terminals window.** Adding a terminal or payment link in **Settings › Terminals** asks what you're connecting and only shows the fields that integration needs.
 * **Faster appointments.** Opening an appointment and the **New** booking window are quicker, and walk-in sales reuse the same walk-in client on each tab and location.
 
-[Processing Credit Cards](../daily-operations/pos/processing-credit-cards "relative-link") · [Cards on File](../daily-operations/pos/cards-on-file "relative-link") · [Accepting Deposits for Bookings](../reports-and-marketing/online-booking/accepting-deposits-for-bookings "relative-link")
+[Processing Credit Cards](../daily-operations/pos/processing-credit-cards.md) · [Cards on File](../daily-operations/pos/cards-on-file.md) · [Accepting Deposits for Bookings](../reports-and-marketing/online-booking/accepting-deposits-for-bookings.md)
 {% endupdate %}
 
 {% update date="2026-12-10" %}
@@ -86,7 +120,7 @@ Some of the newest screens (the new dashboard, calendar look, booking wizard and
 * **Offline schedule.** If the internet goes down, SimpleSpa shows today's and tomorrow's schedule for your location instead of an error.
 * **Also:** 20-minute time slots, a clear signed-out screen, and names with curly apostrophes such as O'Brien are accepted.
 
-[Classes](../daily-operations/appointments/classes "relative-link") · [Packages](../daily-operations/packages/) · [Checkout Kiosk](../daily-operations/appointments/checkout-kiosk "relative-link") · [Forms](../daily-operations/forms/) · [Products](../daily-operations/products/)
+[Classes](../daily-operations/appointments/classes.md) · [Packages](../daily-operations/packages/) · [Checkout Kiosk](../daily-operations/appointments/checkout-kiosk.md) · [Forms](../daily-operations/forms/) · [Products](../daily-operations/products/)
 {% endupdate %}
 
 {% update date="2026-12-09" %}
@@ -97,7 +131,7 @@ Some of the newest screens (the new dashboard, calendar look, booking wizard and
 * **Choose which services can be tipped.** Untick **Clients can tip on this service** for services like sauna sessions. Tips at checkout and on card terminals only count tippable services.
 * **New card capture page.** **Capture Card** emails clients a phone-friendly page where they can add a card with Apple Pay, Google Pay or any card, in their language. Nothing is charged.
 
-[New Appointment Wizard](../daily-operations/appointments/new-appointment-wizard "relative-link") · [Services](../daily-operations/services/) · [Cards on File](../daily-operations/pos/cards-on-file "relative-link")
+[New Appointment Wizard](../daily-operations/appointments/new-appointment-wizard.md) · [Services](../daily-operations/services/) · [Cards on File](../daily-operations/pos/cards-on-file.md)
 {% endupdate %}
 
 {% update date="2026-12-08" %}
@@ -108,7 +142,7 @@ Some of the newest screens (the new dashboard, calendar look, booking wizard and
 * **Staff pages:** Clock In/Out with missed clock-out fixes and overnight shifts, a cleaner Commissions tab with per-category rates, and **What does this person do?** for choosing the services each person can be booked for.
 * **New businesses** get a simpler setup wizard with an **It's just me** option and a **Get set up** checklist.
 
-[New Appointment Wizard](../daily-operations/appointments/new-appointment-wizard "relative-link") · [Staff](../daily-operations/staff/)
+[New Appointment Wizard](../daily-operations/appointments/new-appointment-wizard.md) · [Staff](../daily-operations/staff/)
 {% endupdate %}
 
 {% update date="2026-12-07" %}
@@ -121,7 +155,7 @@ Some of the newest screens (the new dashboard, calendar look, booking wizard and
 * **Stripe card readers.** Add a Stripe Reader S700 or S710, BBPOS WisePOS E or Verifone reader under **Settings › Locations**.
 * **Clock In/Out** shows who's working now, not in yet or finished today.
 
-Switching to the New UI · [Recording a Sale](../daily-operations/pos/recording-a-sale "relative-link") · [POS Terminal](../daily-operations/hardware/pos-terminal "relative-link")
+Switching to the New UI · [Recording a Sale](../daily-operations/pos/recording-a-sale.md) · [POS Terminal](../daily-operations/hardware/pos-terminal.md)
 {% endupdate %}
 
 {% update date="2026-12-06" %}
@@ -130,7 +164,7 @@ Switching to the New UI · [Recording a Sale](../daily-operations/pos/recording-
 * **Park** and **Waitlist** buttons are now on the Appointments page as well as the dashboard, with a count of who is waiting.
 * Paid online bookings that were interrupted are picked up within a few minutes.
 
-[Park Appointment](../daily-operations/appointments/park-appointment "relative-link") · [Waitlist](../reports-and-marketing/online-booking/waitlist "relative-link")
+[Park Appointment](../daily-operations/appointments/park-appointment.md) · [Waitlist](../reports-and-marketing/online-booking/waitlist.md)
 {% endupdate %}
 
 {% update date="2026-12-05" %}
@@ -141,7 +175,7 @@ Switching to the New UI · [Recording a Sale](../daily-operations/pos/recording-
 * **Better on phones** and more of the page translated in every supported language.
 * **New booking website** (your /site page) with a welcome section, your most-booked services and your team as photo cards with **Book with** buttons.
 
-[The Online Booking Page](../reports-and-marketing/online-booking/the-online-booking-page "relative-link") · [Your Website](../reports-and-marketing/website "relative-link")
+[The Online Booking Page](../reports-and-marketing/online-booking/the-online-booking-page.md) · [Your Website](../reports-and-marketing/website.md)
 {% endupdate %}
 
 {% update date="2026-12-04" %}
@@ -152,7 +186,7 @@ Switching to the New UI · [Recording a Sale](../daily-operations/pos/recording-
 * **Resource warnings** in the New Appointment form when a room or piece of equipment is already in use.
 * The online "too many bookings" limit now only counts appointments made online.
 
-[Multiple Bookings](../reports-and-marketing/online-booking/multiple-bookings "relative-link") · [Users](../daily-operations/users/)
+[Multiple Bookings](../reports-and-marketing/online-booking/multiple-bookings.md) · [Users](../daily-operations/users/)
 {% endupdate %}
 
 {% update date="2026-12-03" %}
@@ -172,7 +206,7 @@ Switching to the New UI · [Recording a Sale](../daily-operations/pos/recording-
 * Clients who come back within 24 hours see their booking completed, or can finish the same payment without paying twice.
 * Bookings that can't be placed automatically appear under **Online deposits without an appointment** on the Appointments page, ready to book in one click.
 
-[Accepting Deposits for Bookings](../reports-and-marketing/online-booking/accepting-deposits-for-bookings "relative-link")
+[Accepting Deposits for Bookings](../reports-and-marketing/online-booking/accepting-deposits-for-bookings.md)
 {% endupdate %}
 
 {% update date="2026-11-26" %}
@@ -183,7 +217,7 @@ Switching to the New UI · [Recording a Sale](../daily-operations/pos/recording-
 * **Apple Wallet.** Recipients can add a gift certificate to Apple Wallet from the email or the share link.
 * Clearer **Print**, **Email** and **Share** buttons on the receipt.
 
-[Gift Cards](../daily-operations/gift-cards/) · [Apple Wallet](../daily-operations/gift-cards/apple-wallet "relative-link")
+[Gift Cards](../daily-operations/gift-cards/) · [Apple Wallet](../daily-operations/gift-cards/apple-wallet.md)
 {% endupdate %}
 
 {% update date="2026-11-25" %}
@@ -192,7 +226,7 @@ Switching to the New UI · [Recording a Sale](../daily-operations/pos/recording-
 * The date and time step lists the next days one under another with their open times, so clients scroll instead of pressing next day.
 * A cleaner week picker that fits on one row on phones, with a dot on days that have open times.
 
-[The Online Booking Page](../reports-and-marketing/online-booking/the-online-booking-page "relative-link")
+[The Online Booking Page](../reports-and-marketing/online-booking/the-online-booking-page.md)
 {% endupdate %}
 
 {% update date="2026-11-23" %}
@@ -203,7 +237,7 @@ Switching to the New UI · [Recording a Sale](../daily-operations/pos/recording-
 * **Payment cancelled** offers **Try again** without losing the client's details.
 * **Better from Instagram and Facebook.** Clients can continue their booking after the app reloads the page, and these bookings are recorded with Instagram or Facebook as their source.
 
-[Accepting Deposits for Bookings](../reports-and-marketing/online-booking/accepting-deposits-for-bookings "relative-link")
+[Accepting Deposits for Bookings](../reports-and-marketing/online-booking/accepting-deposits-for-bookings.md)
 {% endupdate %}
 
 {% update date="2026-11-23" %}
@@ -214,7 +248,7 @@ Switching to the New UI · [Recording a Sale](../daily-operations/pos/recording-
 * **Charged at checkout** with the treatment, as its own line.
 * **Add-ons on phones.** The **Enhance your treatment** buttons now display correctly on small screens.
 
-[Service Add-Ons](../reports-and-marketing/online-booking/service-add-ons "relative-link")
+[Service Add-Ons](../reports-and-marketing/online-booking/service-add-ons.md)
 {% endupdate %}
 
 {% update date="2026-11-20" %}
@@ -228,7 +262,7 @@ Switching to the New UI · [Recording a Sale](../daily-operations/pos/recording-
 
 Add-ons need the new online booking page.
 
-[Service Add-Ons](../reports-and-marketing/online-booking/service-add-ons "relative-link") · [Fields and Service Settings](../daily-operations/services/fields-and-service-settings "relative-link")
+[Service Add-Ons](../reports-and-marketing/online-booking/service-add-ons.md) · [Fields and Service Settings](../daily-operations/services/fields-and-service-settings.md)
 {% endupdate %}
 
 {% update date="2026-11-17" %}
@@ -242,7 +276,7 @@ Add-ons need the new online booking page.
 
 These features need a custom booking URL and the new online booking page.
 
-[AI Assistants & Direct Booking Links](../reports-and-marketing/online-booking/ai-assistants-and-direct-booking-links "relative-link") · [Rebooking Links in Emails](../reports-and-marketing/notifications/rebooking-links-in-emails "relative-link") · [Email Notifications](../reports-and-marketing/notifications/email-notifications "relative-link")
+[AI Assistants & Direct Booking Links](../reports-and-marketing/online-booking/ai-assistants-and-direct-booking-links.md) · [Rebooking Links in Emails](../reports-and-marketing/notifications/rebooking-links-in-emails.md) · [Email Notifications](../reports-and-marketing/notifications/email-notifications.md)
 {% endupdate %}
 
 {% update date="2026-11-14" %}
@@ -253,7 +287,7 @@ These features need a custom booking URL and the new online booking page.
 * **GA4 booking events.** Each completed booking is also recorded in Google Analytics as `sspa_booking_complete`, with value and services.
 * **Cross-domain ready.** Your thank-you page's domain is linked automatically, and the thank-you page receives a transaction ID (`sspa_tid`) so you can avoid counting a booking twice.
 
-[Conversion Tracking](../reports-and-marketing/online-booking/conversion-tracking "relative-link") · [Google Analytics](../extras/faq/google-analytics "relative-link")
+[Conversion Tracking](../reports-and-marketing/online-booking/conversion-tracking.md) · [Google Analytics](../extras/faq/google-analytics.md)
 {% endupdate %}
 
 {% update date="2026-11-10" %}
@@ -263,7 +297,7 @@ These features need a custom booking URL and the new online booking page.
 * Before a deposit is taken, SimpleSpa checks that every service can be assigned a staff member. If not, no payment is taken and the client picks another time.
 * If someone else takes the time while the client is filling in their details, the client is taken back to choose a new time with a clear message.
 
-[Multiple Bookings](../reports-and-marketing/online-booking/multiple-bookings "relative-link") · [Accepting Deposits for Bookings](../reports-and-marketing/online-booking/accepting-deposits-for-bookings "relative-link")
+[Multiple Bookings](../reports-and-marketing/online-booking/multiple-bookings.md) · [Accepting Deposits for Bookings](../reports-and-marketing/online-booking/accepting-deposits-for-bookings.md)
 {% endupdate %}
 
 {% update date="2026-10-29" %}
@@ -274,7 +308,7 @@ These features need a custom booking URL and the new online booking page.
 * The cart and confirmation step show whether services run at the same time or one after another, with the exact time range.
 * Off by default. Contact support to turn it on.
 
-[Multiple Bookings](../reports-and-marketing/online-booking/multiple-bookings "relative-link") · [Does SimpleSpa support parallel bookings?](../extras/faq/does-simplespa-support-parallel-bookings "relative-link")
+[Multiple Bookings](../reports-and-marketing/online-booking/multiple-bookings.md) · [Does SimpleSpa support parallel bookings?](../extras/faq/does-simplespa-support-parallel-bookings.md)
 {% endupdate %}
 
 {% update date="2026-10-26" %}
@@ -287,7 +321,7 @@ These features need a custom booking URL and the new online booking page.
 * **Client Loyalty report** shows points earned and redeemed, the value redeemed, your top clients and what clients still hold.
 * A full refund now returns redeemed points to the client.
 
-[Loyalty Points](../reports-and-marketing/marketing/loyalty-points "relative-link") · [Redeeming Loyalty Points During Checkout](../daily-operations/pos/common-checkouts-and-tutorial-walkthroughs/redeeming-loyalty-points-during-checkout "relative-link") · [Client Loyalty](../reports-and-marketing/reports/client-loyalty "relative-link")
+[Loyalty Points](../reports-and-marketing/marketing/loyalty-points.md) · [Redeeming Loyalty Points During Checkout](../daily-operations/pos/common-checkouts-and-tutorial-walkthroughs/redeeming-loyalty-points-during-checkout.md) · [Client Loyalty](../reports-and-marketing/reports/client-loyalty.md)
 {% endupdate %}
 
 {% update date="2026-10-20" %}
@@ -298,7 +332,7 @@ These features need a custom booking URL and the new online booking page.
 * New warnings for no credits left, a package that expires before the appointment, and an auto-deduct appointment that is past its time but still unpaid.
 * **Charge package** and **Tip** buttons sit right on the card.
 
-[Appointment Editor](../daily-operations/appointments/appointment-editor "relative-link") · [Managing Packages](../daily-operations/packages/managing-packages "relative-link")
+[Appointment Editor](../daily-operations/appointments/appointment-editor.md) · [Managing Packages](../daily-operations/packages/managing-packages.md)
 {% endupdate %}
 
 {% update date="2026-10-16" %}
@@ -310,7 +344,7 @@ These features need a custom booking URL and the new online booking page.
 * Returning clients can tick **Remember my details on this device** and use **Use saved** next time. **Not you? Forget** clears them on shared devices.
 * Larger buttons and a compact bottom bar on phones.
 
-[The Online Booking Page](../reports-and-marketing/online-booking/the-online-booking-page "relative-link") · [Custom Theme & Fonts](../reports-and-marketing/online-booking/custom-theme-and-fonts "relative-link")
+[The Online Booking Page](../reports-and-marketing/online-booking/the-online-booking-page.md) · [Custom Theme & Fonts](../reports-and-marketing/online-booking/custom-theme-and-fonts.md)
 {% endupdate %}
 
 {% update date="2026-10-14" %}
@@ -321,7 +355,7 @@ These features need a custom booking URL and the new online booking page.
 * Changing the staff member at the top of the page no longer clears the services already selected.
 * Days with no availability move the client to the next available day, or show a **Next available** button.
 
-[The Online Booking Page](../reports-and-marketing/online-booking/the-online-booking-page "relative-link") · [Multiple Bookings](../reports-and-marketing/online-booking/multiple-bookings "relative-link")
+[The Online Booking Page](../reports-and-marketing/online-booking/the-online-booking-page.md) · [Multiple Bookings](../reports-and-marketing/online-booking/multiple-bookings.md)
 {% endupdate %}
 
 {% update date="2026-10-10" %}
@@ -330,7 +364,7 @@ These features need a custom booking URL and the new online booking page.
 * A deposit is recorded even if the client's page is interrupted after paying (for example, while approving in their banking app). If the appointment could not be created, you get an email with the booking details.
 * Clients are never charged twice if their time is taken or their connection drops.
 
-[Accepting Deposits for Bookings](../reports-and-marketing/online-booking/accepting-deposits-for-bookings "relative-link") · [Balances & Deposits](../daily-operations/pos/balances-and-deposits "relative-link")
+[Accepting Deposits for Bookings](../reports-and-marketing/online-booking/accepting-deposits-for-bookings.md) · [Balances & Deposits](../daily-operations/pos/balances-and-deposits.md)
 {% endupdate %}
 
 {% update date="2026-10-09" %}
@@ -340,7 +374,7 @@ These features need a custom booking URL and the new online booking page.
 * Use an **authenticator app** (Google Authenticator, Microsoft Authenticator, 1Password, Authy) or a text message code, with 10 recovery codes.
 * Admins and managers can reset a user's password or authenticator, and see when each user last changed their password.
 
-[Account Security](../daily-operations/users/account-security "relative-link")
+[Account Security](../daily-operations/users/account-security.md)
 {% endupdate %}
 
 {% update date="2026-10-07" %}
@@ -349,7 +383,7 @@ These features need a custom booking URL and the new online booking page.
 * **Export to Mailchimp** from inside a new campaign. Your API key is never stored on our servers, existing contacts are updated instead of duplicated, and only clients who allow marketing email are sent.
 * **Download a file for another email tool** such as Constant Contact, Klaviyo or Brevo, with step-by-step import instructions.
 
-[Exporting Clients to Email Tools](../reports-and-marketing/marketing/exporting-clients-to-email-tools "relative-link")
+[Exporting Clients to Email Tools](../reports-and-marketing/marketing/exporting-clients-to-email-tools.md)
 {% endupdate %}
 
 {% update date="2026-10-05" %}
@@ -362,7 +396,7 @@ These features need a custom booking URL and the new online booking page.
 * **15 ready-made templates** and a **Before you send** check that catches leftover sample text and wrong links.
 * **Revenue report** now uses live numbers that match the dashboard Daily Report.
 
-[Creating a New Campaign](../reports-and-marketing/marketing/creating-a-new-campaign "relative-link") · [Email Designer](../reports-and-marketing/marketing/email-designer "relative-link") · [Campaign Templates](../reports-and-marketing/marketing/campaign-templates "relative-link") · [Revenue & Sales Reports](../reports-and-marketing/reports/revenue-and-sales-reports "relative-link")
+[Creating a New Campaign](../reports-and-marketing/marketing/creating-a-new-campaign.md) · [Email Designer](../reports-and-marketing/marketing/email-designer.md) · [Campaign Templates](../reports-and-marketing/marketing/campaign-templates.md) · [Revenue & Sales Reports](../reports-and-marketing/reports/revenue-and-sales-reports.md)
 {% endupdate %}
 
 {% update date="2026-10-01" %}
@@ -371,7 +405,7 @@ These features need a custom booking URL and the new online booking page.
 * Every report now shares one date range control, headline tiles, a chart, **Download CSV** and **Print**.
 * **Client At-Risk** lists regular clients who are overdue for their next visit, ranked by how much they are worth to you.
 
-[Reports](../reports-and-marketing/reports/) · [Client At-Risk](../reports-and-marketing/reports/client-at-risk "relative-link")
+[Reports](../reports-and-marketing/reports/) · [Client At-Risk](../reports-and-marketing/reports/client-at-risk.md)
 {% endupdate %}
 
 {% update date="2026-09-30" %}
@@ -379,7 +413,7 @@ These features need a custom booking URL and the new online booking page.
 
 A new **Forecast** tab in Reports projects next month's (or the rest of this month's) revenue and appointments, with a likely range and a confidence rating.
 
-[Forecast](../reports-and-marketing/reports/forecast "relative-link")
+[Forecast](../reports-and-marketing/reports/forecast.md)
 {% endupdate %}
 
 {% update date="2026-09-27" %}
@@ -389,7 +423,7 @@ A new **Forecast** tab in Reports projects next month's (or the rest of this mon
 * Better compatibility with bank verification screens and Link one-time codes.
 * The same protections apply to online gift card and product purchases.
 
-[Accepting Deposits for Bookings](../reports-and-marketing/online-booking/accepting-deposits-for-bookings "relative-link")
+[Accepting Deposits for Bookings](../reports-and-marketing/online-booking/accepting-deposits-for-bookings.md)
 {% endupdate %}
 
 {% update date="2026-09-19" %}
@@ -399,7 +433,7 @@ A new **Forecast** tab in Reports projects next month's (or the rest of this mon
 * Each option gets its own button in the POS payment row. Sales are recorded under **Other** and tagged with the option used.
 * The daily summary, receipts and the printed daily report break down **Other** by option.
 
-[Custom Payment Options](../daily-operations/pos/custom-payment-options "relative-link")
+[Custom Payment Options](../daily-operations/pos/custom-payment-options.md)
 {% endupdate %}
 
 {% update date="2026-09-17" %}
@@ -409,7 +443,7 @@ A new **Forecast** tab in Reports projects next month's (or the rest of this mon
 * Bookings with several deposits now show every service at checkout.
 * The saved-card safety check ignores formatting differences, so it only warns when a card really looks like it belongs to someone else.
 
-[Balances & Deposits](../daily-operations/pos/balances-and-deposits "relative-link") · [Cards on File](../daily-operations/pos/cards-on-file "relative-link")
+[Balances & Deposits](../daily-operations/pos/balances-and-deposits.md) · [Cards on File](../daily-operations/pos/cards-on-file.md)
 {% endupdate %}
 
 {% update date="2026-09-05" %}
@@ -417,7 +451,7 @@ A new **Forecast** tab in Reports projects next month's (or the rest of this mon
 
 Limit how far ahead clients can book online, for example no more than 90 days out.
 
-[Limiting How Far Ahead Clients Can Book](../reports-and-marketing/online-booking/limiting-how-far-ahead-clients-can-book "relative-link")
+[Limiting How Far Ahead Clients Can Book](../reports-and-marketing/online-booking/limiting-how-far-ahead-clients-can-book.md)
 {% endupdate %}
 
 {% update date="2026-08-10" %}
@@ -427,7 +461,7 @@ Limit how far ahead clients can book online, for example no more than 90 days ou
 * Mark a booking as **Staff Requested** so the request is visible on the calendar.
 * A package card shows remaining credits, with **Charge Package Now** and **Add / Adjust Tip**.
 
-[Appointment Editor](../daily-operations/appointments/appointment-editor "relative-link") · [New Appointment Wizard](../daily-operations/appointments/new-appointment-wizard "relative-link")
+[Appointment Editor](../daily-operations/appointments/appointment-editor.md) · [New Appointment Wizard](../daily-operations/appointments/new-appointment-wizard.md)
 {% endupdate %}
 
 {% update date="2026-08-06" %}
@@ -442,7 +476,7 @@ Receipts now itemise the sale amount, the non-cash adjustment (with its percenta
 * **Upcoming Birthdays** on the dashboard suggests a next step for every client (win back, welcome or wishes) and shows their visit history.
 * Client file and photo uploads are more reliable on iPhone and iPad, and iPhone photos (HEIC) are converted to JPG automatically.
 
-[Birthdays](../daily-operations/dashboard/birthdays "relative-link") · [Appointment Photos & Markup](../daily-operations/appointments/appointment-photos-and-markup "relative-link")
+[Birthdays](../daily-operations/dashboard/birthdays.md) · [Appointment Photos & Markup](../daily-operations/appointments/appointment-photos-and-markup.md)
 {% endupdate %}
 
 {% update date="2026-07-14" %}
@@ -451,7 +485,7 @@ Receipts now itemise the sale amount, the non-cash adjustment (with its percenta
 * The POS warns you when a deposit was taken under a different staff member than the appointment now has, and lets you fix it in one tap.
 * **Classes (beta):** charge from the roster, a Classes tab in the POS, Add to Calendar for clients, an Activity log and a week view that starts today.
 
-[Balances & Deposits](../daily-operations/pos/balances-and-deposits "relative-link") · [Classes](../daily-operations/appointments/classes "relative-link")
+[Balances & Deposits](../daily-operations/pos/balances-and-deposits.md) · [Classes](../daily-operations/appointments/classes.md)
 {% endupdate %}
 
 {% update date="2026-07-06" %}
@@ -468,7 +502,7 @@ Switching to the New UI
 * Calendars open on other computers and tablets pick up changes within about 20 seconds, with no refresh needed.
 * Each location's online booking site has a refreshed design.
 
-[Calendar](../daily-operations/appointments/calendar "relative-link")
+[Calendar](../daily-operations/appointments/calendar.md)
 {% endupdate %}
 
 {% update date="2026-07-01" %}
@@ -477,7 +511,7 @@ Switching to the New UI
 * Give each location's online booking page its own colors, fonts, corner style and custom CSS, including Google Fonts.
 * When you move an appointment to a time its resource is busy, you can now keep the change instead of having it snap back.
 
-[Custom Theme & Fonts](../reports-and-marketing/online-booking/custom-theme-and-fonts "relative-link") · [Calendar](../daily-operations/appointments/calendar "relative-link")
+[Custom Theme & Fonts](../reports-and-marketing/online-booking/custom-theme-and-fonts.md) · [Calendar](../daily-operations/appointments/calendar.md)
 {% endupdate %}
 
 {% update date="2026-06-23" %}
@@ -485,7 +519,7 @@ Switching to the New UI
 
 When a client checks in at the kiosk, the staff member they're booked with gets an email.
 
-[Check-In Kiosk](../daily-operations/appointments/check-in-kiosk "relative-link")
+[Check-In Kiosk](../daily-operations/appointments/check-in-kiosk.md)
 {% endupdate %}
 
 {% update date="2026-06-22" %}
@@ -493,7 +527,7 @@ When a client checks in at the kiosk, the staff member they're booked with gets 
 
 Client replies and confirmations arrive in one compact notification, and the SMS panel puts replies first with a **Replies / All** filter.
 
-[SMS Replies & Confirmations](../reports-and-marketing/notifications/sms-replies-and-confirmations "relative-link")
+[SMS Replies & Confirmations](../reports-and-marketing/notifications/sms-replies-and-confirmations.md)
 {% endupdate %}
 
 {% update date="2026-06-21" %}
@@ -501,7 +535,7 @@ Client replies and confirmations arrive in one compact notification, and the SMS
 
 The booking wizard suggests services that are often booked together, and lets you match a returning client's last duration and price in one tap.
 
-[New Appointment Wizard](../daily-operations/appointments/new-appointment-wizard "relative-link")
+[New Appointment Wizard](../daily-operations/appointments/new-appointment-wizard.md)
 {% endupdate %}
 
 {% update date="2026-06-18" %}
@@ -509,7 +543,7 @@ The booking wizard suggests services that are often booked together, and lets yo
 
 Popular Services, Clients Served by Staff, Staff Rebooking / Retention and Staff Clients.
 
-[Staff Reports](../reports-and-marketing/reports/staff-reports "relative-link") · [Revenue & Sales Reports](../reports-and-marketing/reports/revenue-and-sales-reports "relative-link")
+[Staff Reports](../reports-and-marketing/reports/staff-reports.md) · [Revenue & Sales Reports](../reports-and-marketing/reports/revenue-and-sales-reports.md)
 {% endupdate %}
 
 {% update date="2026-06-10" %}
@@ -517,7 +551,7 @@ Popular Services, Clients Served by Staff, Staff Rebooking / Retention and Staff
 
 A redesigned editor with Summary, Edit, Notes, Transactions and Audit tabs, one-tap status changes and quick contact options.
 
-[Appointment Editor](../daily-operations/appointments/appointment-editor "relative-link")
+[Appointment Editor](../daily-operations/appointments/appointment-editor.md)
 {% endupdate %}
 
 {% update date="2026-06-08" %}
@@ -525,7 +559,7 @@ A redesigned editor with Summary, Edit, Notes, Transactions and Audit tabs, one-
 
 A 5-step booking flow: Service, Staff, Date & Time, Client and Confirm, with multi-service bookings and inline new clients.
 
-[New Appointment Wizard](../daily-operations/appointments/new-appointment-wizard "relative-link")
+[New Appointment Wizard](../daily-operations/appointments/new-appointment-wizard.md)
 {% endupdate %}
 
 {% update date="2026-06-06" %}
@@ -535,6 +569,6 @@ A 5-step booking flow: Service, Staff, Date & Time, Client and Confirm, with mul
 * Improved Check-In and Checkout kiosks.
 * Redesigned memberships in the client profile, with payment history.
 
-[Park Appointment](../daily-operations/appointments/park-appointment "relative-link") · [Memberships](../daily-operations/packages/memberships "relative-link")
+[Park Appointment](../daily-operations/appointments/park-appointment.md) · [Memberships](../daily-operations/packages/memberships.md)
 {% endupdate %}
 {% endupdates %}

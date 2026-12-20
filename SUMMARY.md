@@ -152,6 +152,7 @@
   * [Staff Reports](reports-and-marketing/reports/staff-reports.md)
 * [Marketing](reports-and-marketing/marketing/README.md)
   * [Campaigns](reports-and-marketing/marketing/campaigns.md)
+  * [Fill my slots](reports-and-marketing/marketing/fill-my-slots.md)
   * [Creating a New Campaign](reports-and-marketing/marketing/creating-a-new-campaign.md)
   * [Text Message Campaigns](reports-and-marketing/marketing/text-message-campaigns.md)
   * [Email Designer](reports-and-marketing/marketing/email-designer.md)
