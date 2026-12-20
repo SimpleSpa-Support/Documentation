@@ -242,6 +242,10 @@
 
 ## API
 
+* [SimpleSpa API v2](api/simplespa-api-v2/README.md)
+  * [Booking appointments](api/simplespa-api-v2/booking-appointments.md)
+  * [Webhooks](api/simplespa-api-v2/webhooks.md)
+  * [Moving from v1](api/simplespa-api-v2/moving-from-v1.md)
 * [SimpleSpa Enterprise API](api/simplespa-enterprise-api/README.md)
   * [Appointment Endpoint](api/simplespa-enterprise-api/appointment-endpoint.md)
   * [Client Endpoint](api/simplespa-enterprise-api/client-endpoint.md)
