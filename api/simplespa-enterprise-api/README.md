@@ -1,6 +1,6 @@
 ---
 description: >-
-  Overview of the SimpleSpa Enterprise API (beta): read endpoints for
+  SimpleSpa API v1 (formerly the Enterprise API): read endpoints for
   appointments, clients, services, products, staff, transactions and gift cards,
   plus write endpoints and integrations.
 icon: code
@@ -9,11 +9,15 @@ cover: >-
 coverY: 0
 ---
 
-# SimpleSpa Enterprise API
+# SimpleSpa API v1
 
 > Note: API Beta Access, see [API Terms of Use](integrations/api-terms-of-use.md)
 
-The Enterprise API gives your own systems and automation tools (Zapier, Make.com, Integrately, your website, AI tools) access to your SimpleSpa data.
+{% hint style="info" %}
+This is version 1 of the SimpleSpa API, formerly called the SimpleSpa Enterprise API. It keeps working for businesses that already use it. For new integrations, use [SimpleSpa API v2](../simplespa-api-v2/): it adds booking, webhooks, scoped keys and the same data calls (clients, appointments, services, staff, products, sales and gift cards).
+{% endhint %}
+
+API v1 gives your own systems and automation tools (Zapier, Make.com, Integrately, your website, AI tools) access to your SimpleSpa data.
 
 ## Base URL
 
@@ -62,7 +66,7 @@ Content-Type: application/json
 
 ## IDs
 
-Records are identified by 32-character IDs such as `e3b0c44298fc1c149afbf4c8996fb924`. Use them exactly as the API returns them. Filters and write endpoints also accept the numeric ID shown in SimpleSpa. These IDs are references, not secrets: access is controlled by your API key.
+Records are identified by 32-character IDs such as `e3b0c44298fc1c149afbf4c8996fb924`. Use them exactly as the API returns them. Filters and write endpoints also accept the numeric ID shown in SimpleSpa. These IDs are references, not secrets: access is controlled by your API key. v1 IDs are different from v2 IDs.
 
 ## Rate limits
 

@@ -1,5 +1,7 @@
 ---
-description: Secure REST API for clients, appointments, booking and webhooks.
+description: >-
+  Secure REST API for clients, appointments, booking, sales, products, gift
+  cards and webhooks.
 icon: code
 ---
 
@@ -8,21 +10,41 @@ icon: code
 API v2 lets your website, app or tools read and update your SimpleSpa data and book appointments, with keys you control. It is a paid add-on for businesses on the Enterprise plan.
 
 {% hint style="info" %}
-API v1 (the [SimpleSpa Enterprise API](../simplespa-enterprise-api/)) keeps working for existing v1 customers. New integrations should use v2.
+[SimpleSpa API v1](../simplespa-enterprise-api/) (formerly the Enterprise API) keeps working for existing v1 customers. New integrations should use v2.
 {% endhint %}
 
 ## What you can do
 
-| Area               | Endpoints                                                                                             |
-| ------------------ | ----------------------------------------------------------------------------------------------------- |
-| Account            | `GET /me`, `GET /locations`                                                                           |
-| Clients            | `GET /clients`, `GET /clients/{id}`, `POST /clients`, `PATCH /clients/{id}`                           |
-| Appointments       | `GET /appointments`, `GET /appointments/{id}`, `POST /appointments`, `POST /appointments/{id}/cancel` |
-| Open times         | `GET /availability`                                                                                   |
-| Services and staff | `GET /services`, `GET /staff` (and `/{id}`)                                                           |
-| Webhooks           | `GET /webhooks`, `POST /webhooks`, `DELETE /webhooks/{id}`, `POST /webhooks/{id}/test`                |
+| Area                                              | Endpoints                                                                              |
+| ------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| [Account and locations](account-and-locations.md) | `GET /me`, `GET /locations`, `GET /locations/{id}`                                     |
+| [Clients](clients.md)                             | `GET /clients`, `GET /clients/{id}`, `POST /clients`, `PATCH /clients/{id}`            |
+| [Appointments](appointments.md)                   | `GET /appointments`, `GET /appointments/{id}`                                          |
+| [Booking](booking-appointments.md)                | `GET /availability`, `POST /appointments`, `POST /appointments/{id}/cancel`            |
+| [Services](services.md)                           | `GET /services`, `GET /services/{id}`                                                  |
+| [Staff](staff.md)                                 | `GET /staff`, `GET /staff/{id}`                                                        |
+| [Products](products.md)                           | `GET /products`, `GET /products/{id}`                                                  |
+| [Sales](sales.md)                                 | `GET /sales`                                                                           |
+| [Gift cards](gift-cards.md)                       | `GET /gift_cards`, `GET /gift_cards/{id}`                                              |
+| [Webhooks](webhooks.md)                           | `GET /webhooks`, `POST /webhooks`, `DELETE /webhooks/{id}`, `POST /webhooks/{id}/test` |
 
 Base URL: `https://my.simplespa.com/api/v2`. The full reference is generated from the OpenAPI file at `https://my.simplespa.com/api/v2/openapi.yaml`.
+
+### From v1 to v2
+
+| v1                            | v2                                                                  |
+| ----------------------------- | ------------------------------------------------------------------- |
+| appointments.php              | `GET /appointments`                                                 |
+| clients.php                   | `GET /clients`                                                      |
+| services.php                  | `GET /services`                                                     |
+| staff.php                     | `GET /staff`                                                        |
+| products.php                  | `GET /products`                                                     |
+| transactions.php              | `GET /sales`                                                        |
+| giftcards.php                 | `GET /gift_cards`                                                   |
+| write/appointments-status.php | `POST /appointments/{id}/cancel` (other status changes are planned) |
+| write/product.php             | Not in v2 yet                                                       |
+
+See [Moving from v1](moving-from-v1.md) for the details.
 
 ## Pricing
 
@@ -37,16 +59,19 @@ US$49 a month for your first location, plus US$10 a month for each extra locatio
 
 If the subscription ends or a payment fails for good, your keys are paused (calls get `403 api_not_enabled`) but not deleted. Subscribing again makes them work again.
 
-| Scope                | Allows                            |
-| -------------------- | --------------------------------- |
-| `clients:read`       | Read clients                      |
-| `clients:write`      | Add and edit clients              |
-| `appointments:read`  | Read appointments                 |
-| `appointments:write` | Book and cancel appointments      |
-| `availability:read`  | Read open times                   |
-| `services:read`      | Read services                     |
-| `staff:read`         | Read staff (never email or phone) |
-| `webhooks:manage`    | Create and delete webhooks        |
+| Scope                | Allows                             |
+| -------------------- | ---------------------------------- |
+| `clients:read`       | Read clients                       |
+| `clients:write`      | Add and edit clients               |
+| `appointments:read`  | Read appointments                  |
+| `appointments:write` | Book and cancel appointments       |
+| `availability:read`  | Read open times                    |
+| `services:read`      | Read services                      |
+| `staff:read`         | Read staff (never email or phone)  |
+| `products:read`      | Read products and stock            |
+| `sales:read`         | Read sales                         |
+| `giftcards:read`     | Read gift cards (codes are masked) |
+| `webhooks:manage`    | Create and delete webhooks         |
 
 A business can have up to 10 keys. Revoke a key any time in **Settings > API**; it stops working at once.
 
@@ -63,7 +88,7 @@ curl https://my.simplespa.com/api/v2/clients?search=ann \
 
 ## Ids and times
 
-* Ids are random strings with a prefix: `loc_`, `cli_`, `apt_`, `svc_`, `stf_`, `cat_`, `whk_`. They are different from v1 ids.
+* Ids are random strings with a prefix: `loc_`, `cli_`, `apt_`, `svc_`, `stf_`, `cat_`, `prd_`, `pct_`, `sal_`, `gft_`, `whk_`. They are different from v1 ids.
 * Times are ISO 8601 in the location's time zone with its offset, for example `2026-12-28T10:00:00-05:00`.
 * Prices come as `{"amount": "120.00", "cents": 12000}`.
 
@@ -94,7 +119,7 @@ Lists return up to `limit` items (default 50, at most 200), with `has_more` and 
 
 ## Keeping a copy in sync
 
-Add `updated_since=<time of your last sync>` to `GET /clients` or `GET /appointments`. Results come in order of change and include deleted clients (`"deleted": true`). Or use webhooks (see the Webhooks page below) to be told about changes.
+Add `updated_since=<time of your last sync>` to `GET /clients` or `GET /appointments`. Results come in order of change and include deleted clients (`"deleted": true`). Or use [webhooks](webhooks.md) to be told about changes.
 
 ## Retrying writes safely
 
