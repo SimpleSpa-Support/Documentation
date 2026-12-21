@@ -251,6 +251,7 @@
   * [Staff](api/simplespa-api-v2/staff.md)
   * [Products](api/simplespa-api-v2/products.md)
   * [Sales](api/simplespa-api-v2/sales.md)
+  * [Receipts and e-invoicing](api/simplespa-api-v2/receipts-and-e-invoicing.md)
   * [Gift cards](api/simplespa-api-v2/gift-cards.md)
   * [Booking appointments](api/simplespa-api-v2/booking-appointments.md)
   * [Payments](api/simplespa-api-v2/payments.md)

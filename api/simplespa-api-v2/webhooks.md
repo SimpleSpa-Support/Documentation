@@ -8,20 +8,22 @@ Webhooks tell your server when something changes in SimpleSpa, whoever made the 
 
 ## Events
 
-| Event                        | When                                                  |
-| ---------------------------- | ----------------------------------------------------- |
-| `appointment.created`        | A new appointment was booked                          |
-| `appointment.updated`        | Time, staff, service, client or notes changed         |
-| `appointment.status_changed` | Status changed, for example to confirmed or arrived   |
-| `appointment.canceled`       | The appointment was cancelled                         |
-| `client.created`             | A new client was added                                |
-| `client.updated`             | A client's details changed, or the client was deleted |
+| Event                        | When                                                                        |
+| ---------------------------- | --------------------------------------------------------------------------- |
+| `appointment.created`        | A new appointment was booked                                                |
+| `appointment.updated`        | Time, staff, service, client or notes changed                               |
+| `appointment.status_changed` | Status changed, for example to confirmed or arrived                         |
+| `appointment.canceled`       | The appointment was cancelled                                               |
+| `client.created`             | A new client was added                                                      |
+| `client.updated`             | A client's details changed, or the client was deleted                       |
+| `sale.completed`             | A receipt was paid (the object is a [receipt](receipts-and-e-invoicing.md)) |
+| `sale.refunded`              | A refund receipt was made                                                   |
 
-Changes are picked up every minute.
+Changes are picked up every minute. Sale events arrive 1 to 2 minutes after the sale, and an open receipt is sent once it is paid. Sale events start from the moment the first sale webhook is created; older receipts are not sent (use `GET /receipts` for those).
 
 ## Create a webhook
 
-The key needs `webhooks:manage`, plus `appointments:read` and/or `clients:read` for the events you choose.
+The key needs `webhooks:manage`, plus `appointments:read`, `clients:read` and/or `sales:read` for the events you choose.
 
 ```bash
 curl https://my.simplespa.com/api/v2/webhooks \
