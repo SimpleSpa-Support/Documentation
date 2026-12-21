@@ -10,7 +10,14 @@ icon: code
 API v2 lets your website, app or tools read and update your SimpleSpa data, book appointments and record payments you take elsewhere, with keys you control. It is a paid add-on for businesses on the Enterprise plan.
 
 {% hint style="info" %}
-SimpleSpa API v1 (formerly the Enterprise API) keeps working for existing v1 customers. New integrations should use v2. v1 keys do not work with v2: see Moving from v1.
+SimpleSpa API v1 (formerly the Enterprise API) keeps working for existing v1 customers. New integrations should use v2. v1 keys do not work with v2: see [Moving from v1](moving-from-v1.md).
+{% endhint %}
+
+{% hint style="success" %}
+**Two free ways in:**
+
+* [**Test keys**](test-keys.md) let you build and try an integration on any SimpleSpa account, including free trials, with no add-on. Reads return your real data; bookings, payments and other changes are checked but never saved.
+* [**Partner apps**](partner-apps-oauth.md) let a developer build one app that many SimpleSpa businesses connect to with a click (OAuth). Connecting an approved app is free on any paid SimpleSpa plan.
 {% endhint %}
 
 ## What you can do
@@ -28,6 +35,7 @@ SimpleSpa API v1 (formerly the Enterprise API) keeps working for existing v1 cus
 | Sales                 | `GET /sales` (also at `GET /transactions`)                                             |
 | Gift cards            | `GET /gift_cards`, `GET /gift_cards/{id}`                                              |
 | Webhooks              | `GET /webhooks`, `POST /webhooks`, `DELETE /webhooks/{id}`, `POST /webhooks/{id}/test` |
+| Partner apps          | `POST /oauth/token`, `POST /oauth/revoke`                                              |
 
 Base URL: `https://my.simplespa.com/api/v2`. The full reference is generated from the OpenAPI file at `https://my.simplespa.com/api/v2/openapi.yaml`.
 
@@ -47,13 +55,19 @@ Every v1 call has a v2 equivalent.
 | write/appointments-status.php | `POST /appointments/{id}/status`      |
 | write/product.php             | `POST /products/{id}/stock`           |
 
-See Moving from v1 for the details.
+See [Moving from v1](moving-from-v1.md) for the details.
 
 ## Pricing
 
 US$49 a month for your first location, plus US$10 a month for each extra location (or US$490 + US$100 a year if your SimpleSpa plan is billed yearly). The add-on is added to your SimpleSpa bill and prorated. Cancel any time in **Settings > API**.
 
+Test keys are free on every plan, and connecting an approved partner app is free on any paid SimpleSpa plan. Neither needs the add-on.
+
 ## 1. Subscribe and get a key
+
+{% hint style="info" %}
+Just exploring? In **Settings > API**, choose **Test key** instead. You don't need to subscribe. See [Test keys](test-keys.md).
+{% endhint %}
 
 1. Your business must be on the Enterprise plan. Upgrade in **Settings > Billing** if needed.
 2. As an Admin, open **Settings > API** and click **Subscribe**.
@@ -62,23 +76,23 @@ US$49 a month for your first location, plus US$10 a month for each extra locatio
 
 If the subscription ends or a payment fails for good, your keys are paused (calls get `403 api_not_enabled`) but not deleted. Subscribing again makes them work again.
 
-| Scope                | Allows                                              |
-| -------------------- | --------------------------------------------------- |
-| `clients:read`       | Read clients                                        |
-| `clients:write`      | Add and edit clients                                |
-| `appointments:read`  | Read appointments and their payments                |
-| `appointments:write` | Book, cancel and change appointment status          |
-| `availability:read`  | Read open times                                     |
-| `services:read`      | Read services                                       |
-| `staff:read`         | Read staff and working hours (never email or phone) |
-| `products:read`      | Read products and stock                             |
-| `products:write`     | Change product stock                                |
-| `payments:write`     | Record payments taken outside SimpleSpa             |
-| `sales:read`         | Read sales                                          |
-| `giftcards:read`     | Read gift cards (codes are masked)                  |
-| `webhooks:manage`    | Create and delete webhooks                          |
+| Scope                | Allows                                                     |
+| -------------------- | ---------------------------------------------------------- |
+| `clients:read`       | Read clients                                               |
+| `clients:write`      | Add and edit clients                                       |
+| `appointments:read`  | Read appointments and their payments                       |
+| `appointments:write` | Book new appointments, cancel them and change their status |
+| `availability:read`  | Read open times                                            |
+| `services:read`      | Read services                                              |
+| `staff:read`         | Read staff and working hours (never email or phone)        |
+| `products:read`      | Read products and stock                                    |
+| `products:write`     | Change product stock                                       |
+| `payments:write`     | Record payments taken outside SimpleSpa                    |
+| `sales:read`         | Read sales                                                 |
+| `giftcards:read`     | Read gift cards (codes are masked)                         |
+| `webhooks:manage`    | Create and delete webhooks                                 |
 
-A business can have up to 10 keys. Revoke a key any time in **Settings > API**; it stops working at once. The key list shows when and from which IP address each key was last used.
+A business can have up to 10 live keys and 5 test keys. Revoke a key any time in **Settings > API**; it stops working at once. The key list shows when and from which IP address each key was last used.
 
 ## 2. Make a call
 
@@ -91,6 +105,7 @@ curl https://my.simplespa.com/api/v2/clients?search=ann \
 * Only HTTPS works.
 * Call the API from your server, not from a web browser (see Security).
 * If the key covers more than one location, add `location_id` (from `GET /locations`).
+* Test keys start with `sspa_test_` and work the same way. Their answers include `"livemode": false`.
 
 ## Ids and times
 
@@ -117,7 +132,7 @@ Give the `request_id` to SimpleSpa support and we can find the request. Common c
 
 ## Limits
 
-120 requests per minute per key, of which up to 30 can be writes. All keys of one business together can make up to 300 requests per minute, of which up to 60 writes, so several keys do not multiply the limit. Each answer has `X-RateLimit-Limit`, `X-RateLimit-Remaining` and `X-RateLimit-Reset`. Over the limit you get `429` and a `Retry-After` header in seconds. Too many requests with wrong keys from one address are blocked for a few minutes (`429 too_many_failed_attempts`).
+120 requests per minute per key, of which up to 30 can be writes. All keys of one business together can make up to 300 requests per minute, of which up to 60 writes, so several keys do not multiply the limit. Each answer has `X-RateLimit-Limit`, `X-RateLimit-Remaining` and `X-RateLimit-Reset`. Over the limit you get `429` and a `Retry-After` header in seconds. Too many requests with wrong keys from one address are blocked for a few minutes (`429 too_many_failed_attempts`). Test keys have lower limits: see [Test keys](test-keys.md).
 
 There are also daily limits, to protect your data if a key is ever stolen:
 
