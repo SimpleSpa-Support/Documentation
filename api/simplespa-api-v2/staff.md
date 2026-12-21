@@ -1,12 +1,12 @@
 ---
-description: 'API v2: list staff members (names only, no contact details).'
+description: 'API v2: list staff members and their working hours (no contact details).'
 ---
 
 # Staff
 
 ## Overview
 
-List the active staff of a location, or read one staff member. Needs the `staff:read` scope. Staff email addresses and phone numbers are never returned.
+List the active staff of a location with their regular working hours, or read one staff member. Needs the `staff:read` scope. Staff email addresses and phone numbers are never returned.
 
 ## Endpoints
 
@@ -48,7 +48,12 @@ curl https://my.simplespa.com/api/v2/staff \
       "location_id": "loc_mvfVgKD4jFx0z8V0",
       "first_name": "Jane",
       "last_name": "Doe",
-      "display_name": "Jane D."
+      "display_name": "Jane D.",
+      "working_hours": [
+        { "day": "monday", "start": "09:00", "end": "17:00" },
+        { "day": "wednesday", "start": "09:00", "end": "12:00" },
+        { "day": "wednesday", "start": "13:00", "end": "18:00" }
+      ]
     }
   ],
   "has_more": false,
@@ -59,3 +64,4 @@ curl https://my.simplespa.com/api/v2/staff \
 ## Notes
 
 * `display_name` (first name and last initial) is what clients see on the booking page. Use it on public websites.
+* `working_hours` is the staff member's regular week. A day can have more than one range (for example a lunch break). Days off are left out, and the list is empty when no hours are set. Time off and one-off changes are not included: for bookable times, use [`GET /availability`](booking-appointments.md).

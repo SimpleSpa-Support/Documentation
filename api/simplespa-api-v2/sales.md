@@ -6,13 +6,16 @@ description: 'API v2: list sold items (receipt lines) for a date range.'
 
 ## Overview
 
-List what was sold at a location in a date range: one entry per receipt line, for example a service, a product, a package, a gift card or a shipping charge. Needs the `sales:read` scope. Read only. This replaces v1's `transactions.php`.
+List what was sold at a location in a date range: one entry per receipt line, for example a service, a product, a package, a gift card or a shipping charge. Needs the `sales:read` scope. Read only. This replaces v1's `transactions.php`, and the same list is also served at `GET /transactions`.
 
-## Endpoint
+## Endpoints
 
 ```
 GET https://my.simplespa.com/api/v2/sales
+GET https://my.simplespa.com/api/v2/transactions
 ```
+
+Both return exactly the same thing. Use whichever name you prefer.
 
 ## Authentication
 
@@ -89,4 +92,5 @@ curl "https://my.simplespa.com/api/v2/sales?start_date=2026-12-01&end_date=2026-
 ## Notes
 
 * Staff email addresses are never returned.
+* Payments you record through the API ([Payments](payments.md)) show here too, as service lines.
 * For daily totals, request yesterday's date for both `start_date` and `end_date` and add up `amount`.

@@ -1,18 +1,21 @@
 ---
-description: 'API v2: list and read appointments. To book or cancel, see Booking.'
+description: >-
+  API v2: list and read appointments, and change their status. To book or
+  cancel, see Booking.
 ---
 
 # Appointments
 
 ## Overview
 
-List the appointments of a location, filtered by date, client, staff, service or status, or read one appointment. Needs the `appointments:read` scope. To find open times, book or cancel, see [Booking](booking-appointments.md).
+List the appointments of a location, filtered by date, client, staff, service or status, read one appointment, or change its status (confirmed, arrived, no-show and so on). Reading needs the `appointments:read` scope; changing the status needs `appointments:write`. To find open times, book or cancel, see [Booking](booking-appointments.md). For payments, see [Payments](payments.md).
 
 ## Endpoints
 
 ```
-GET https://my.simplespa.com/api/v2/appointments
-GET https://my.simplespa.com/api/v2/appointments/{id}
+GET  https://my.simplespa.com/api/v2/appointments
+GET  https://my.simplespa.com/api/v2/appointments/{id}
+POST https://my.simplespa.com/api/v2/appointments/{id}/status
 ```
 
 ## Authentication
@@ -70,6 +73,29 @@ curl "https://my.simplespa.com/api/v2/appointments?start_from=2026-12-28&start_t
   "next_cursor": null
 }
 ```
+
+## Changing the status
+
+```bash
+curl https://my.simplespa.com/api/v2/appointments/apt_Hs7Lq2Nv5Pw8Ry1T/status \
+  -H "Authorization: Bearer sspa_live_..." \
+  -H "Content-Type: application/json" \
+  -d '{ "status": "arrived" }'
+```
+
+| Field  | Required | Description                                                                                                                                |
+| ------ | -------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| status | Yes      | `rebooked`, `requested`, `online`, `payment_due`, `canceled`, `no_show`, `confirmed`, `confirmed_no_sms`, `arrived`, `paid` or `completed` |
+| reason | No       | Up to 200 characters, added to the appointment notes                                                                                       |
+
+It works like changing the status in the calendar:
+
+* `confirmed` and `canceled` send the client the usual text message, if the location sends them. `confirmed_no_sms` confirms without a text.
+* `canceled` frees the time slot. Paid or completed appointments answer `409 cannot_cancel`.
+* `arrived` sends staff the usual "client arrived" notification.
+* Sending the status the appointment already has changes nothing.
+
+The answer is the appointment, plus `previous_status`. This replaces v1's [Update Appointment Status](../simplespa-enterprise-api/write/appointment-status.md).
 
 ## Statuses
 
