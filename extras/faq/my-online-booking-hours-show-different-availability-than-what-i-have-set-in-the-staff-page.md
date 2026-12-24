@@ -1,7 +1,7 @@
 ---
 description: >-
-  Online booking slots depend on service duration, business location hours and
-  staff hours.
+  Online booking slots depend on service duration, business location hours,
+  staff hours and custom rosters.
 icon: clock
 ---
 
@@ -31,7 +31,18 @@ Go to the **Staff** page, select the staff member by clicking the edit (pencil) 
 {% endstep %}
 {% endstepper %}
 
-When both are set up correctly, bookings will not occur outside your regular booking hours. SimpleSpa shows only the slots when your business is open and the staff member is working.
+## Check for a custom roster
+
+A custom roster on the **Weekly schedule** tab replaces the staff member's normal hours for that week. If it has longer hours, clients can book those times online. If times you didn't expect are open, look there first.
+
+## The hours notice on the calendar
+
+If you take online bookings, the **Appointments** page shows a small notice when your hours don't match:
+
+* **Custom roster days add online hours:** a custom roster in the next 14 days opens times outside the staff member's normal schedule.
+* **Location Hours and staff schedule differ:** shown to businesses with one staff member when the two don't match.
+
+Click **Details** to see the days and times. Online bookings made in those hours have a small orange dot on the calendar. The notice never blocks or changes a booking.
 
 ## Related
 

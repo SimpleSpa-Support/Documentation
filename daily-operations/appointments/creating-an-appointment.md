@@ -70,7 +70,7 @@ If a client is booked for several services on the same day, **Pay Now** brings a
 
 ## In the classic look
 
-With the new look turned off, the calendar has a **Plus** button that opens a category-first wizard and a **Multi** button for booking several services for one client. See [Switching to the New UI](../../get-started/new-ui.md).
+Some long-standing accounts can still use the classic screens. There, the calendar has a **Plus** button that opens a category-first wizard and a **Multi** button for booking several services for one client. See [The New Look](../../get-started/new-ui.md).
 
 ## Related
 

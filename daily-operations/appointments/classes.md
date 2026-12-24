@@ -9,8 +9,10 @@ icon: people-group
 
 SimpleSpa Classes lets you run group sessions — fitness classes, yoga, workshops, group treatments — with online booking, payments, roster management, and dashboard visibility built in.
 
-This page covers the latest additions to the Classes module:
+This page covers:
 
+* Adding a class to your schedule
+* Classes on the calendar, and booking a client
 * Online class booking with payments (pay in full or card capture)
 * Payment status on the class roster
 * Paying a booked class with a class pack credit
@@ -18,6 +20,49 @@ This page covers the latest additions to the Classes module:
 * Walk-in bookings for classes
 * Client profile links from the roster
 * The Classes card on the Dashboard
+
+***
+
+## Add a class to your schedule
+
+Open **Appointments → Classes** and click **New class**.
+
+{% stepper %}
+{% step %}
+### Class
+
+Pick a class from the list, or click **Create a new class** and give it a name.
+{% endstep %}
+
+{% step %}
+### Schedule
+
+Choose the staff member, the time, how long the class is, the start date, how long it runs for, and the days it repeats on. If the staff member already has appointments at that time, you see a warning. You can still save.
+{% endstep %}
+
+{% step %}
+### Confirm
+
+Check the details, set the spots and the price per person, and tick **Bookable online** if clients can book it themselves. Then click **Save schedule**.
+{% endstep %}
+{% endstepper %}
+
+To change a class later, open it and click **Edit**. Everything is on one screen.
+
+***
+
+## Classes on the calendar
+
+Use **Everything**, **Appointments** or **Classes** at the top of the calendar to choose what it shows. On a phone, the switch has its own line above the calendar.
+
+Click a class to open it. The window shows how many spots are booked and the roster, where you can check people in.
+
+### Book a client into a class
+
+1. Open the class and click **Book client**.
+2. Search for the client and pick them, or choose **Walk-in**.
+3. Choose **Just this session** or **Every session (regular)**. If the client has a class pack, tick **Use a class credit**.
+4. Click **Book**.
 
 ***
 
@@ -83,9 +128,10 @@ Attendee names in the roster link directly to the client's profile, so you can j
 
 You can add a walk-in to any class session without creating a client record for them.
 
-* From the class roster, choose **Add walk-in**. No name or contact details are required.
+* From the class, click **Book client**, then **Walk-in**. No name or contact details are required.
 * The seat is registered under the shared walk-in record and displays as **WALKIN** on the roster.
 * Walk-ins work the same way here as everywhere else in SimpleSpa (appointments, POS): one shared walk-in record per location, no per-visit names.
+* Walk-ins can only be booked into one session at a time, not as a regular.
 
 {% hint style="warning" %}
 Walk-in seats have no payment attached and no client profile. If the person becomes a regular, create a proper client record and book them by name next time.

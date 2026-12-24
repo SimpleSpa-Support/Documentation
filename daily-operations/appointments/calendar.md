@@ -24,10 +24,10 @@ The SimpleSpa Calendar shows your entire business schedule, with all your appoin
 From left to right:
 
 * **New** opens the booking wizard. See [Creating an Appointment](creating-an-appointment.md).
-* **New look** switches between the new and the classic look. See [Switching to the New UI](../../get-started/new-ui.md).
+* **New look** shows only for some long-standing accounts, and switches between the new and the classic look. See [The New Look](../../get-started/new-ui.md).
 * **Search** finds appointments by client name or phone number.
 * **Park** keeps a client's request on the waitlist. See [Park Appointment](park-appointment.md).
-* **Everything**, **Appointments** and **Classes** choose what the calendar shows.
+* **Everything**, **Appointments** and **Classes** choose what the calendar shows. This switch appears if you use classes.
 * **Print** prints the day's schedule.
 * The **view** button (here, **Agenda**) changes the calendar view.
 * The **filter** button shows a single staff member.
@@ -82,7 +82,7 @@ The Resource view shows one column per resource, such as a room or machine, if y
 
 ### Classes
 
-The Classes view shows your scheduled classes.
+The Classes view shows your scheduled classes. See [Classes](classes.md).
 
 ## Moving an Appointment When a Resource Is Busy
 

@@ -12,7 +12,7 @@ description: >-
 **SimpleSpa®** is scheduling and business management software for salons, spas and medical spas. It brings together online booking, appointments, a point of sale with card processing, clients, staff and commissions, packages and memberships, gift cards, forms, marketing, reports and text and email reminders.
 
 {% hint style="success" %}
-**New this month:** Fill my slots (early access) for your quiet days, new gift certificate designs, choice questions on forms, a larger appointment window, visit records with medical approvals, and API v2 with online booking and webhooks. See [What's New](get-started/whats-new.md).
+**New this month:** push notifications for your whole team, a new setup wizard, Fill my slots (early access) for your quiet days, new gift certificate designs, choice questions on forms, a larger appointment window, visit records with medical approvals, and API v2 with online booking and webhooks. See [What's New](get-started/whats-new.md).
 {% endhint %}
 
 ## Find what you need

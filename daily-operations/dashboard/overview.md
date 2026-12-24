@@ -16,7 +16,7 @@ The Dashboard is your day at a glance: who's coming, what still needs confirming
 * **Date:** use the arrows to move a day, or the calendar button to pick a date.
 * **Add Appointment** opens the booking wizard. See [Creating an Appointment](../appointments/creating-an-appointment.md).
 * **Park** keeps a client on hold for later, and **Make a Sale** opens the POS.
-* The **⋮** menu has the **New look** switch, **Upcoming Birthdays** and **What's new**.
+* The **⋮** menu has **Upcoming Birthdays** and **What's new**. Some long-standing accounts also have the **New look** switch there. See [The New Look](../../get-started/new-ui.md).
 
 ## Totals
 
@@ -49,11 +49,22 @@ The day's revenue against what's expected from the day's appointments, the numbe
 * **Open receipts** warns you about receipts that haven't been closed.
 * Use the print button to print the report.
 
-{% hint style="info" %}
-Prefer the classic look? Open the **⋮** menu and turn off **New look**. You can switch back at any time. See [Switching to the New UI](../../get-started/new-ui.md).
-{% endhint %}
+## Welcome screens
+
+Now and then the dashboard shows a welcome screen for something you can use but haven't set up yet:
+
+| Screen                 | Who sees it                                                             | Button          |
+| ---------------------- | ----------------------------------------------------------------------- | --------------- |
+| **Push notifications** | Anyone who can get them on that device                                  | **Turn on**     |
+| **Online booking**     | Admins on a paid plan whose location doesn't have a booking address yet | **Set it up**   |
+| **Fill my slots**      | Admins of businesses that have been given early access                  | **Try it free** |
+
+Press **Not now** to close one. Each screen shows once per person in each browser, and never two within three days.
+
+To see them again, open **⋮ → What's new** and pick one under **Take another look**.
 
 ## Related
 
 * [Viewing Appointments](viewing-appointments.md)
 * [Viewing Transactions](viewing-transactions.md)
+* [Push Notifications](../../reports-and-marketing/notifications/push-notifications.md)

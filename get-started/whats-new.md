@@ -10,10 +10,30 @@ icon: sparkles
 SimpleSpa updates automatically, so there is nothing to download. Each entry below lists what changed and links to the guide that shows you how to use it.
 
 {% hint style="info" %}
-Some of the newest screens (the new dashboard, calendar look, booking wizard and appointment editor) are part of the **New UI**. See Switching to the New UI to turn it on.
+The new dashboard, calendar look, booking wizard and appointment editor are now the standard screens for every business. Some long-standing accounts can still switch back. See [The New Look](new-ui.md).
 {% endhint %}
 
 {% updates format="full" %}
+{% update date="2026-12-24" %}
+## Push notifications for everyone, a new setup wizard and Stripe tools
+
+* **Push notifications for every business.** Press the bell and turn them on to get an alert on your phone or computer when a client books online, cancels, checks in or replies. Staff get them for their own appointments. They are written in your location's language, and they are not text messages, so there is no charge.
+* **Add to Home Screen.** On a phone or tablet, your account menu has the steps to put SimpleSpa on your Home Screen. On iPhone and iPad, push notifications only work from there.
+* **New setup wizard.** New businesses answer three questions: what they offer, when they're open and who takes appointments. It covers many more types of business and 13 languages, and a **Finish setting up** card on the dashboard shows what's left.
+* **The new look is now standard** for the dashboard, calendar, booking wizard and POS. Some long-standing accounts can still switch back to the classic screens.
+* **Welcome screens** on the dashboard introduce a feature you haven't set up yet. See them again under **What's new → Take another look**.
+* **Moving an appointment is easier.** The **Edit** tab shows the staff member's day next to the form. Click a free time to move the visit there. Notes and photos on the **Summary** tab each have their own card.
+* **Classes:** adding a class and booking a client into one now work step by step, like the booking wizard. The **Everything / Appointments / Classes** switch also shows on phones.
+* **Refunds** sit right under the sale they belong to in **View Receipts**, with the time, who made it and the day's total after refunds.
+* **Online deposits without an appointment:** if you already credited or refunded the client, choose **Already handled** to take the deposit off the list.
+* **Stripe:** Settings tells you when Stripe needs documents or has paused your payouts, admins can replace the secret key themselves, and you can put your logo on a Stripe card reader's screen.
+* **Gift certificates** show your address, phone and email in small print under the printed certificate and the PDF.
+* **Hours notice.** The Appointments page tells you when a custom roster lets clients book outside a staff member's normal hours.
+* **Fixes:** emails show your own currency, the dashboard's list for today shows only that day's online bookings, the receipt window opens after every sale, and the top bar fits on phones.
+
+[Push Notifications](../reports-and-marketing/notifications/push-notifications.md) · [iOS (iPhone & iPad)](mobile-device-support/ios-iphone-and-ipad.md) · [Android](mobile-device-support/android.md) · [The setup wizard](general.md) · [The New Look](new-ui.md) · [Appointment Editor](../daily-operations/appointments/appointment-editor.md) · [Classes](../daily-operations/appointments/classes.md) · [Viewing Transactions](../daily-operations/dashboard/viewing-transactions.md) · [Accepting Deposits for Bookings](../reports-and-marketing/online-booking/accepting-deposits-for-bookings.md) · [Processing Credit Cards](../daily-operations/pos/processing-credit-cards.md) · [POS Terminal](../daily-operations/hardware/pos-terminal.md)
+{% endupdate %}
+
 {% update date="2026-12-20" %}
 ## Fill my slots, API v2, new gift certificate designs and choice questions on forms
 
@@ -33,7 +53,7 @@ Some of the newest screens (the new dashboard, calendar look, booking wizard and
 * **Billing:** a Stripe Link payment method counts as your card on file, and Settings › Billing lists every saved payment method.
 * **Security:** online payments are checked with Stripe or PayPal before a sale is recorded, 2-step codes are better protected, and several old pages were closed.
 
-[Fill my slots](../reports-and-marketing/marketing/fill-my-slots.md) · [SimpleSpa API v2](../api/simplespa-api-v2 "relative-link") · [Gift Cards & Gift Certificates](../daily-operations/gift-cards/gift-cards-and-gift-certificates.md) · [Additional Questions (Form Editor)](../daily-operations/forms/additional-questions-form-editor.md) · [Cards on File](../daily-operations/pos/cards-on-file.md) · [Creating a New Campaign](../reports-and-marketing/marketing/creating-a-new-campaign.md) · [Managing Users](../daily-operations/users/managing-users.md) · [SimpleSpa API v1](../api/simplespa-enterprise-api/)
+[Fill my slots](../reports-and-marketing/marketing/fill-my-slots.md) · [SimpleSpa API v2](../api/simplespa-api-v2/) · [Gift Cards & Gift Certificates](../daily-operations/gift-cards/gift-cards-and-gift-certificates.md) · [Additional Questions (Form Editor)](../daily-operations/forms/additional-questions-form-editor.md) · [Cards on File](../daily-operations/pos/cards-on-file.md) · [Creating a New Campaign](../reports-and-marketing/marketing/creating-a-new-campaign.md) · [Managing Users](../daily-operations/users/managing-users.md) · [SimpleSpa API v1](../api/simplespa-enterprise-api/)
 {% endupdate %}
 
 {% update date="2026-12-17" %}
@@ -89,7 +109,7 @@ Some of the newest screens (the new dashboard, calendar look, booking wizard and
 * **Clover terminals:** the tip prompt shows the sale amount, and the tip is worked out on services only.
 * **Fixes:** Stripe **Balance/Payouts** works again, paying by Stripe QR code on the checkout kiosk works again, and the kiosk returns to standby when a sale is cancelled.
 
-[Text Message Campaigns](../reports-and-marketing/marketing/text-message-campaigns.md) · Location Settings · [QuickBooks Export](../reports-and-marketing/reports/quickbooks-export.md) · [Classes](../daily-operations/appointments/classes.md) · [Park Appointment](../daily-operations/appointments/park-appointment.md)
+[Text Message Campaigns](../reports-and-marketing/marketing/text-message-campaigns.md) · [Location Settings](location-settings.md) · [QuickBooks Export](../reports-and-marketing/reports/quickbooks-export.md) · [Classes](../daily-operations/appointments/classes.md) · [Park Appointment](../daily-operations/appointments/park-appointment.md)
 {% endupdate %}
 
 {% update date="2026-12-11" %}
@@ -155,7 +175,7 @@ Some of the newest screens (the new dashboard, calendar look, booking wizard and
 * **Stripe card readers.** Add a Stripe Reader S700 or S710, BBPOS WisePOS E or Verifone reader under **Settings › Locations**.
 * **Clock In/Out** shows who's working now, not in yet or finished today.
 
-Switching to the New UI · [Recording a Sale](../daily-operations/pos/recording-a-sale.md) · [POS Terminal](../daily-operations/hardware/pos-terminal.md)
+[The New Look](new-ui.md) · [Recording a Sale](../daily-operations/pos/recording-a-sale.md) · [POS Terminal](../daily-operations/hardware/pos-terminal.md)
 {% endupdate %}
 
 {% update date="2026-12-06" %}
@@ -493,7 +513,7 @@ Receipts now itemise the sale amount, the non-cash adjustment (with its percenta
 
 A new dashboard and a cleaner calendar are available under the **New UI** toggle. The classic look is still available.
 
-Switching to the New UI
+[The New Look](new-ui.md)
 {% endupdate %}
 
 {% update date="2026-07-02" %}

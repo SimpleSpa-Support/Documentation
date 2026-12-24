@@ -10,7 +10,7 @@ icon: calendar-plus
 The new wizard walks you through a booking in five steps: **Service → Staff → Date & Time → Client → Confirm**. Steps you've already answered are skipped automatically.
 
 {% hint style="info" %}
-The wizard is part of the new look. Turn it on with the **New look** switch. See [Switching to the New UI](../../get-started/new-ui.md).
+Do you see the classic booking window instead? Some long-standing accounts can still use the classic screens. Turn on the **New look** switch to use the wizard. See [The New Look](../../get-started/new-ui.md).
 {% endhint %}
 
 ## Book an appointment

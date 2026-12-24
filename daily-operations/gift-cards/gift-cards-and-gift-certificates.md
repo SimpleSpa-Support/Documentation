@@ -77,6 +77,8 @@ When you print, email or share a gift certificate, pick a design from the row of
 
 When you print on a receipt printer, the receipt layout is always used, whatever design you picked.
 
+Your location's address, phone number and email are in small print under the certificate on the printout and the PDF. They come from your location settings.
+
 ## Editing a Gift Certificate
 
 Click any gift certificate in the list to open **Gift Certificate Info**. On the **Edit** tab you can change the image, name, cost, value, expiry and online options, then press **Save**. You can also press **Delete** to remove the template.

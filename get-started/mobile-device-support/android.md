@@ -13,6 +13,12 @@ In Google Chrome, the SimpleSpa sign-in page shows an **Install SimpleSpa** butt
 
 <figure><img src="https://my.simplespa.com/img/docs/pwa-android-install.webp" alt="Three Android phone screens: tap Install SimpleSpa on the sign-in page, tap Install, then open SimpleSpa from the Home screen"><figcaption><p>Tap Install SimpleSpa, then Install</p></figcaption></figure>
 
+## Install when you're already signed in
+
+On the dashboard or the calendar, open your account menu and tap **Add to Home Screen**. If your browser can install SimpleSpa directly, you get one button. If not, you see the steps for your browser's menu. The line goes away once you open SimpleSpa from the icon.
+
+<figure><img src="../../.gitbook/assets/add-to-home-screen-android.webp" alt="Two Android screens: the steps for the browser menu, and the one-button version"><figcaption><p>Left: the steps for your browser's menu. Right: one button, when your browser can install SimpleSpa directly.</p></figcaption></figure>
+
 ## Add to Home screen manually
 
 If you don't see the **Install SimpleSpa** button, use the Chrome menu:
@@ -24,11 +30,8 @@ If you don't see the **Install SimpleSpa** button, use the Chrome menu:
 
 <figure><img src="https://my.simplespa.com/img/docs/pwa-android-menu.webp" alt="Three Android phone screens: tap the three dots in Chrome, choose Add to Home screen, then tap Add"><figcaption><p>Adding SimpleSpa from the Chrome menu</p></figcaption></figure>
 
-{% hint style="info" %}
-SimpleSpa automatically shows a prompt to add it to the Home screen when you or your staff visit SimpleSpa more than twice on an Android device using Google Chrome.
-{% endhint %}
-
 ## Related
 
+* [Push Notifications](../../reports-and-marketing/notifications/push-notifications.md)
 * [Installing PWA](../installing-pwa.md)
 * [iOS (iPhone & iPad)](ios-iphone-and-ipad.md)

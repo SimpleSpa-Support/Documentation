@@ -89,6 +89,25 @@ One-tap buttons appear when the client pays a deposit or full amount. When only 
 * **No double charges.** If the chosen time is taken or the connection drops after paying, the client picks a new time and the same payment is reused.
 * **Dejavoo Online and CardPointe payments are checked.** Before the booking or order is saved, SimpleSpa confirms with Dejavoo or CardPointe that the payment went through for the right amount.
 
+## Online deposits without an appointment
+
+If a client paid but the appointment couldn't be created, the **Appointments** page shows how many **online deposits** are **without appointment**. Click it to open the list, then choose what to do with each one:
+
+| Button                 | When to use it                                                                                             |
+| ---------------------- | ---------------------------------------------------------------------------------------------------------- |
+| **Create appointment** | The client still needs the booking. The deposit is attached to the new appointment.                        |
+| **Link to existing…**  | You already booked the client by hand. Pick that appointment and the deposit is attached to it.            |
+| **Already handled…**   | You already gave the client a credit or a refund. Add a note if you like, then click **Remove from list**. |
+| **View payment**       | You want to check the payment first.                                                                       |
+
+**Already handled** only takes the deposit off the list. The payment and the receipt don't change, and you can click **Undo** if you removed it by mistake.
+
+Deposits also leave the list by themselves once the booking date has passed.
+
+{% hint style="warning" %}
+If you already credited or refunded the client, use **Already handled**. Creating or linking an appointment would count the same deposit twice.
+{% endhint %}
+
 ## Related
 
 * [Multiple Bookings](multiple-bookings.md)

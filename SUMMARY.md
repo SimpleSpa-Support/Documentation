@@ -5,7 +5,7 @@
 ## Get started
 
 * [What's New](get-started/whats-new.md)
-* [Switching to the New UI](get-started/new-ui.md)
+* [The New Look](get-started/new-ui.md)
 * [AI in SimpleSpa](get-started/ai-in-simplespa.md)
 * [General](get-started/general.md)
 * [Location Settings](get-started/location-settings.md)
@@ -176,6 +176,7 @@
   * [AI Assistants & Direct Booking Links](reports-and-marketing/online-booking/ai-assistants-and-direct-booking-links.md)
 * [Your Website](reports-and-marketing/website.md)
 * [Notifications](reports-and-marketing/notifications/README.md)
+  * [Push Notifications](reports-and-marketing/notifications/push-notifications.md)
   * [Email Notifications](reports-and-marketing/notifications/email-notifications.md)
   * [Rebooking Links in Emails](reports-and-marketing/notifications/rebooking-links-in-emails.md)
   * [SMS/Text Notifications](reports-and-marketing/notifications/sms-text-notifications.md)

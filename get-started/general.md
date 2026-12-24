@@ -1,13 +1,13 @@
 ---
 description: >-
-  Finding your way around SimpleSpa, and the setup wizard and Get set up
-  checklist you see when you sign up.
+  Finding your way around SimpleSpa, and the setup wizard that gets a new
+  account ready for its first appointment.
 icon: compass
 ---
 
 # General
 
-This page introduces the SimpleSpa layout and the setup wizard that gets a new account ready for bookings.
+This page introduces the SimpleSpa layout and the setup wizard that gets a new account ready for its first appointment.
 
 ## Finding your way around
 
@@ -16,43 +16,49 @@ This page introduces the SimpleSpa layout and the setup wizard that gets a new a
 
 ## The setup wizard
 
-When you sign up, a short wizard gets your first bookings live in three steps.
+When you sign up, a short wizard asks three questions. Press **Let's go** to start. You can change every answer later.
 
 {% stepper %}
 {% step %}
-### Business details
+### What do you offer?
 
-Your business name, phone, email, currency, language and time zone. SimpleSpa uses them for your calendar and notifications. You can adjust opening hours later in Settings.
+Pick your type of business, such as **Hair**, **Nails**, **Massage** or **Med spa**. **More** has fitness, health, pets and others. Then tap the services you offer and set a price for each, or press **Add your own**.
 
-<figure><img src="https://my.simplespa.com/img/docs/setup-wizard-1-business.webp" alt="Setup wizard step 1: Business details"><figcaption><p>Step 1: Business details</p></figcaption></figure>
+Press **Continue**, or **Skip for now** to come back to it later.
+
+<figure><img src="../.gitbook/assets/setup-wizard-services.webp" alt="Setup wizard step 1: What do you offer?"><figcaption><p>Step 1: pick your type of business, then tap your services</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
-### Your first service
+### When are you open?
 
-A category, the service name, its price and duration. This is what clients will book. You can add more services later, or click **Skip for now**.
+Tap the days you're open and choose when you open and close. If some days are different, press **Set different hours for some days**.
 
-<figure><img src="https://my.simplespa.com/img/docs/setup-wizard-2-service.webp" alt="Setup wizard step 2: Add your first service"><figcaption><p>Step 2: Add your first service</p></figcaption></figure>
+Add the phone number clients can call. SimpleSpa fills in your time zone, currency and language for you; press **Change** if something isn't right.
 {% endstep %}
 
 {% step %}
-### Add yourself or your team
+### Who takes appointments?
 
-If you work alone, keep **It's just me** and enter your name. If you have a team, choose **Add a team member**. Then click **Finish setup**.
-
-<figure><img src="https://my.simplespa.com/img/docs/setup-wizard-3-staff.webp" alt="Setup wizard step 3: It&#x27;s just me or Add a team member"><figcaption><p>Step 3: Add yourself</p></figcaption></figure>
+Choose **Just me**, or **Me and my team** and add each person. Then press **Finish**.
 {% endstep %}
 {% endstepper %}
 
-When you finish, **You're ready to take bookings** appears. Click **Book your first appointment**, or **Go to my dashboard**.
+The last screen tells you your business is ready. Press **Book your first appointment**, or **Go to my dashboard**.
 
-<figure><img src="https://my.simplespa.com/img/docs/setup-wizard-4-ready.webp" alt="You&#x27;re ready to take bookings"><figcaption><p>The last screen of the setup wizard</p></figcaption></figure>
+{% hint style="info" %}
+The wizard only asks for what is still missing, so you may see fewer questions. It's available in English, Spanish, Catalan, French, German, Greek, Italian, Portuguese, Romanian, Swedish, Czech, Lithuanian and Vietnamese.
+{% endhint %}
 
-## The Get set up checklist
+## Finish setting up later
 
-Until the basics are done, a **Get set up** card at the top of the dashboard shows what's left. Click **Add** next to a step to open that step of the wizard, or **Hide** to dismiss the card. It disappears by itself when every step is done.
+If you skip a question, a **Finish setting up** card on the dashboard shows how much is done.
 
-<figure><img src="https://my.simplespa.com/img/docs/get-set-up-card.webp" alt="The Get set up checklist on the dashboard"><figcaption><p>The Get set up checklist on the dashboard</p></figcaption></figure>
+* **Continue setup** opens the wizard at the first open question.
+* **Hide** removes the card.
+* When everything is ready, the card shows **Book your first appointment**.
+
+During the free trial, the wizard also opens by itself once a day until you have added a service and a staff member, or hidden the card.
 
 ## Related
 

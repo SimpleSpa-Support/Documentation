@@ -1,13 +1,13 @@
 ---
 description: >-
-  Turn on the new look for the dashboard, calendar, booking wizard, appointment
-  editor and POS with one switch, or switch back to the classic screens.
+  The new look for the dashboard, calendar, booking wizard, appointment editor
+  and POS, and who can still switch back to the classic screens.
 icon: wand-magic-sparkles
 ---
 
-# Switching to the New UI
+# The New Look
 
-SimpleSpa has a refreshed set of screens, called the **New look**. One switch turns it on or off everywhere, and you can switch back to the classic screens at any time.
+SimpleSpa has a refreshed set of screens, called the **New look**. It's now the standard look for every business, so there is nothing to turn on.
 
 ## What the new look includes
 
@@ -19,23 +19,21 @@ SimpleSpa has a refreshed set of screens, called the **New look**. One switch tu
 | Appointments | Clicking an appointment opens the [Appointment Editor](../daily-operations/appointments/appointment-editor.md).                                                                  |
 | POS          | A checkout that fits any screen, with service and product tiles, a client card and a friendlier tip screen. See [Recording a Sale](../daily-operations/pos/recording-a-sale.md). |
 
-## Turn the new look on or off
+## If you still have the New look switch
 
-The **New look** switch is in three places. Use whichever is closest:
+Some long-standing accounts can still go back to the classic screens. If yours can, you'll find a **New look** switch in three places:
 
 * On the **Appointments** toolbar.
 * In the dashboard menu (the **⋮** at the top right).
 * At the end of the POS cart.
 
-The same choice applies to the dashboard, Appointments, the booking wizard and the POS.
+Turn it on in any of them and the dashboard, Appointments, the booking wizard and the POS all use the new look.
+
+If you don't see the switch, your account always uses the new look.
 
 {% hint style="info" %}
-The choice is saved on each computer or tablet. If your front desk uses several devices, switch each one.
+The choice is saved in each browser. If your front desk uses several computers or tablets, turn the switch on for each one.
 {% endhint %}
-
-## New businesses
-
-Businesses created on or after 1 December 2026 start with the new look already on. They can switch to the classic screens with the same **New look** switch.
 
 ## Related
 

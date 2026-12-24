@@ -15,7 +15,7 @@ description: >-
 ## What you need
 
 * An online booking page address for the location (see [Your Custom Booking URL](../online-booking/your-custom-booking-url.md)). Locations without one don't show Fill my slots, because the emails need a **Book now** button.
-* A paid SimpleSpa plan. It isn't available during the SimpleSpa free trial.
+* A paid SimpleSpa plan with your billing details on file. It isn't available during the SimpleSpa free trial.
 
 ## Use it from the dashboard
 
@@ -41,7 +41,7 @@ Every email has an unsubscribe link. Clients who unsubscribe stop getting market
 
 ## Plans
 
-Each business gets a 14-day free trial with up to 50 emails. After that, choose a monthly plan in the **Plan** tab:
+Each business gets a 14-day free trial with up to 50 emails. The trial stops by itself after 14 days, and you only pay if you choose a plan. To carry on, choose a monthly plan in the **Plan** tab:
 
 | Plan                         | Emails per month | Price (USD) |
 | ---------------------------- | ---------------- | ----------- |
@@ -50,7 +50,7 @@ Each business gets a 14-day free trial with up to 50 emails. After that, choose 
 | Growth                       | 200              | $49         |
 | Pro                          | Unlimited        | $79         |
 
-Prices are shown in your currency in the Plan tab. If you run out of emails, the owner can upgrade from the **Upgrade for more** button; the change is prorated. Switching Fill my slots off pauses the trial.
+Prices are shown in your currency in the Plan tab. The plan is added to your SimpleSpa bill as soon as you choose it. If you run out of emails, the owner can upgrade from the **Upgrade for more** button; the change is prorated. Switching Fill my slots off pauses the trial.
 
 ## Related
 

@@ -61,6 +61,47 @@ To use Stripe directly with SimpleSpa, we charge a transaction fee of 0.10USD or
 
 <figure><img src="https://my.simplespa.com/img/docs/pos-card-window.webp" alt="A card-not-present payment window"><figcaption><p>A card-not-present payment window</p></figcaption></figure>
 
+### When Stripe needs something from you
+
+Stripe sometimes asks for more information about your business, such as a photo ID or bank account details. Admins and managers see this in **Settings → Locations → (your location) → Payments**, above the Stripe buttons:
+
+| Color     | What it means                                                                            |
+| --------- | ---------------------------------------------------------------------------------------- |
+| **Amber** | Stripe needs more information. The message lists what, and by when if Stripe set a date. |
+| **Red**   | Stripe has stopped your card payments or payouts, or the information is overdue.         |
+
+Press **Open Stripe** and give Stripe what it asks for. If SimpleSpa manages your Stripe account, email [support@simplespa.com](mailto:support@simplespa.com) instead. When nothing is needed, no message shows.
+
+### Replace your Stripe secret key
+
+Replace the key if you think someone else has seen it, or if you change your keys regularly. Only admins can do this, and only when you connected your own Stripe account.
+
+{% stepper %}
+{% step %}
+### Open the payment settings
+
+Go to **Settings → Locations → (your location) → Payments** and press **Replace secret key** in the Stripe section.
+{% endstep %}
+
+{% step %}
+### Confirm it's you
+
+Enter your SimpleSpa password, or confirm with Google or Apple.
+{% endstep %}
+
+{% step %}
+### Press Replace key
+
+The old key stops working straight away and SimpleSpa starts using the new one. Next time you open the window, it shows when the key was last replaced.
+{% endstep %}
+{% endstepper %}
+
+{% hint style="info" %}
+Do this when nobody is paying by card. If a payment is running, SimpleSpa stops and changes nothing, so you can try again a little later.
+{% endhint %}
+
+Saved cards, memberships and card readers keep working. Your other locations that use the same Stripe account get the new key too.
+
 ## Related
 
 * [Cards on File](cards-on-file.md)

@@ -7,21 +7,21 @@ icon: pen-to-square
 
 # Appointment Editor
 
-When the New UI is on, clicking an appointment on the calendar opens the Appointment Editor. Everything about the booking is in one window, organized in tabs.
+Clicking an appointment on the calendar opens the Appointment Editor. Everything about the booking is in one window, organized in tabs.
 
 {% hint style="info" %}
-To turn on the editor, use the wizard toggle in the calendar toolbar. See [Switching to the New UI](../../get-started/new-ui "relative-link").
+Do you see the classic window instead? Some long-standing accounts can still use the classic screens. Turn on **New look** in the calendar toolbar to use the editor. See [The New Look](../../get-started/new-ui.md).
 {% endhint %}
 
 ## The tabs
 
-| Tab                 | What you'll find                                                                                                                                                   |
-| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Summary**         | Client card, cost and payments, forms, photos, card on file, message delivery status and meeting links.                                                            |
-| **Edit**            | Change the service, staff, date, time, duration or client.                                                                                                         |
-| **Notes & records** | The appointment note, earlier notes for the same service, and the visit records for this appointment. See [Visit Records](../forms/visit-records "relative-link"). |
-| **Transactions**    | Payments linked to this appointment.                                                                                                                               |
-| **Audit**           | Every status change, who made it and when. Online bookings start with a **Booked Online** row (or **Booked Online (Staff Request)**).                              |
+| Tab                 | What you'll find                                                                                                                                      |
+| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Summary**         | Client card, cost and payments, notes, forms, photos, card on file, message delivery status and meeting links.                                        |
+| **Edit**            | Change the service, staff, date, time, duration or client, with the staff member's day next to the form.                                              |
+| **Notes & records** | The appointment note, earlier notes for the same service, and the visit records for this appointment. See [Visit Records](../forms/visit-records.md). |
+| **Transactions**    | Payments linked to this appointment.                                                                                                                  |
+| **Audit**           | Every status change, who made it and when. Online bookings start with a **Booked Online** row (or **Booked Online (Staff Request)**).                 |
 
 ## Change the status
 
@@ -35,10 +35,36 @@ Click the client's contact details to open the contact options: **Call**, **SMS*
 
 * **Cost and payments:** the service cost, the amount paid, and either the balance due (in red) or **Fully paid** (in green). For locations that add tax on top, tax is shown separately.
 * **Credit or balance:** if the client has account credit or owes money, a pill in the client card shows it: blue for credit, red for a balance owed.
+* **Notes:** one card with the note for **This visit**, the **Client note** from their profile, and **Past visits**.
 * **Card on file:** the saved card, or a **Capture Card** button.
 * **Delivery status:** whether the SMS and email confirmations were delivered.
 * **Meetings:** add or remove a Zoom or Google Meet link. See [Meetings Integration](meetings-integration/).
-* **Forms and photos:** thumbnails of completed forms and appointment photos.
+* **Forms:** the client's completed forms.
+* **Photos:** the appointment's photos. Click **Add photo** to add one.
+
+## Move an appointment to another time
+
+The **Edit** tab shows the staff member's day next to the form, so you can see what's free before you move a visit.
+
+{% stepper %}
+{% step %}
+### Open the Edit tab
+
+Use the arrows above the day to look at the day before or after.
+{% endstep %}
+
+{% step %}
+### Click a free time
+
+The form changes to that time and shows when the visit ends. If it overlaps another booking, you see a warning.
+{% endstep %}
+
+{% step %}
+### Save
+
+**Not saved yet** lists what you changed. Click **Save** to keep it.
+{% endstep %}
+{% endstepper %}
 
 ## Package on file
 
@@ -48,7 +74,7 @@ When an appointment is covered by a client's package, a package card shows:
 * **Credits remaining**, and how many will be left after this visit.
 * The **expiry date** and the days remaining.
 
-The card follows the package's **auto-deduct** setting (see [Managing Packages](../packages/managing-packages "relative-link")):
+The card follows the package's **auto-deduct** setting (see [Managing Packages](../packages/managing-packages.md)):
 
 | Auto-deduct | What the card shows                                                           |
 | ----------- | ----------------------------------------------------------------------------- |
@@ -98,8 +124,8 @@ You can't change the client once the appointment has been paid or has a package 
 
 ## Related
 
-* New Appointment Wizard
-* Appointment Status
-* Appointment Photos & Markup
-* [Managing Packages](../packages/managing-packages "relative-link")
-* [Visit Records](../forms/visit-records "relative-link")
+* [New Appointment Wizard](new-appointment-wizard.md)
+* [Appointment Status](appointment-status.md)
+* [Appointment Photos & Markup](appointment-photos-and-markup.md)
+* [Managing Packages](../packages/managing-packages.md)
+* [Visit Records](../forms/visit-records.md)

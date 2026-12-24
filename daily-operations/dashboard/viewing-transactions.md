@@ -41,6 +41,20 @@ Some payment terminals may require the original card again, entered manually or 
 
 <figure><img src="https://my.simplespa.com/img/docs/receipt-edit.webp" alt="Editing the staff and commission on a receipt"><figcaption><p>Editing a receipt: staff, commission, and tip if one was recorded</p></figcaption></figure>
 
+## How refunds show in the list
+
+A refund sits directly under the sale it belongs to:
+
+* The sale is marked **Refunded**, with the day if you refunded it on a later day, for example **Refunded Dec 23**.
+* The line below it says **Refund of** and the receipt number, with the time of the refund and who made it. Older refunds don't show a time.
+* **Total after refunds**, at the bottom of the list, is the day's total with refunds taken off.
+
+A refund counts on the day of the sale, not on the day you made the refund.
+
+{% hint style="info" %}
+Receipts can't be deleted. If a sale was a mistake, refund it.
+{% endhint %}
+
 ## Open receipts and balances
 
 * **Open receipts** (in red, when there are any) lists receipts that still have money owed, such as deposits. Click **Pay** to collect the rest. See [Balances & Deposits](../pos/balances-and-deposits.md).
