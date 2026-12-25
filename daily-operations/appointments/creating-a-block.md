@@ -15,15 +15,13 @@ A block marks time on a staff member's calendar as unavailable, for example a lu
 {% step %}
 ### Click the time
 
-On the **Appointments** page, click an empty time in the staff member's column. The booking wizard opens.
+On the **Appointments** page, click an empty time in the staff member's column. The **New Appointment** window opens.
 {% endstep %}
 
 {% step %}
 ### Click Block this time instead
 
-At the bottom of the **Service** step, click **Block this time instead**.
-
-<figure><img src="https://my.simplespa.com/img/docs/block-1-link.webp" alt="Block this time instead, at the bottom of the Service step"><figcaption><p>Block this time instead</p></figcaption></figure>
+At the bottom left of the window, click **Block this time instead**.
 {% endstep %}
 
 {% step %}
@@ -31,11 +29,11 @@ At the bottom of the **Service** step, click **Block this time instead**.
 
 Add a **block note**. Its first line shows as the block's title on the calendar. Then click **BLOCK**.
 
-<figure><img src="https://my.simplespa.com/img/docs/block-2-dialog.webp" alt="The Block window with a block note"><figcaption><p>The Block window. Book Appointment goes back to the booking wizard instead.</p></figcaption></figure>
+<figure><img src="https://my.simplespa.com/img/docs/block-2-dialog.webp" alt="The Block window with a block note"><figcaption><p>The Block window. Book Appointment goes back to the booking window instead.</p></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
-If you book an appointment over blocked time with the wizard, the time shows as taken, with an option to overbook.
+If you book an appointment over blocked time, SimpleSpa tells you the time isn't free and lets you book it anyway.
 
 ## Moving and resizing a block
 

@@ -19,6 +19,11 @@ These reports are on the **Staff** tab of Reports and use the shared date range,
 Export **Staff Clients** to send a targeted message when a staff member has availability, a new service or is moving locations.
 {% endhint %}
 
+## QuickBooks Payroll
+
+In the US, **Staff Sales** has a **QuickBooks Payroll** button. It downloads commissions, tips and clocked hours as a file for QuickBooks Online Payroll. See [QuickBooks Payroll](quickbooks-payroll.md).
+
 ## Related
 
 * [Commissions Tab](../../daily-operations/staff/commissions-tab.md)
+* [QuickBooks Payroll](quickbooks-payroll.md)

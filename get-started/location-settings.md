@@ -1,7 +1,7 @@
 ---
 description: >-
-  The Edit location window: profile, hours, calendar, payments, taxes, online
-  booking, online store, kiosks and emails for each location.
+  The settings of each location: profile, hours, calendar, payments, taxes,
+  online booking, online store, kiosks and emails.
 icon: sliders
 ---
 
@@ -9,7 +9,13 @@ icon: sliders
 
 Each location has its own settings: its contact details and opening hours, how clients pay, what your booking page shows and the emails clients receive.
 
-To open them, go to **Settings → Locations** and press the pencil next to the location. The **Edit location** window lists its sections on the left. Each section is a set of cards, with switches for settings you turn on or off. A bar at the bottom tells you when something hasn't been saved yet. Press **Save** to keep your changes.
+Open **Settings** and choose a section under your location's name in the menu on the left. If you have more than one location, choose the location with the picker first. You can also go to **Settings → Locations** and open a location from the list.
+
+Each section is a set of cards, with switches for settings you turn on or off. A bar at the bottom tells you when something hasn't been saved yet. Press **Save** to keep your changes, or **Cancel** to undo them.
+
+{% hint style="success" %}
+Looking for one setting? Type a word in **Find a setting** at the top of the menu. See [Settings & Features](settings-and-features.md).
+{% endhint %}
 
 ## Sections
 
@@ -26,7 +32,7 @@ To open them, go to **Settings → Locations** and press the pencil next to the 
 | **Emails**            | **Reminders** (when clients get their reminder) and **Email templates**.                                                                     |
 
 {% hint style="info" %}
-The Edit location window was reorganised in December 2026. If an older guide mentions a tab, look here instead:
+Location settings were reorganised in December 2026, and now open in the Settings page instead of a separate **Edit location** window. If an older guide mentions a tab, look here instead:
 
 * **Location Hours** → **Hours & holidays**
 * **Settings** → **Calendar** (check-in links are now in **Kiosks & check-in**)
@@ -56,10 +62,11 @@ The **Email templates** card lists each email the location sends:
 * Staff: new appointment
 * Staff: confirm email
 
-Click **Edit** to open a template in a full-window editor with its subject, its message and a live preview with a sample client. See [Email Notifications](../reports-and-marketing/notifications/email-notifications.md) for the tags you can use.
+Click **Edit** to open a template in a large editor with its subject, its message and a live preview with a sample client. **Insert detail** adds details such as the client's name, the service or the time where your cursor is. Your changes are kept when you press **Save**. See [Email Notifications](../reports-and-marketing/notifications/email-notifications.md) for the tags you can use.
 
 ## Related
 
+* [Settings & Features](settings-and-features.md)
 * [Email Notifications](../reports-and-marketing/notifications/email-notifications.md)
 * [Your Custom Booking URL](../reports-and-marketing/online-booking/your-custom-booking-url.md)
 * [Conversion Tracking](../reports-and-marketing/online-booking/conversion-tracking.md)

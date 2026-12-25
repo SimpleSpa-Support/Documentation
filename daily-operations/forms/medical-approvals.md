@@ -22,13 +22,15 @@ Who can approve, and how often records must be reviewed, depends on your state a
 {% step %}
 ### Give them a login
 
-In **Users**, add a user with their name (for example Dr Maria Patel) and email. Choose the **Manager** role so they can open any appointment and the Forms page. See [Managing Users](../users/managing-users "relative-link").
+In **Users**, add a user with their name (for example Dr Maria Patel) and email. Choose the **Manager** role so they can open any appointment and the Forms page. See [Managing Users](../users/managing-users.md).
 {% endstep %}
 
 {% step %}
 ### Choose them as an approver
 
 On **Forms › Record templates**, press **Choose approvers** in the **Medical approvers** panel and tick them. Set how many days records must be co-signed within (7 by default) and how long a clearance lasts when it has no valid-until date (12 months by default), then press **Save**.
+
+Only active users who can open the location are listed. If someone is missing, check in **Users** that they're active and have access to this location.
 {% endstep %}
 
 {% step %}
@@ -47,6 +49,8 @@ Tick **Needs medical co-sign** under each record template that needs review, for
 {% hint style="info" %}
 Approvers are set for each location. Only approvers can sign clearances and co-sign records. Anything an approver signs themselves doesn't need a co-signature.
 {% endhint %}
+
+If an approver is deactivated or loses access to the location, the panel names them in amber. Press **Save** to take them off the list, and choose someone else if you need to.
 
 ## Medical clearance (Good Faith Exam)
 
@@ -96,6 +100,6 @@ Where SimpleSpa notifications are available for your account, an approver who ha
 
 ## Related
 
-* Visit Records
-* [Managing Users](../users/managing-users "relative-link")
-* [User Roles](../users/user-roles "relative-link")
+* [Visit Records](visit-records.md)
+* [Managing Users](../users/managing-users.md)
+* [User Roles](../users/user-roles.md)

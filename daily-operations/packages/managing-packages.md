@@ -28,15 +28,23 @@ The arrow next to **+ Package** lets you download your packages as a **CSV** fil
 
 To edit a package, click it in the list. In the window, you can adjust the name, price, QTY, duration/expiration, description, the auto-deduct setting and **Sell online**. Press **Delete** to remove the package.
 
+Under **Services**, the window shows every service in the package.
+
+<figure><img src="../../.gitbook/assets/package-window.png" alt="The package window, with its services listed and one deleted service in red"><figcaption><p>A package with five services. One of them has been deleted, so it shows in red.</p></figcaption></figure>
+
 {% hint style="warning" %}
-You can't add or remove services when editing a package. If you need a different set of services, create a new package.
+You can't add or remove services when editing a package, because clients may already have bought it. If you need a different set of services, create a new package.
 {% endhint %}
 
 {% hint style="info" %}
 Changes you make only affect packages sold from now on. For example, if Package A has a QTY of 10 and is sold to a client, changing the QTY to 5 does not reduce the package the client already has on file. The same applies to expiration and price.
 {% endhint %}
 
-<figure><img src="https://my.simplespa.com/img/docs/package-edit.webp" alt="Editing a package"><figcaption><p>Editing a package</p></figcaption></figure>
+## Services shown in red
+
+A service in red has been deleted from your Services page. You'll see the red warning in the package window, in the list on the Packages page and in the POS.
+
+Don't sell a package with a service in red. Create a new package with services you still offer.
 
 ## Related
 

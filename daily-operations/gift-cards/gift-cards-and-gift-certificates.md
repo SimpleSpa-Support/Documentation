@@ -25,7 +25,9 @@ To create a gift certificate, go to the **Gift Certificates** page and press the
 
 <figure><img src="https://my.simplespa.com/img/docs/gc-topbuttons.webp" alt="The search and + Gift Certificate buttons at the top right of the Gift Certificates page"><figcaption><p>The search and + Gift Certificate buttons at the top right of the Gift Certificates page</p></figcaption></figure>
 
-Before you can sell a gift certificate in the SimpleSpa POS, you must create it on the **Gift Certificates** page and fill in the fields below.
+Before you can sell a gift certificate in the SimpleSpa POS, you must create it on the **Gift Certificates** page and fill in the fields below. While you type, **In your online store** shows how clients will see it online.
+
+<figure><img src="../../.gitbook/assets/gift-certificate-window.png" alt="The gift certificate window with the online store card and the certificate designs"><figcaption><p>The online store card at the top left, and the certificate designs opened below</p></figcaption></figure>
 
 ### Name
 
@@ -47,23 +49,25 @@ How long the gift certificate stays valid, counted from the time of sale.
 
 Display this gift certificate online (if Stripe is connected and your booking link is set).
 
-### Allow client to enter a custom amount (online)
+### Can Customize
 
-Allow your clients to choose their own amount when buying this gift certificate online. On an existing gift certificate this option is called **Can Customize**.
+Allow your clients to choose their own amount when buying this gift certificate online. The online store offers **Any amount** only when the cost and the value are the same.
 
 ### Image
 
-To add an image, click **Upload Image** and select an image from your device. The recommended size is 900 × 506 px (16:9 landscape). The image appears on the online page that shows your available gift certificates. **Show Online** must be turned on for the gift certificate to appear online.
+Press the image link under the store card and select an image from your device. The recommended size is 900 × 562 px. Without an image, the online store shows a dark card with your business name and the value.
+
+The image is only used in your online store. It isn't printed on the certificate your client receives.
 
 {% hint style="info" %}
 A gift certificate here is a **template only**. A unique redeemable code is generated each time it is sold.
 {% endhint %}
 
-<figure><img src="https://my.simplespa.com/img/docs/gc-add.webp" alt="The Add Gift Certificate window"><figcaption><p>The Add Gift Certificate window</p></figcaption></figure>
-
 ## Designs
 
-When you print, email or share a gift certificate, pick a design from the row of small previews. Every design uses your business colour and logo, and the printout, PDF and email match the preview.
+The design is chosen when a certificate is bought or sent. When you print, email or share a gift certificate, pick a design from the row of small previews. Every design uses your business colour and logo, and the printout, PDF and email match the preview.
+
+To see the designs beforehand, open a gift certificate and press **See the designs** under **The certificate your client receives**. You can try designs and colors there; what you pick isn't saved.
 
 | Design                                                        | Look                                           |
 | ------------------------------------------------------------- | ---------------------------------------------- |
@@ -81,16 +85,27 @@ Your location's address, phone number and email are in small print under the cer
 
 ## Editing a Gift Certificate
 
-Click any gift certificate in the list to open **Gift Certificate Info**. On the **Edit** tab you can change the image, name, cost, value, expiry and online options, then press **Save**. You can also press **Delete** to remove the template.
+Click any gift certificate in the list to open it. On the **Edit** tab you can change the image, name, cost, value, expiry and online options, then press **Save**. You can also press **Delete** to remove the template.
 
-The **Online store link** section gives you a direct link to this gift certificate on your online store. Use **Copy** to copy the link, or **Button** to get the code for a button you can place on your own website.
+The **Online store link** section gives you a direct link to this gift certificate on your online store:
 
-<figure><img src="https://my.simplespa.com/img/docs/gc-template.webp" alt="The Gift Certificate Info window with the Edit tab and the online store link"><figcaption><p>The Gift Certificate Info window with the Edit tab and the online store link</p></figcaption></figure>
+* **Copy** copies the link.
+* **Button** gives you the code for a button you can place on your own website.
+* **View online** opens the gift certificate in your online store.
 
-The **Gift Certificates Sold** tab lists every certificate sold from this template, with its code, initial value and current balance. See [Viewing Gift Card/Certificate Balance](viewing-gift-card-certificate-balance.md).
+## Gift Certificates Sold
+
+The **Gift Certificates Sold** tab lists every certificate sold from this template, newest first, with the buyer, the date, what is left and its status. Managers and admins also see the totals sold, used and still to be used.
+
+<figure><img src="../../.gitbook/assets/gift-certificates-sold.png" alt="The Gift Certificates Sold tab with totals, filters and each certificate&#x27;s balance and status"><figcaption><p>Certificates sold, with totals, balance and status</p></figcaption></figure>
+
+* **All**, **With balance** and **Used up** filter the list. **With balance** shows the ones that can still be used.
+* The status is **Not used yet**, **Partly used**, **Fully used** or **Expired**.
+* Press a certificate to see where it was used. See [Viewing Gift Card/Certificate History](viewing-gift-card-certificate-history.md).
 
 ## Related
 
 * [Selling Gift Cards/Certificates](selling-gift-cards-certificates.md)
 * [Sending Gift Cards/Certificates](sending-gift-cards-certificates.md)
+* [Viewing Gift Card/Certificate Balance](viewing-gift-card-certificate-balance.md)
 * [Apple Wallet](apple-wallet.md)

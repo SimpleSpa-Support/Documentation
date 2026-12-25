@@ -14,7 +14,7 @@ The Dashboard is your day at a glance: who's coming, what still needs confirming
 ## The top bar
 
 * **Date:** use the arrows to move a day, or the calendar button to pick a date.
-* **Add Appointment** opens the booking wizard. See [Creating an Appointment](../appointments/creating-an-appointment.md).
+* **Add Appointment** opens the booking window. See [Creating an Appointment](../appointments/creating-an-appointment.md).
 * **Park** keeps a client on hold for later, and **Make a Sale** opens the POS.
 * The **⋮** menu has **Upcoming Birthdays** and **What's new**. Some long-standing accounts also have the **New look** switch there. See [The New Look](../../get-started/new-ui.md).
 
@@ -46,7 +46,7 @@ Click an appointment to open it. See [Viewing Appointments](viewing-appointments
 The day's revenue against what's expected from the day's appointments, the number of receipts and the average ticket, plus appointments still to come, booked online, canceled or no-show, and walk-ins. A breakdown by payment type appears once sales are recorded.
 
 * **View Receipts** lists the day's receipts and **Balances** shows clients' open balances. See [Viewing Transactions](viewing-transactions.md).
-* **Open receipts** warns you about receipts that haven't been closed.
+* **Open receipts** shows how much is still owed on receipts that haven't been paid in full. Click it to see who owes what and collect it. See [Open receipts](viewing-transactions.md#open-receipts).
 * Use the print button to print the report.
 
 ## Welcome screens

@@ -20,6 +20,10 @@ If you are emailing the certificate, make sure the recipient's email address is 
 
 Both printed and emailed gift cards/certificates include a scannable barcode that matches the unique Gift ID that SimpleSpa generated automatically.
 
+## Certificates bought online
+
+When a client buys a gift certificate in your online store, SimpleSpa emails it for you. The email is sent even if the buyer closes the page right after paying.
+
 ## Related
 
 * [Using Gift Cards/Certificates](using-gift-cards-certificates.md)

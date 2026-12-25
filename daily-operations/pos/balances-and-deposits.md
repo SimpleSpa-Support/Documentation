@@ -65,9 +65,11 @@ If a deposit was captured online or in the POS, it shows on the client's appoint
 
 #### The Dashboard
 
-In the Dashboard's Daily Report, **Open receipts** shows the total of receipts with money still owed, such as deposits. Click it to see the list, and click **Pay** to collect the rest and close the receipt.
+In the Dashboard's Daily Report, **Open receipts** shows the total of receipts with money still owed, such as deposits. Click it to see the list, with how much each client has paid and what is left. Click **Pay** to collect the rest and close the receipt.
 
-<figure><img src="https://my.simplespa.com/img/docs/open-receipts.webp" alt="Open receipts (deposits) from the Dashboard"><figcaption><p>Open receipts (deposits) from the Dashboard</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/open-receipts.png" alt="The Open receipts window with the amount due and the amount already paid on each receipt"><figcaption><p>Open receipts, with what is still due and what is already paid</p></figcaption></figure>
+
+For searching, filtering by age and closing a receipt without payment, see [Open receipts](../dashboard/viewing-transactions.md#open-receipts).
 
 ## Checking Out an Appointment With a Deposit
 

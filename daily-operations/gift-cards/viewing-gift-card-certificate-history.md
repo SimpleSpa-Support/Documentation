@@ -1,35 +1,52 @@
 ---
-description: See the redemption history of a gift card or gift certificate.
+description: >-
+  See where a gift card or gift certificate was used, find one by code or buyer,
+  and extend its expiry date.
 icon: clock-rotate-left
 ---
 
 # Viewing Gift Card/Certificate History
 
-This page explains how to see where a gift card or gift certificate has been redeemed.
-
-Each time a gift card or gift certificate is used, it is applied to a transaction. To view its redemption history:
+This page explains how to find a gift card or gift certificate, see where it was used, and extend its expiry date.
 
 {% stepper %}
 {% step %}
-### Search for the code
+### Search for the certificate
 
-Open the **Gift Certificates** page from the left menu and press the search button at the top right. Enter the gift card/certificate code and press the search icon. The details show the location, balance, date sold and expiry.
+Open the **Gift Certificates** page from the left menu and press the search button at the top right. Enter the code, or the name of the buyer, and press the search icon. Type at least 3 letters or numbers.
 
-<figure><img src="https://my.simplespa.com/img/docs/gc-search-result.webp" alt="The gift certificate details with the Show use button"><figcaption><p>The gift certificate details with the Show use button</p></figcaption></figure>
+Each result shows the buyer, the code, what is left, when it was sold and when it expires. Only the 20 newest are shown, so type more of the name if you don't see the right one.
+
+<figure><img src="../../.gitbook/assets/gift-certificate-search.png" alt="A search result with the balance, the Extend by menu and the See where it was used button"><figcaption><p>A search result, with the option to extend it</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
-### Press Show use
+### Press See where it was used
 
-Press **Show use** to see every receipt the code was redeemed on, with its date and the amount used. Click a receipt to open it.
+The window shows the value, what was used and the balance, who bought it, and one card for each sale it paid for. Each card has:
 
-<figure><img src="https://my.simplespa.com/img/docs/gc-history.webp" alt="The receipts a gift certificate was redeemed on"><figcaption><p>The receipts a gift certificate was redeemed on</p></figcaption></figure>
+* who used it, and when
+* the amount paid with the certificate
+* what they bought, and with which staff member
+* **Receipt**, **Invoice** and **Copy link**
 {% endstep %}
 {% endstepper %}
 
+Refunded sales aren't listed.
+
 {% hint style="info" %}
-To find a code first, click a gift certificate on the **Gift Certificates** page and open the **Gift Certificates Sold** tab. It lists every certificate sold from that template with its code and balance.
+You can also start from the list: click a gift certificate on the **Gift Certificates** page, open the **Gift Certificates Sold** tab and press a certificate.
 {% endhint %}
+
+## Extend the expiry date
+
+When a certificate has an expiry date and money left on it, you can give the client more time:
+
+1. Find the certificate with the search, or open it from the **Gift Certificates Sold** tab.
+2. Under **Extend by**, choose 1, 2, 3 or 6 months, or 1 year. The button shows the new date.
+3. Press the button to save it.
+
+The extra time is added to the current expiry date. If the certificate has already expired, it's counted from today.
 
 ## Related
 

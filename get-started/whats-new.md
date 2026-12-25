@@ -14,6 +14,26 @@ The new dashboard, calendar look, booking wizard and appointment editor are now 
 {% endhint %}
 
 {% updates format="full" %}
+{% update date="2026-12-25" %}
+## Booking on one screen, open receipts, gift certificates and a new Settings page
+
+* **New appointment, on one screen.** The client, the services, and the staff member and time are next to each other, with one **Book Appointment** button. If the staff member is off, on a break or already booked, you're told why and can still book it.
+* **Open receipts, new look.** See what is still to collect, what is older than 90 days and what is already paid. Search by client, filter by age, sort by the largest amount due, and take the payment or copy the invoice link from the same window.
+* **Gift certificates, new look.** When you add or edit one, you see how it will look in your online store while you type, and **See the designs** shows the certificate your client receives.
+* **Gift certificates sold.** The newest sales come first, with the buyer, what is left and whether it has expired. Press one to see who used it, what they bought and with whom. The search also finds certificates by the buyer's name, and you can extend the expiry date by 1 month up to 1 year.
+* **Packages, new look.** Open a package to see the services in it. A service that has been deleted shows in red, there, in the list of packages and in the POS.
+* **Settings on one page.** A menu on the left, a **Find a setting** box, and a location picker if you have more than one location.
+* **Features.** In **Settings → Features**, admins can switch off what the business doesn't use. Nothing is deleted, and you can switch it back on any time.
+* **Experience levels.** Set levels such as Junior, Senior and Master for a service category, with their prices and team, in one window.
+* **QuickBooks Payroll.** For businesses in the US, **Reports → Staff → Staff Sales** downloads commissions, tips and hours as a file for QuickBooks Online Payroll.
+* **Tidier windows** for products, services, categories, staff and clients, and a cleaner calendar with light shading for closed hours and days off.
+* **Gift certificates bought online** are emailed even if the buyer closes the page right after paying.
+* **Online payments:** if a client closes the payment window, SimpleSpa first checks whether the payment went through, so they aren't asked to pay twice.
+* **Medical approvals:** only active users who can open the location can be chosen as approvers.
+
+[New Appointment Window](../daily-operations/appointments/new-appointment-wizard.md) · [Open receipts](../daily-operations/dashboard/viewing-transactions.md#open-receipts) · [Gift Cards & Gift Certificates](../daily-operations/gift-cards/gift-cards-and-gift-certificates.md) · [Gift certificate history](../daily-operations/gift-cards/viewing-gift-card-certificate-history.md) · [Managing Packages](../daily-operations/packages/managing-packages.md) · [Settings & Features](settings-and-features.md) · [Experience levels](../daily-operations/services/managing-services.md#experience-levels) · [QuickBooks Payroll](../reports-and-marketing/reports/quickbooks-payroll.md) · [Medical Approvals](../daily-operations/forms/medical-approvals.md)
+{% endupdate %}
+
 {% update date="2026-12-24" %}
 ## Push notifications for everyone, a new setup wizard and Stripe tools
 

@@ -1,13 +1,13 @@
 ---
 description: >-
   How to view the day's receipts from the Dashboard, share receipt permalinks,
-  and edit or refund completed receipts.
+  edit or refund completed receipts, and collect open receipts.
 icon: list-ul
 ---
 
 # Viewing Transactions
 
-This page explains how to view, share, edit, and refund receipts from the Dashboard.
+This page explains how to view, share, edit, and refund receipts from the Dashboard, and how to collect what is still owed on open receipts.
 
 ## Viewing receipts
 
@@ -55,10 +55,37 @@ A refund counts on the day of the sale, not on the day you made the refund.
 Receipts can't be deleted. If a sale was a mistake, refund it.
 {% endhint %}
 
-## Open receipts and balances
+## Open receipts
 
-* **Open receipts** (in red, when there are any) lists receipts that still have money owed, such as deposits. Click **Pay** to collect the rest. See [Balances & Deposits](../pos/balances-and-deposits.md).
-* **Balances** lists clients with an open balance or a credit.
+An open receipt still has money owed on it, for example a sale with only a deposit paid. When there are any, **Open receipts** shows in red in the Daily Report. Click it to open the list.
+
+<figure><img src="../../.gitbook/assets/open-receipts.png" alt="The Open receipts window with totals, age filters and one receipt opened"><figcaption><p>The Open receipts window, with one receipt opened</p></figcaption></figure>
+
+The totals at the top show what is **Still to collect**, how much of it is **Older than 90 days**, and what clients have **Already paid** on these receipts.
+
+### Find a receipt
+
+* **By age:** choose **All**, **Last 30 days**, **31 to 90 days** or **Over 90 days**.
+* **By client:** type a name or phone number.
+* **By order:** sort by newest, oldest or the largest amount due.
+
+Each line shows the client, what they bought, how long ago it was, the amount due and how much is already paid.
+
+### Collect or close a receipt
+
+* **Pay** opens the POS with the amount that is left.
+* Press a line to see all its items, with **Invoice**, **Receipt** and **Copy link**. The link opens the invoice, so you can send it to the client.
+* **Close without payment** takes a receipt off the list when you don't expect the money. SimpleSpa asks you to confirm the amount first.
+
+{% hint style="warning" %}
+You can't undo **Close without payment** from this window. Use **Pay** if the client is paying.
+{% endhint %}
+
+A receipt with no items on it has no **Pay** button.
+
+## Balances
+
+**Balances** in the Daily Report lists clients with an open balance or a credit. See [Balances & Deposits](../pos/balances-and-deposits.md).
 
 ## Related
 
