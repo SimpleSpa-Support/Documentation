@@ -13,13 +13,13 @@ A test key lets you build and test an integration against your real SimpleSpa ac
 * Every response from a test key has `"livemode": false` and the header `SimpleSpa-Mode: test`. Live keys send `SimpleSpa-Mode: live`.
 
 {% hint style="info" %}
-Test keys are free and work on every SimpleSpa account, including accounts on a free trial. You don't need the API add-on to make one.
+Test keys need the API add-on, like live keys. Without it, calls get `403 api_not_enabled`. See [SimpleSpa API v2](./) for how to subscribe.
 {% endhint %}
 
 ## Create a test key
 
-1. Go to **Settings > API**. Only account owners (Admin role) can see this.
-2. Under **Key type**, choose **Test**.
+1. Go to **Settings > Apps & API**. Only account owners (Admin role) can see this.
+2. Press **Create key**, and under **Kind of key** choose **Test key**.
 3. Pick the locations and permissions (scopes) the key needs, then create it.
 4. Copy the key. It starts with `sspa_test_` and is shown only once.
 
@@ -59,4 +59,4 @@ You can register a webhook with a test key, but it only receives the test ping. 
 
 ## Going live
 
-When your integration works, create a **Live** key in **Settings > API** (this needs the API add-on) and swap it in. Nothing else changes.
+When your integration works, create a **Live key** in **Settings > Apps & API** and swap it in. Nothing else changes.

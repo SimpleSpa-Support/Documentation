@@ -64,7 +64,7 @@ curl https://my.simplespa.com/api/v2/me \
 
 | Field          | Description                                                    |
 | -------------- | -------------------------------------------------------------- |
-| name           | The name given to the key in Settings > API                    |
+| name           | The name given to the key in Settings > Apps & API             |
 | key\_hint      | Start and end of the key, to tell keys apart                   |
 | scopes         | Permissions of the key                                         |
 | location\_ids  | Locations the key may use                                      |

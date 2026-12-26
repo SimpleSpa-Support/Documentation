@@ -14,9 +14,9 @@ SimpleSpa API v1 (formerly the Enterprise API) keeps working for existing v1 cus
 {% endhint %}
 
 {% hint style="success" %}
-**Two free ways in:**
+**Also available:**
 
-* [**Test keys**](test-keys.md) let you build and try an integration on any SimpleSpa account, including free trials, with no add-on. Reads return your real data; bookings, payments and other changes are checked but never saved.
+* [**Test keys**](test-keys.md) come with the add-on and let you try an integration safely. Reads return your real data; bookings, payments and other changes are checked but never saved.
 * [**Partner apps**](partner-apps-oauth.md) let a developer build one app that many SimpleSpa businesses connect to with a click (OAuth). Connecting an approved app is free on any paid SimpleSpa plan.
 {% endhint %}
 
@@ -59,22 +59,18 @@ See [Moving from v1](moving-from-v1.md) for the details.
 
 ## Pricing
 
-US$49 a month for your first location, plus US$10 a month for each extra location (or US$490 + US$100 a year if your SimpleSpa plan is billed yearly). The add-on is added to your SimpleSpa bill and prorated. Cancel any time in **Settings > API**.
+US$49 a month for your first location, plus US$10 a month for each extra location (or US$490 + US$100 a year if your SimpleSpa plan is billed yearly). The add-on is added to your SimpleSpa bill and prorated. Cancel any time in **Settings > Apps & API**.
 
-Test keys are free on every plan, and connecting an approved partner app is free on any paid SimpleSpa plan. Neither needs the add-on.
+Test keys are included in the add-on. Connecting an approved partner app is free on any paid SimpleSpa plan and does not need the add-on.
 
 ## 1. Subscribe and get a key
 
-{% hint style="info" %}
-Just exploring? In **Settings > API**, choose **Test key** instead. You don't need to subscribe. See [Test keys](test-keys.md).
-{% endhint %}
-
-1. Your business must be on the Enterprise plan. Upgrade in **Settings > Billing** if needed.
-2. As an Admin, open **Settings > API** and click **Subscribe**.
+1. Your business must be on the Enterprise plan. Upgrade in **Settings > Plan & billing** if needed.
+2. As an Admin, open **Settings > Apps & API** and click **Subscribe**.
 3. Create a key. Pick only the permissions (scopes) and locations the key needs, and an expiry date if you like. You can also limit the key to your server's IP addresses (recommended). You are asked for your SimpleSpa password before the key is made.
 4. Copy the key. It is shown **once**. SimpleSpa stores only a fingerprint of it, so nobody can show it again. If you lose it, revoke it and create a new one.
 
-If the subscription ends or a payment fails for good, your keys are paused (calls get `403 api_not_enabled`) but not deleted. Subscribing again makes them work again.
+If the subscription ends or a payment fails for good, your keys, test keys included, are paused (calls get `403 api_not_enabled`) but not deleted. Subscribing again makes them work again.
 
 | Scope                | Allows                                                     |
 | -------------------- | ---------------------------------------------------------- |
@@ -92,7 +88,7 @@ If the subscription ends or a payment fails for good, your keys are paused (call
 | `giftcards:read`     | Read gift cards (codes are masked)                         |
 | `webhooks:manage`    | Create and delete webhooks                                 |
 
-A business can have up to 10 live keys and 5 test keys. Revoke a key any time in **Settings > API**; it stops working at once. The key list shows when and from which IP address each key was last used.
+A business can have up to 10 live keys and 5 test keys. Revoke a key any time in **Settings > Apps & API**; it stops working at once. The key list shows when and from which IP address each key was last used.
 
 ## 2. Make a call
 
@@ -154,7 +150,7 @@ API v2 is built to keep your clients' data safe, even if something goes wrong.
 * **Least access.** Each key has only the scopes and locations you pick, can expire, and is stored only as a fingerprint. Gift card codes are masked, and staff email and phone numbers are never returned.
 * **Logs.** Every call is logged with its `request_id` and kept for one year.
 
-If you think a key has leaked, revoke it in **Settings > API** at once and create a new one.
+If you think a key has leaked, revoke it in **Settings > Apps & API** at once and create a new one.
 
 ## Paging
 

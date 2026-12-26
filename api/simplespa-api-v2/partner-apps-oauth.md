@@ -17,7 +17,7 @@ SimpleSpa uses the standard OAuth 2.0 authorization code flow with PKCE (S256).
 ## 1. Register your app
 
 1. Sign in to your own SimpleSpa account as the owner (Admin role).
-2. Go to **Settings > API > Your apps (for developers)** and register an app.
+2. Go to **Settings > Apps & API**. At the bottom, next to "Are you a developer?", press **Build an app** and register your app.
 3. Enter the app name, website, the redirect URLs (up to 5) and the scopes your app needs.
 4. Copy the **client id** (`sspa_app_...`) and **client secret** (`sspa_secret_...`). The secret is shown only once. You can create a new one later.
 
@@ -25,7 +25,7 @@ Redirect URLs must use `https`. `http` is allowed only for `localhost` while you
 
 ### Approval
 
-A new app is **pending**. While pending it can only connect to your own business, so you can build and test it end to end. When you're ready, SimpleSpa reviews the app and approves it. Then any business can connect it.
+A new app is **pending**. While pending it can only connect to your own business, and your business needs the API add-on for that. You can then build and test it end to end. When you're ready, SimpleSpa reviews the app and approves it. Then any business can connect it.
 
 Once approved, the app's name and scopes are locked. Contact SimpleSpa support to change them.
 
@@ -103,7 +103,7 @@ curl https://my.simplespa.com/api/v2/oauth/revoke \
   -d token=sspa_ort_...
 ```
 
-A business can also disconnect your app at any time in **Settings > API > Connected apps**. After that your tokens stop working and calls return `401`.
+A business can also disconnect your app at any time in **Settings > Apps & API > Connected apps**. After that your tokens stop working and calls return `401`.
 
 ## Webhooks
 
@@ -113,9 +113,10 @@ Webhooks you register with a partner token belong to the connection, not to a si
 
 * Rate limits apply per connection (per business your app is connected to).
 * The token endpoint returns standard OAuth errors such as `invalid_grant`, `invalid_client` and `invalid_request`.
-* A business that is still on a free trial gets `403 plan_required` when it tries to connect (except your own business while you develop).
+* A business that is still on a free trial gets `403 plan_required`.
+* While your app is pending, your own business gets `403 api_not_enabled` without the API add-on.
 * Calls outside the scopes the business approved return `403`.
 
 ## Testing
 
-While your app is pending you can connect it to your own business. To try writes without changing real data, also see [Test keys](test-keys.md).
+While your app is pending you can connect it to your own business if it has the API add-on. To try writes without changing real data, also see [Test keys](test-keys.md).

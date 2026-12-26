@@ -10,10 +10,10 @@ v1 keeps working for existing v1 customers. Every v1 call now has a v2 equivalen
 
 v1 keys do not work with v2, and v2 keys do not work with v1. v2 keys are made differently (shown once, stored only as a fingerprint, with their own permissions), so an old key cannot be turned into a new one.
 
-1. Subscribe to API v2 in **Settings > API** (Enterprise plan).
-2. On your v1 key card, click **Create a matching v2 key**. It fills in the same location and matching permissions (read, write or both) for you. Check them and create the key.
+1. Subscribe to API v2 in **Settings > Apps & API** (Enterprise plan).
+2. Under **Older API v1 keys**, find the key by its location's name and press **Create a matching v2 key**. It fills in the same location and matching permissions (read, write or both) for you. Check them and create the key.
 3. Copy the new key (it is shown once) and change your integration to v2, using the table below.
-4. When everything works, click **Switch off v1 key** on the v1 card. The v1 card also shows when the key was last used, so you can see if something still calls it.
+4. When everything works, press **Turn off** next to the v1 key. The list also shows when the key was last used, so you can see if something still calls it.
 
 Ask SimpleSpa support to stop your v1 charge once you have moved.
 

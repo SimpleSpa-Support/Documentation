@@ -23,7 +23,7 @@ Looking for one setting? Type a word in **Find a setting** at the top of the men
 | --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Profile**           | **Business** (name, language, currency and time zone, used on your booking page, receipts and emails) and **Contact & address**, with a map. |
 | **Hours & holidays**  | **Weekly hours** and **Holidays & special hours**. Online booking only offers times inside these hours.                                      |
-| **Calendar**          | How the appointment calendar looks for everyone at this location: display options, status colours and API access keys.                       |
+| **Calendar**          | How the appointment calendar looks for everyone at this location: display options and status colours.                                        |
 | **Payments**          | **Accepted at checkout** (each one becomes a button in the POS), checkout options, **Online payments** and **Terminals & pay links**.        |
 | **Taxes & receipts**  | Your tax ID, rate and type, and what your receipts and invoices show.                                                                        |
 | **Online booking**    | **Booking page**, **Add booking to your website**, **What clients see**, **Deposits**, **Messages** and **Tracking & thank-you page**.       |
@@ -39,6 +39,7 @@ Location settings were reorganised in December 2026, and now open in the Setting
 * **Payments & Tax Rates** → **Payments** and **Taxes & receipts**
 * **Website Tools** → **Online booking** (selling online is now in **Online store**)
 * **Email Notifications** → **Emails**
+* **API access** → **Apps & API**, under **Your business** (one page for all locations)
 {% endhint %}
 
 ## Your address on the map
