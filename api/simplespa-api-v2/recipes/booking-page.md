@@ -16,7 +16,7 @@ The API key stays on your web server. The visitor's browser only talks to this p
 
 ### Set it up
 
-1. Create the key in **Settings > API** with only the three scopes above, limited to your web server's IP address.
+1. Create the key in **Settings > Apps & API** with only the three scopes above, limited to your web server's IP address.
 2. Save the code below as `book.php` on your website (any host with PHP 5.6 or newer and curl).
 3. Set your key, spa name and time zone at the top. If the key covers more than one location, set `$locationId` (from `GET /locations`).
 4. Open `https://yourspa.com/book.php` and make a test booking.
@@ -41,7 +41,7 @@ The times from `GET /availability` include the location's offset, for example `2
 // talks to this page, never to SimpleSpa (API v2 refuses calls from browsers anyway).
 //
 // Put this file on your website (any host with PHP 5.6 or newer and curl), for example as
-// https://yourspa.com/book.php. Create the key in SimpleSpa: Settings > API > Create key, with
+// https://yourspa.com/book.php. Create the key in SimpleSpa: Settings > Apps & API > Create key, with
 // only these scopes: services:read, availability:read, appointments:write. Limit it to your
 // web server's IP address. Keep this file out of public code repositories.
 

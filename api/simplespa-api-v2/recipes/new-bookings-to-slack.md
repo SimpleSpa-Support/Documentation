@@ -20,7 +20,7 @@ The same pattern works for Microsoft Teams, Google Chat or a Google Sheet: chang
 
 1. In Slack, create an **Incoming Webhook** for your channel and paste its URL into the file as `$slackUrl`.
 2. Put the file on your website with HTTPS, for example `https://yourspa.com/simplespa-slack.php`.
-3. Create a key in **Settings > API** with the two scopes above and paste it into the file. On your computer, run:
+3. Create a key in **Settings > Apps & API** with the two scopes above and paste it into the file. On your computer, run:
 
 ```bash
 php webhook_slack.php --setup https://yourspa.com/simplespa-slack.php

@@ -39,7 +39,7 @@ https://my.simplespa.com/api/v1/
 
 ## API keys
 
-An administrator creates the key in **Admin › Locations › API**. Each key belongs to one location, and every request only sees that location's data.
+API v1 is closed to new keys. An administrator finds the keys you already have in **Settings > Apps & API**, under **Older API v1 keys**. Each key belongs to one location, and every request only sees that location's data.
 
 Send the key in the `Authorization` header on every request:
 

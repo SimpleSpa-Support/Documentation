@@ -18,7 +18,7 @@ Each recipe is one complete PHP file, tested against API v2 on PHP 5.6 and PHP 8
 
 ### Before you start
 
-1. Subscribe to API v2 in **Settings > API** and create a key with only the scopes the recipe lists. Limit the key to the IP address of the server that runs the script.
+1. Subscribe to API v2 in **Settings > Apps & API** and create a key with only the scopes the recipe lists. Limit the key to the IP address of the server that runs the script.
 2. Each script starts with the same small `simplespa()` helper. It sends the key in the `Authorization` header, adds an `Idempotency-Key` to writes, and follows `next_cursor` for long lists.
 3. Writes are safe to retry. Every recipe that changes data sends an `Idempotency-Key` and also checks what was already done, so running it twice never books, pays or removes stock twice.
 
