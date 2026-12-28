@@ -19,7 +19,9 @@ Webhooks tell your server when something changes in SimpleSpa, whoever made the 
 | `sale.completed`             | A receipt was paid (the object is a [receipt](receipts-and-e-invoicing.md)) |
 | `sale.refunded`              | A refund receipt was made                                                   |
 
-Changes are picked up every minute. Sale events arrive 1 to 2 minutes after the sale, and an open receipt is sent once it is paid. Sale events start from the moment the first sale webhook is created; older receipts are not sent (use `GET /receipts` for those).
+Changes are picked up every minute. Sale events arrive 1 to 2 minutes after the sale, or at once when the location [waits for official numbers at checkout](receipts-and-e-invoicing.md). An open receipt is sent once it is paid. Sale events start from the moment the first sale webhook is created; older receipts are not sent (use `GET /receipts` for those).
+
+`sale.completed` can be sent more than once for the same receipt: when a part-paid receipt (a deposit) is paid later, and when the business presses **Send again**. Each time is a new event with its own id, so check the receipt's `id` and `status` before you issue an official document twice.
 
 ## Create a webhook
 
@@ -93,4 +95,4 @@ function verify(rawBody, header, secret) {
 
 Answer with any `2xx` within 10 seconds, then do slow work afterwards. Redirects are not followed.
 
-If delivery fails we retry after 1 minute, 5 minutes, 30 minutes, 2 hours, 6 hours and 12 hours. An event can arrive more than once, so ignore event ids you have already handled. A webhook that fails 50 times in a row is switched off; delete it and create a new one once your server is fixed.
+If delivery fails we retry after 1 minute, 5 minutes, 30 minutes, 2 hours, 6 hours and 12 hours. An event can arrive more than once, so ignore event ids you have already handled. A webhook that fails 50 times in a row is switched off; delete it and create a new one once your server is fixed. When that webhook belongs to a tax app, the business's admins get an email.
