@@ -1,7 +1,4 @@
 ---
-description: >-
-  Every language SimpleSpa supports, for your team and for clients who book
-  online, and how to change the language.
 keywords:
   - language
   - languages
@@ -11,19 +8,22 @@ keywords:
   - Spanish
   - French
   - Japanese
+description: >-
+  Every language SimpleSpa supports, for your team and for clients who book
+  online, and how to change the language.
 icon: language
 ---
 
 # Supported Languages
 
-SimpleSpa works in 14 languages for your team, and online booking works in 14 languages for your clients. The two lists are slightly different.
+SimpleSpa works in 14 languages for your team, and online booking works in 19 languages for your clients. Every language your team can use is also available in online booking.
 
 | Language                      | SimpleSpa for your team | Online booking for clients |
 | ----------------------------- | ----------------------- | -------------------------- |
 | English                       | Yes                     | Yes                        |
 | Arabic / العربية              | No                      | Yes                        |
 | Catalan / Català              | Yes                     | Yes                        |
-| Czech / Čeština               | Yes                     | No                         |
+| Czech / Čeština               | Yes                     | Yes                        |
 | Dutch / Nederlands            | No                      | Yes                        |
 | French / Français             | Yes                     | Yes                        |
 | German / Deutsch              | Yes                     | Yes                        |
@@ -31,14 +31,14 @@ SimpleSpa works in 14 languages for your team, and online booking works in 14 la
 | Indonesian / Bahasa Indonesia | No                      | Yes                        |
 | Italian / Italiano            | Yes                     | Yes                        |
 | Japanese / 日本語                | Yes                     | Yes                        |
-| Lithuanian / Lietuvių         | Yes                     | No                         |
+| Lithuanian / Lietuvių         | Yes                     | Yes                        |
 | Polish / Polski               | No                      | Yes                        |
 | Portuguese / Português        | Yes                     | Yes                        |
-| Romanian / Română             | Yes                     | No                         |
+| Romanian / Română             | Yes                     | Yes                        |
 | Spanish / Español             | Yes                     | Yes                        |
-| Swedish / Svenska             | Yes                     | No                         |
+| Swedish / Svenska             | Yes                     | Yes                        |
 | Turkish / Türkçe              | No                      | Yes                        |
-| Vietnamese / Tiếng Việt       | Yes                     | No                         |
+| Vietnamese / Tiếng Việt       | Yes                     | Yes                        |
 
 ## Changing the language for your team
 
@@ -61,7 +61,7 @@ The booking page doesn't follow your location's language. Your own text, such as
 ## Features with their own list
 
 * **Checkout kiosk:** English, French, Greek, Italian, Japanese and Spanish. See [Checkout Kiosk](../daily-operations/appointments/checkout-kiosk.md#languages).
-* **Rebooking links in emails:** English, French, German, Greek, Italian, Japanese, Portuguese and Spanish. See [Rebooking Links in Emails](../reports-and-marketing/notifications/rebooking-links-in-emails.md#language).
+* **Rebooking links in emails:** English, Czech, French, German, Greek, Italian, Japanese, Lithuanian, Portuguese, Romanian, Spanish, Swedish and Vietnamese. See [Rebooking Links in Emails](../reports-and-marketing/notifications/rebooking-links-in-emails.md#language).
 
 Both follow your location's language, and use English for any other language.
 
