@@ -42,7 +42,7 @@ If any of these is missing, the email is sent exactly as before, without the lin
 
 ## Language
 
-The links follow the location's language: English, Greek, Italian, Spanish, French, German or Portuguese. Other languages use English.
+The links follow the location's language: English, Greek, Italian, Spanish, French, German, Portuguese or Japanese. Other languages use English. See [Supported Languages](../../get-started/supported-languages.md).
 
 ## Placing the links inside your message
 

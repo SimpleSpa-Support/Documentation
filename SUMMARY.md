@@ -10,6 +10,7 @@
 * [General](get-started/general.md)
 * [Settings & Features](get-started/settings-and-features.md)
 * [Location Settings](get-started/location-settings.md)
+* [Supported Languages](get-started/supported-languages.md)
 * [Adding your first Service/Staff](get-started/adding-your-first-service-staff.md)
 * [Creating your first Appointment](get-started/creating-your-first-appointment.md)
 * [Creating your first Transaction/Checking out a Client](get-started/creating-your-first-transaction-checking-out-a-client.md)

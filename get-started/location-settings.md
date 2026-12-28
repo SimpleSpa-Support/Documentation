@@ -42,6 +42,10 @@ Location settings were reorganised in December 2026, and now open in the Setting
 * **API access** → **Apps & API**, under **Your business** (one page for all locations)
 {% endhint %}
 
+## Language
+
+Choose the location's language in **Profile → Business**. See [Supported Languages](supported-languages.md) for the full list.
+
 ## Your address on the map
 
 **Profile** shows a map next to your address. It's the same map clients see on your booking page.
