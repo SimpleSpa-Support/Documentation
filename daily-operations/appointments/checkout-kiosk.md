@@ -25,7 +25,7 @@ Kiosk checkout is included in the **Pro** and **Enterprise** plans. Open it from
 | **Connection**     | An internet connection (Wi-Fi is fine)                                                                                    |
 | **Design**         | Light or dark, chosen when you set up the kiosk                                                                           |
 | **Standby offers** | Book your next visit, packages, gift cards and loyalty points, from what you've set up                                    |
-| **Language**       | Follows your business language: English, Italian, French, Spanish, Greek or Japanese                                      |
+| **Language**       | Follows your business language, in all [14 languages](checkout-kiosk.md#languages)                                        |
 | **Tips**           | 15%, 20%, 25%, a custom amount, or no tip                                                                                 |
 | **Donations**      | Round up, $1, $5, $10 or another amount, when donations are turned on                                                     |
 | **Payment**        | QR code with Stripe (card, Apple Pay, Google Pay and more), or your card terminal, cash or another payment taken by staff |
@@ -151,9 +151,11 @@ The kiosk checks for changes to your offers every 10 minutes, so a new package o
 
 ## Languages
 
-The kiosk follows your business language in **Settings**. Italian, French, Spanish, Greek and Japanese are supported, as well as English. Every screen is translated: standby and promos, the cart, tips and donations, scan to pay and the thank-you screen.
+The kiosk follows your business language in **Settings**. It works in every language your team can use: English, Catalan, Czech, French, German, Greek, Italian, Japanese, Lithuanian, Portuguese, Romanian, Spanish, Swedish and Vietnamese.
 
-With the euro, prices are shown the local way, for example `12,50 €`. Other languages show in English. See [Supported Languages](../../get-started/supported-languages.md) for the languages of the rest of SimpleSpa.
+Every screen is translated: standby and promos, the cart, tips and donations, scan to pay and the thank-you screen. Prices in euros are shown the local way, for example `12,50 €`. After you change the language, reload the kiosk page on the iPad.
+
+See [Supported Languages](../../get-started/supported-languages.md) for the languages of the rest of SimpleSpa.
 
 ***
 

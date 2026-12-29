@@ -16,7 +16,7 @@ icon: language
 
 # Supported Languages
 
-SimpleSpa works in 14 languages for your team, and online booking works in 19 languages for your clients. Every language your team can use is also available in online booking.
+SimpleSpa works in 14 languages for your team, and online booking works in 19 languages for your clients. Every language your team can use is also available in online booking, on the checkout kiosk and in the rebooking links in emails.
 
 | Language                      | SimpleSpa for your team | Online booking for clients |
 | ----------------------------- | ----------------------- | -------------------------- |
@@ -58,12 +58,9 @@ The booking page opens in the language of the client's browser, so clients don't
 
 The booking page doesn't follow your location's language. Your own text, such as service names and descriptions, is shown as you wrote it.
 
-## Features with their own list
+## Checkout kiosk and rebooking links
 
-* **Checkout kiosk:** English, French, Greek, Italian, Japanese and Spanish. See [Checkout Kiosk](../daily-operations/appointments/checkout-kiosk.md#languages).
-* **Rebooking links in emails:** English, Czech, French, German, Greek, Italian, Japanese, Lithuanian, Portuguese, Romanian, Spanish, Swedish and Vietnamese. See [Rebooking Links in Emails](../reports-and-marketing/notifications/rebooking-links-in-emails.md#language).
-
-Both follow your location's language, and use English for any other language.
+The [Checkout Kiosk](../daily-operations/appointments/checkout-kiosk.md#languages) and the [Rebooking Links in Emails](../reports-and-marketing/notifications/rebooking-links-in-emails.md#language) follow your location's language. Both work in all 14 languages your team can use.
 
 ## Don't see your language?
 
